@@ -5,12 +5,24 @@
     <link>http://asgard-ari.github.io/dates/</link>
       <atom:link href="http://asgard-ari.github.io/dates/index.xml" rel="self" type="application/rss+xml" />
     <description>Dates</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 25 Nov 2026 14:00:00 +0100</lastBuildDate>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 02 Dec 2026 14:00:00 +0100</lastBuildDate>
     <image>
       <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
       <title>Dates</title>
       <link>http://asgard-ari.github.io/dates/</link>
     </image>
+    
+    <item>
+      <title>Introduction of Tirso Marin-Gilabert &amp; group logistics discussion</title>
+      <link>http://asgard-ari.github.io/dates/2026-12-02-tirso-intro-group-logistics/</link>
+      <pubDate>Wed, 02 Dec 2026 14:00:00 +0100</pubDate>
+      <guid>http://asgard-ari.github.io/dates/2026-12-02-tirso-intro-group-logistics/</guid>
+      <description>&lt;ul&gt;
+&lt;li&gt;Quick intro round &amp;amp; intro talk of new postdoc Tirso Marin-Gilabert, ~15+5 min&lt;/li&gt;
+&lt;li&gt;General group logistics discussion (rest of the time)&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
     
     <item>
       <title>Lucia Haerer &amp; Thibault Vieu (MPIK) — External talks</title>
