@@ -1,16 +1,28 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Ritali-Ghosh | ASGARD Group</title>
+    <title>Ritali Ghosh | ASGARD Group</title>
     <link>http://asgard-ari.github.io/author/ritali-ghosh/</link>
       <atom:link href="http://asgard-ari.github.io/author/ritali-ghosh/index.xml" rel="self" type="application/rss+xml" />
-    <description>Ritali-Ghosh</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 19 Dec 2025 12:00:00 +0000</lastBuildDate>
+    <description>Ritali Ghosh</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0100</lastBuildDate>
     <image>
       <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>Ritali-Ghosh</title>
+      <title>Ritali Ghosh</title>
       <link>http://asgard-ari.github.io/author/ritali-ghosh/</link>
     </image>
+    
+    <item>
+      <title>Welcome Tirso and welcome back Ritali!</title>
+      <link>http://asgard-ari.github.io/post/2026-12-15-welcome-tirso-and-ritali/</link>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+      <guid>http://asgard-ari.github.io/post/2026-12-15-welcome-tirso-and-ritali/</guid>
+      <description>&lt;p&gt;Two new postdocs in the group!&lt;/p&gt;
+&lt;p&gt;Tirso Marin-Gilabert joins us as a new postdoc. Welcome to the group, Tirso!&lt;/p&gt;
+&lt;p&gt;Ritali Ghosh is back! After defending her PhD at IISc and a short postdoc in Prague, Ritali returns to the group as a postdoctoral fellow funded by the BW Foundation. Congratulations and welcome back, Ritali!&lt;/p&gt;
+&lt;p&gt;We&amp;rsquo;re looking forward to working with you both! :)&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>Ritali Ghosh Successfully Defends Her PhD Thesis</title>
