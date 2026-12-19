@@ -5,7 +5,7 @@
     <link>http://asgard-ari.github.io/author/fernando-hidalgo-pineda/</link>
       <atom:link href="http://asgard-ari.github.io/author/fernando-hidalgo-pineda/index.xml" rel="self" type="application/rss+xml" />
     <description>Fernando Hidalgo Pineda</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 19 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 06 Apr 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
       <title>Fernando Hidalgo Pineda</title>
@@ -15,8 +15,16 @@
     <item>
       <title>The Launching of Galactic Winds from a Multiphase ISM</title>
       <link>http://asgard-ari.github.io/publication/journal-article/2026-03-19-the-launching-of-galactic-winds-from-a-multiphase-ism/</link>
-      <pubDate>Thu, 19 Mar 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 06 Apr 2026 00:00:00 +0000</pubDate>
       <guid>http://asgard-ari.github.io/publication/journal-article/2026-03-19-the-launching-of-galactic-winds-from-a-multiphase-ism/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Better together: the complex interplay between radiative cooling and magnetic draping</title>
+      <link>http://asgard-ari.github.io/publication/journal-article/2023-10-28-better-together-the-complex-interplay-between-radiative-cooling-and-magnetic-draping/</link>
+      <pubDate>Sat, 28 Oct 2023 00:00:00 +0000</pubDate>
+      <guid>http://asgard-ari.github.io/publication/journal-article/2023-10-28-better-together-the-complex-interplay-between-radiative-cooling-and-magnetic-draping/</guid>
       <description></description>
     </item>
     

@@ -25,7 +25,27 @@
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>http://asgard-ari.github.io/authors/</loc>
-    <lastmod>2026-12-15T12:00:00+01:00</lastmod>
+    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>http://asgard-ari.github.io/author/max-gronke/</loc>
+    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>http://asgard-ari.github.io/publication-type/preprint/</loc>
+    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>http://asgard-ari.github.io/publication_types/</loc>
+    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>http://asgard-ari.github.io/publication/</loc>
+    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>http://asgard-ari.github.io/publication/preprint/2026-12-17-the-impact-of-circumgalactic-rotation-on-lya-radiative-transfer/</loc>
+    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>http://asgard-ari.github.io/post/</loc>
@@ -96,6 +116,10 @@
     <lastmod>2026-10-28T14:00:00+01:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
+    <loc>http://asgard-ari.github.io/publication/preprint/2026-10-28-multiphase-gas-structure-in-jwst-little-red-dots/</loc>
+    <lastmod>2026-10-28T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
     <loc>http://asgard-ari.github.io/dates/2026-10-21-leonard-storcks-bertalan-tom/</loc>
     <lastmod>2026-10-21T14:00:00+02:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -152,6 +176,10 @@
     <lastmod>2026-07-01T14:00:00+01:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
+    <loc>http://asgard-ari.github.io/publication/preprint/2025-10-03-woven-by-the-whirls-the-growth-and-entrainment-of-cold-clouds-in-turbulent-hot-winds/</loc>
+    <lastmod>2026-06-27T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
     <loc>http://asgard-ari.github.io/post/2026-06-25-welcome-summer-interns/</loc>
     <lastmod>2026-06-25T14:00:00+01:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -162,10 +190,6 @@
   </url><url>
     <loc>http://asgard-ari.github.io/dates/2026-06-17-group-retreat/</loc>
     <lastmod>2026-06-17T10:00:00+01:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>http://asgard-ari.github.io/author/max-gronke/</loc>
-    <lastmod>2026-06-11T18:00:00+02:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>http://asgard-ari.github.io/tag/outreach/</loc>
@@ -185,14 +209,6 @@
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>http://asgard-ari.github.io/publication-type/article-journal/</loc>
-    <lastmod>2026-06-01T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>http://asgard-ari.github.io/publication_types/</loc>
-    <lastmod>2026-06-01T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>http://asgard-ari.github.io/publication/</loc>
     <lastmod>2026-06-01T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
@@ -260,6 +276,14 @@
     <lastmod>2026-04-08T14:00:00+01:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
+    <loc>http://asgard-ari.github.io/author/fernando-hidalgo-pineda/</loc>
+    <lastmod>2026-04-06T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>http://asgard-ari.github.io/publication/journal-article/2026-03-19-the-launching-of-galactic-winds-from-a-multiphase-ism/</loc>
+    <lastmod>2026-04-06T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
     <loc>http://asgard-ari.github.io/dates/2026-04-01-antti-rantala/</loc>
     <lastmod>2026-04-01T14:00:00+01:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -272,24 +296,8 @@
     <lastmod>2026-03-20T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>http://asgard-ari.github.io/author/fernando-hidalgo-pineda/</loc>
-    <lastmod>2026-03-19T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>http://asgard-ari.github.io/publication/journal-article/2026-03-19-the-launching-of-galactic-winds-from-a-multiphase-ism/</loc>
-    <lastmod>2026-03-19T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
     <loc>http://asgard-ari.github.io/dates/2026-03-18-seok-jun-chang/</loc>
     <lastmod>2026-03-18T14:00:00+01:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>http://asgard-ari.github.io/publication-type/preprint/</loc>
-    <lastmod>2026-03-18T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>http://asgard-ari.github.io/publication/preprint/2026-03-18-the-launching-of-galactic-winds-from-a-multiphase-ism/</loc>
-    <lastmod>2026-03-18T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>http://asgard-ari.github.io/dates/2026-03-11-zah-science-dat/</loc>
@@ -352,6 +360,10 @@
     <lastmod>2026-01-14T14:00:00+01:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
+    <loc>http://asgard-ari.github.io/publication/preprint/2025-11-30-impact-of-resonance-raman-and-thomson-scattering-on-hydrogen-line-formation-in-little-red-dots/</loc>
+    <lastmod>2026-01-05T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
     <loc>http://asgard-ari.github.io/publication/journal-article/2026-01-01-a-weak-ly-halo-for-an-extremely-bright-little-red-dot/</loc>
     <lastmod>2026-01-01T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -362,6 +374,14 @@
   </url><url>
     <loc>http://asgard-ari.github.io/dates/2025-12-17-caroline-chris-byrohl/</loc>
     <lastmod>2025-12-17T14:00:00+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>http://asgard-ari.github.io/author/benedikt-seidl/</loc>
+    <lastmod>2025-12-13T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>http://asgard-ari.github.io/publication/preprint/2025-11-14-multi-cloud-crushing-the-collective-survival-of-cold-clouds-in-galactic-outflows/</loc>
+    <lastmod>2025-12-13T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>http://asgard-ari.github.io/dates/2025-12-10-philipp-girichidis-fernando-max/</loc>
@@ -378,10 +398,6 @@
   </url><url>
     <loc>http://asgard-ari.github.io/post/2025-12-01-hitesh-work-featured-on-mpa/</loc>
     <lastmod>2025-12-01T10:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>http://asgard-ari.github.io/publication/preprint/2025-11-30-impact-of-resonance-raman-and-thomson-scattering-on-hydrogen-line-formation-in-little-red-dots/</loc>
-    <lastmod>2025-11-30T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>http://asgard-ari.github.io/publication/journal-article/2025-11-27-simulating-realistic-lyman-emitting-galaxies-including-the-effect-of-radiative-transfer/</loc>
@@ -410,14 +426,6 @@
   </url><url>
     <loc>http://asgard-ari.github.io/dates/2025-11-19-hitesh-seok-jun-sunmyon/</loc>
     <lastmod>2025-11-19T14:00:00+01:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>http://asgard-ari.github.io/author/benedikt-seidl/</loc>
-    <lastmod>2025-11-14T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>http://asgard-ari.github.io/publication/preprint/2025-11-14-multi-cloud-crushing-the-collective-survival-of-cold-clouds-in-galactic-outflows/</loc>
-    <lastmod>2025-11-14T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>http://asgard-ari.github.io/publication/journal-article/2025-11-14-survival-of-higher-overdensity-cold-gas-in-a-turbulent-multiphase-medium/</loc>
@@ -464,10 +472,6 @@
     <lastmod>2025-10-15T14:00:00+01:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>http://asgard-ari.github.io/publication/preprint/2025-10-03-woven-by-the-whirls-the-growth-and-entrainment-of-cold-clouds-in-turbulent-hot-winds/</loc>
-    <lastmod>2025-10-03T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
     <loc>http://asgard-ari.github.io/dates/2025-09-24-update-shotgun/</loc>
     <lastmod>2025-09-24T14:00:00+01:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -490,10 +494,6 @@
   </url><url>
     <loc>http://asgard-ari.github.io/dates/2025-09-03-hitesh-all/</loc>
     <lastmod>2025-09-03T14:00:00+01:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>http://asgard-ari.github.io/publication/preprint/2025-09-01-lyman-escape-through-anisotropic-media/</loc>
-    <lastmod>2025-09-01T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>http://asgard-ari.github.io/dates/2025-08-13-johannes-buchner-guang-xing-li/</loc>
@@ -582,10 +582,6 @@
   </url><url>
     <loc>http://asgard-ari.github.io/publication/journal-article/2024-05-06-strength-in-numbers-a-multiphase-wind-model-with-multiple-cloud-populations/</loc>
     <lastmod>2024-05-06T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>http://asgard-ari.github.io/publication/preprint/2024-04-01-crossing-walls-and-windows-the-curious-escape-of-lyman-alpha-photons-through-ionised-channels/</loc>
-    <lastmod>2024-04-01T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>http://asgard-ari.github.io/publication/journal-article/2024-03-18-first-detection-and-modelling-of-spatially-resolved-ly-in-tw-hya/</loc>
@@ -1017,10 +1013,6 @@
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>http://asgard-ari.github.io/publication/journal-article/2025-11-14-high-resolution-spectroscopy-of-a-young-low-metallicity-optically-thin-l-0-02l-star-forming-galaxy-at-z-3-12/</loc>
-    <lastmod>2016-04-01T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>http://asgard-ari.github.io/publication/journal-article/2025-11-14-ly-alpha-spectra-from-multiphase-outflows-and-their-connection-to-shell-models/</loc>
     <lastmod>2016-04-01T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
