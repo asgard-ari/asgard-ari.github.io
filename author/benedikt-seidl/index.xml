@@ -1,24 +1,19 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Benedikt Seidl | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/author/benedikt-seidl/</link>
-      <atom:link href="http://asgard-ari.github.io/author/benedikt-seidl/index.xml" rel="self" type="application/rss+xml" />
-    <description>Benedikt Seidl</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sat, 13 Dec 2025 00:00:00 +0000</lastBuildDate>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>Benedikt Seidl</title>
-      <link>http://asgard-ari.github.io/author/benedikt-seidl/</link>
-    </image>
-    
+    <title>Benedikt Seidl on ASGARD</title>
+    <link>https://asgard-ari.github.io/author/benedikt-seidl/</link>
+    <description>Recent content in Benedikt Seidl on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 13 Dec 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://asgard-ari.github.io/author/benedikt-seidl/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Multi-cloud crushing – the collective survival of cold clouds in galactic outflows</title>
-      <link>http://asgard-ari.github.io/publication/preprint/2025-11-14-multi-cloud-crushing-the-collective-survival-of-cold-clouds-in-galactic-outflows/</link>
-      <pubDate>Sat, 13 Dec 2025 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/publication/preprint/2025-11-14-multi-cloud-crushing-the-collective-survival-of-cold-clouds-in-galactic-outflows/</guid>
-      <description></description>
+      <link>https://asgard-ari.github.io/publication/preprint/2025-11-14-multi-cloud-crushing-the-collective-survival-of-cold-clouds-in-galactic-outflows/</link>
+      <pubDate>Sat, 15 Nov 2025 21:44:37 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/preprint/2025-11-14-multi-cloud-crushing-the-collective-survival-of-cold-clouds-in-galactic-outflows/</guid>
+      <description>Abstract&#xA;The ram-pressure acceleration of cold gas by hot outflows plays a crucial role in the dynamics of multiphase galactic winds. Recent numerical studies incorporating radiative cooling have identified a size threshold for idealized cold clouds to survive w&amp;hellip;</description>
     </item>
-    
   </channel>
 </rss>

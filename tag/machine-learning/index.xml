@@ -1,35 +1,40 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Machine Learning | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/tag/machine-learning/</link>
-      <atom:link href="http://asgard-ari.github.io/tag/machine-learning/index.xml" rel="self" type="application/rss+xml" />
-    <description>Machine Learning</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>Machine Learning</title>
-      <link>http://asgard-ari.github.io/tag/machine-learning/</link>
-    </image>
-    
+    <title>Machine Learning on ASGARD</title>
+    <link>https://asgard-ari.github.io/tag/machine-learning/</link>
+    <description>Recent content in Machine Learning on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 08 Apr 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://asgard-ari.github.io/tag/machine-learning/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Deciphering Spatially Resolved Lyman-Alpha Profiles in Reionization Analogs: The Sunburst Arc at Cosmic Noon</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-04-08-deciphering-spatially-resolved-lyman-alpha-profiles-in-reionization-analogs-the-sunburst-arc-at-cosmic-noon/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-04-08-deciphering-spatially-resolved-lyman-alpha-profiles-in-reionization-analogs-the-sunburst-arc-at-cosmic-noon/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>zELDA: fitting Lyman alpha line profiles using deep learning</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2022-01-18-zelda-fitting-lyman-alpha-line-profiles-using-deep-learning/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2022-01-18-zelda-fitting-lyman-alpha-line-profiles-using-deep-learning/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Lyman-alpha emitters as a probe of the Epoch of Reionization</title>
-      <link>http://asgard-ari.github.io/project/laes-eor/</link>
+      <link>https://asgard-ari.github.io/project/laes-eor/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/laes-eor/</guid>
-      <description>&lt;p&gt;Since Lya is absorbed in the neutral intergalactic medium (IGM), the (non)visibility of Lya emitters can constrain the abundances and sizes of the ionized regions (see cf. Fig. 1 and review Dijkstra, 2014). However, it is not so trivial since radiative transfer effects within the ISM can change the spectrum and make it harder or more difficult to be absorbed in the IGM. The goal of this project is to fold in this information. You would create your own models of the progress of reionization and then to calculate which Ly𝛼 emitting galaxies would be observable. The ultimate hope is to find (maybe using machine learning techniques) the optimal set of information (e.g., clustering, spectral and brightness data) to constrain the EoR.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/laes-eor/</guid>
+      <description>This project explores how intrinsic Lya radiative-transfer effects within galaxies modulate their observability through the neutral IGM, thereby affecting how Lyα emitters trace reionization. By modeling the progress of reionization and predicting which galaxies would be detectable, the project aims to identify — with machine-learning methods — the optimal combination of observables to constrain the EoR.</description>
     </item>
-    
     <item>
       <title>The effect of spectral stacking on the information content</title>
-      <link>http://asgard-ari.github.io/project/stacking/</link>
+      <link>https://asgard-ari.github.io/project/stacking/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/stacking/</guid>
-      <description>&lt;p&gt;Electromagnetic radiation is our primary window to observe galaxies and to constrain our theoretical models. In particular, resonant lines such as Lyman-alpha or MgII play a pivotal role in astrophysics as a tool to study low surface brightness region such as the circumgalactic medium. As the detection of a single object is so challenging, it is common practice to perform &amp;ldquo;stacking&amp;rdquo; of individual object, thus beating down the noise and enhancing the signal. However, from a theoretical perspective it is unclear what the stacking analysis does to the spectral shape or the information contained in the data.
-In this project, we will systematically explore the information content of individual spectra versus stacks. To do so, you will run radiative transfer simulations and assemble individual synthetic spectra, perform a stacking analysis, and build a fitting pipeline to obtain the information contained in the stacks.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/stacking/</guid>
+      <description>This project investigates how stacking resonant-line spectra (e.g. Lyα, Mg II) alters their spectral shape and information content, a key question for interpreting faint circumgalactic emission. By combining radiative-transfer simulations, synthetic spectra, and a dedicated stacking and fitting pipeline, the project will systematically compare the constraints achievable from individual spectra versus stacks.</description>
     </item>
-    
   </channel>
 </rss>

@@ -1,129 +1,68 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Silvia-Almada-Monter | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/author/silvia-almada-monter/</link>
-      <atom:link href="http://asgard-ari.github.io/author/silvia-almada-monter/index.xml" rel="self" type="application/rss+xml" />
-    <description>Silvia-Almada-Monter</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 05 Nov 2026 12:00:00 +0100</lastBuildDate>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>Silvia-Almada-Monter</title>
-      <link>http://asgard-ari.github.io/author/silvia-almada-monter/</link>
-    </image>
-    
+    <title>Silvia-Almada-Monter on ASGARD</title>
+    <link>https://asgard-ari.github.io/author/silvia-almada-monter/</link>
+    <description>Recent content in Silvia-Almada-Monter on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 05 Nov 2026 12:00:00 +0100</lastBuildDate>
+    <atom:link href="https://asgard-ari.github.io/author/silvia-almada-monter/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Goodbye Silvia and welcome Yizhan!</title>
-      <link>http://asgard-ari.github.io/post/2026-11-05-goodbye-silvia-welcome-yizhan/</link>
+      <link>https://asgard-ari.github.io/post/2026-11-05-goodbye-silvia-welcome-yizhan/</link>
       <pubDate>Thu, 05 Nov 2026 12:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/post/2026-11-05-goodbye-silvia-welcome-yizhan/</guid>
-      <description>&lt;p&gt;Some comings and goings in the group!&lt;/p&gt;
-&lt;p&gt;Silvia is leaving us for Edinburgh, where she starts a postdoc at the Institute for Astronomy (IfA). Thank you for everything, Silvia, and all the best!&lt;/p&gt;
-&lt;p&gt;Yizhan is visiting us from Fudan University for the next three months. Welcome to the group, Yizhan! :)&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2026-11-05-goodbye-silvia-welcome-yizhan/</guid>
+      <description>Silvia leaves for a postdoc at the IfA in Edinburgh, and Yizhan joins us as a visitor from Fudan University.</description>
     </item>
-    
     <item>
       <title>Silvia Almada Monter Successfully Defends Her PhD Thesis</title>
-      <link>http://asgard-ari.github.io/post/2026-07-14-silvia-almada-monter-defends-phd/</link>
+      <link>https://asgard-ari.github.io/post/2026-07-14-silvia-almada-monter-defends-phd/</link>
       <pubDate>Tue, 14 Jul 2026 12:00:00 +0200</pubDate>
-      <guid>http://asgard-ari.github.io/post/2026-07-14-silvia-almada-monter-defends-phd/</guid>
-      <description>&lt;p&gt;Silvia Almada Monter successfully defended her PhD thesis today. Congratulations to Silvia on this outstanding achievement — all the best in Edinburgh and for the future!&lt;/p&gt;
-&lt;p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://asgard-ari.github.io/uploads/silvia-defence.jpg&#34; alt=&#34;Silvia after her defence&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;/figure&gt;
-&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2026-07-14-silvia-almada-monter-defends-phd/</guid>
+      <description>Congratulations to Silvia Almada Monter on successfully defending her PhD thesis!</description>
     </item>
-    
     <item>
       <title>Lyman-α escape through anisotropic media</title>
-      <link>http://asgard-ari.github.io/publication/journal-article/2026-03-03-lyman-escape-through-anisotropic-media/</link>
-      <pubDate>Tue, 03 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/publication/journal-article/2026-03-03-lyman-escape-through-anisotropic-media/</guid>
+      <link>https://asgard-ari.github.io/publication/journal-article/2026-03-03-lyman-escape-through-anisotropic-media/</link>
+      <pubDate>Tue, 24 Mar 2026 20:44:03 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2026-03-03-lyman-escape-through-anisotropic-media/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Silvia Almada Monter wins Kippenhahn Prize</title>
-      <link>http://asgard-ari.github.io/post/25-07-22-kippenhahn-prize/</link>
+      <link>https://asgard-ari.github.io/post/25-07-22-kippenhahn-prize/</link>
       <pubDate>Tue, 22 Jul 2025 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/post/25-07-22-kippenhahn-prize/</guid>
-      <description>&lt;p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://asgard-ari.github.io/uploads/silvia-kippenhahn-attached.png&#34; alt=&#34;Silvia Almada Monter wins Kippenhahn Prize&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;/figure&gt;
-&lt;/p&gt;
-&lt;p&gt;The Max Planck Institute for Astrophysics (MPA) has awarded the Rudolf-Kippenhahn-Prize for the best scientific paper by a student to Silvia Almada Monter.&lt;/p&gt;
-&lt;p&gt;Silvia received the award for her paper titled &amp;ldquo;Crossing walls and windows: the curious escape of Lyman-α photons through ionized channels&amp;rdquo;. Her research challenges existing assumptions about how Lyman-alpha photons escape from galaxies, proposing a new physical picture.&lt;/p&gt;
-&lt;p&gt;The prize recognizes originality, scientific impact, and the quality of writing in publications where students made substantial contributions.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/25-07-22-kippenhahn-prize/</guid>
+      <description>The Max Planck Institute for Astrophysics (MPA) awarded the Rudolf-Kippenhahn-Prize for the best scientific paper by a student to Silvia Almada Monter.</description>
     </item>
-    
     <item>
       <title>Crossing walls and windows: the curious escape of Lyman-α photons through ionized channels</title>
-      <link>http://asgard-ari.github.io/publication/journal-article/2024-08-07-crossing-walls-and-windows-the-curious-escape-of-lyman-photons-through-ionized-channels/</link>
-      <pubDate>Wed, 07 Aug 2024 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/publication/journal-article/2024-08-07-crossing-walls-and-windows-the-curious-escape-of-lyman-photons-through-ionized-channels/</guid>
+      <link>https://asgard-ari.github.io/publication/journal-article/2024-08-07-crossing-walls-and-windows-the-curious-escape-of-lyman-photons-through-ionized-channels/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2024-08-07-crossing-walls-and-windows-the-curious-escape-of-lyman-photons-through-ionized-channels/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>A Sun-like star orbiting a black hole</title>
-      <link>http://asgard-ari.github.io/publication/journal-article/2023-01-01-a-sun-like-star-orbiting-a-black-hole/</link>
-      <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/publication/journal-article/2023-01-01-a-sun-like-star-orbiting-a-black-hole/</guid>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-01-01-a-sun-like-star-orbiting-a-black-hole/</link>
+      <pubDate>Mon, 01 Dec 2025 10:28:38 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-01-01-a-sun-like-star-orbiting-a-black-hole/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Unicorns and giraffes in the binary zoo: stripped giants with subgiant companions</title>
-      <link>http://asgard-ari.github.io/publication/journal-article/2022-06-01-unicorns-and-giraffes-in-the-binary-zoo-stripped-giants-with-subgiant-companions/</link>
-      <pubDate>Wed, 01 Jun 2022 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/publication/journal-article/2022-06-01-unicorns-and-giraffes-in-the-binary-zoo-stripped-giants-with-subgiant-companions/</guid>
+      <link>https://asgard-ari.github.io/publication/journal-article/2022-06-01-unicorns-and-giraffes-in-the-binary-zoo-stripped-giants-with-subgiant-companions/</link>
+      <pubDate>Mon, 01 Dec 2025 10:28:38 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2022-06-01-unicorns-and-giraffes-in-the-binary-zoo-stripped-giants-with-subgiant-companions/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>A large TESS sample of short-period ellipsoidal binary candidates</title>
-      <link>http://asgard-ari.github.io/publication/conference-paper/2021-07-01-a-large-tess-sample-of-short-period-ellipsoidal-binary-candidates/</link>
-      <pubDate>Thu, 01 Jul 2021 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/publication/conference-paper/2021-07-01-a-large-tess-sample-of-short-period-ellipsoidal-binary-candidates/</guid>
+      <link>https://asgard-ari.github.io/publication/conference-paper/2021-07-01-a-large-tess-sample-of-short-period-ellipsoidal-binary-candidates/</link>
+      <pubDate>Mon, 01 Dec 2025 10:28:38 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/conference-paper/2021-07-01-a-large-tess-sample-of-short-period-ellipsoidal-binary-candidates/</guid>
       <description></description>
     </item>
-    
   </channel>
 </rss>

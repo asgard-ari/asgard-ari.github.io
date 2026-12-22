@@ -1,164 +1,116 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Projects | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/project/</link>
-      <atom:link href="http://asgard-ari.github.io/project/index.xml" rel="self" type="application/rss+xml" />
-    <description>Projects</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 22 Sep 2025 00:00:00 +0000</lastBuildDate>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>Projects</title>
-      <link>http://asgard-ari.github.io/project/</link>
-    </image>
-    
+    <title>Thesis projects on ASGARD</title>
+    <link>https://asgard-ari.github.io/project/</link>
+    <description>Recent content in Thesis projects on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="https://asgard-ari.github.io/project/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Cold Gas Survival in Galactic Winds</title>
-      <link>http://asgard-ari.github.io/project/cc-extend/</link>
+      <link>https://asgard-ari.github.io/project/cc-extend/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/cc-extend/</guid>
-      <description>&lt;p&gt;Cold gas clouds embedded in hot galactic winds face rapid destruction through hydrodynamic instabilities and turbulent mixing, yet observations show that such gas can survive over large distances. The balance between mixing and radiative cooling is crucial, but previous work has explored only a narrow region of parameter space (e.g., Mach numbers around ~1.5 and density contrasts of ~100).&lt;br&gt;
-In this project, you will run high-resolution hydrodynamical simulations across a broad range of Mach numbers, density contrasts, and cooling efficiencies to determine when and how cold gas can endure. The goal is to produce a survival map of cold clouds in galactic outflows, providing valuable constraints for interpreting observations and improving galaxy-scale models.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/cc-extend/</guid>
+      <description>This project investigates the conditions under which cold gas clouds can persist while being entrained in galactic winds, focusing on the interplay between turbulent mixing and radiative cooling. By extending previous studies beyond the narrow parameter regimes explored so far, it aims to map out the full landscape of cold-gas survival in realistic outflow conditions.</description>
     </item>
-    
     <item>
       <title>How do cosmic rays shape galactic winds?</title>
-      <link>http://asgard-ari.github.io/project/cr-winds-obs/</link>
+      <link>https://asgard-ari.github.io/project/cr-winds-obs/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/cr-winds-obs/</guid>
-      <description>&lt;p&gt;Galactic winds play a key role in regulating galaxy evolution by transporting gas, metals, and energy from galaxies into their surroundings. However, the physical mechanisms driving these outflows remain uncertain. One promising ingredient is cosmic rays, which can provide a distributed source of pressure and accelerate gas more gently than purely thermal feedback. Simulations predict that winds driven without cosmic rays tend to be highly fragmented and clumpy, whereas cosmic ray pressure may lead to smoother and more volume-filling outflows.&lt;/p&gt;
-&lt;p&gt;In this project you will analyze state-of-the-art simulations of galactic winds with and without cosmic rays and compare their predicted properties to observations. Particular emphasis will be placed on quantifying the degree of clumping, the distribution of gas phases, and observable tracers such as emission and absorption lines. The goal is to determine whether current observations favor a significant role for cosmic rays in shaping the structure of galactic winds.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/cr-winds-obs/</guid>
+      <description>This project investigates how cosmic rays influence the structure of galactic winds by comparing simulations with and without cosmic ray feedback. By analyzing the resulting gas morphology, clumping, and observable signatures, it aims to test theoretical predictions against observations of multiphase outflows around galaxies.</description>
     </item>
-    
     <item>
       <title>How numerical methods shape simulated galactic winds</title>
-      <link>http://asgard-ari.github.io/project/winds-code-comparison/</link>
+      <link>https://asgard-ari.github.io/project/winds-code-comparison/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/winds-code-comparison/</guid>
-      <description>&lt;p&gt;Galactic winds are highly multiphase, turbulent, and numerically challenging. Their predicted properties can depend not only on the physical model, but also on the hydrodynamical method used to simulate them. Mesh-free finite-mass methods, Voronoi moving meshes, fixed grids, and adaptive mesh refinement each treat advection, mixing, shocks, and small-scale structure differently, which may affect how winds fragment, cool, and escape from galaxies.&lt;/p&gt;
-&lt;p&gt;In this project you will compare idealized or existing galactic wind simulations performed with different numerical methods. The goal is to quantify how robust key wind properties are across codes, including mass loading, energy loading, temperature and density distributions, phase structure, turbulent mixing, and observable emission or absorption signatures.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/winds-code-comparison/</guid>
+      <description>This project compares galactic wind simulations performed with different hydrodynamical methods, including mesh-free finite-mass, moving-mesh, fixed-grid, and adaptive-mesh approaches. By analyzing wind morphology, phase structure, mixing, and mass loading, it aims to identify which wind properties are robust and which depend on the numerical method.</description>
     </item>
-    
     <item>
       <title>Jet-ISM interactions and radiative energy losses</title>
-      <link>http://asgard-ari.github.io/project/jet-ism/</link>
+      <link>https://asgard-ari.github.io/project/jet-ism/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/jet-ism/</guid>
-      <description>&lt;p&gt;Relativistic jets launched by accreting black holes can have a major impact on the gas in their host galaxies. As they propagate through the dense and highly structured interstellar medium, they inflate bubbles, drive shocks, stir turbulence, and compress or destroy cold gas clouds. However, not all of the injected jet energy necessarily couples efficiently to the galaxy: part of it may be lost through radiative cooling, while in other cases the jet may stall and deposit most of its energy locally.&lt;/p&gt;
-&lt;p&gt;In this project you will perform idealized hydrodynamical or magnetohydrodynamical simulations of a jet propagating through a multiphase ISM. The goal is to measure how the injected energy is partitioned into kinetic, thermal, magnetic, and radiated components, and to determine under which conditions the jet breaks out of the ISM or stalls inside the galaxy.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/jet-ism/</guid>
+      <description>This project studies how energetic jets interact with the turbulent, multiphase interstellar medium of galaxies. By performing hydrodynamical or magnetohydrodynamical simulations, it aims to quantify how much jet energy is radiated away, how efficiently the ISM is heated or stirred, and under which conditions jets stall before escaping the galaxy.</description>
     </item>
-    
     <item>
       <title>Lyman-alpha as a proxy for ionizing photon escape</title>
-      <link>http://asgard-ari.github.io/project/lyalyc/</link>
+      <link>https://asgard-ari.github.io/project/lyalyc/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/lyalyc/</guid>
-      <description>&lt;p&gt;We know that the Universe turned from neutral to ionized in the so-called &amp;lsquo;Epoch of Reionization&amp;rsquo;. However, we do not know yet how the photons that were responsible for this era escaped their host-galaxies as they can be absorbed by gas already inside the galaxies. Luckily for astrophysics, Lyman-alpha photons are susceptible to the same gas as ionizing photons. In this project, you will run your own radiative transfer simulations to figure out a link between the escape of ionizing and Lyman-alpha photons.&lt;/p&gt;
-&lt;p&gt;This is a numerical/theoretical thesis with connection to observations.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/lyalyc/</guid>
+      <description>How ionizing photons escaped the dense neutral hydrogen envelopes of galaxies to reionize the Universe is unknown. This project aims to investiate the issue using Lyman-alpha radiative transfer simulations and a comparison with data.</description>
     </item>
-    
     <item>
       <title>Lyman-alpha emitters as a probe of the Epoch of Reionization</title>
-      <link>http://asgard-ari.github.io/project/laes-eor/</link>
+      <link>https://asgard-ari.github.io/project/laes-eor/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/laes-eor/</guid>
-      <description>&lt;p&gt;Since Lya is absorbed in the neutral intergalactic medium (IGM), the (non)visibility of Lya emitters can constrain the abundances and sizes of the ionized regions (see cf. Fig. 1 and review Dijkstra, 2014). However, it is not so trivial since radiative transfer effects within the ISM can change the spectrum and make it harder or more difficult to be absorbed in the IGM. The goal of this project is to fold in this information. You would create your own models of the progress of reionization and then to calculate which Ly𝛼 emitting galaxies would be observable. The ultimate hope is to find (maybe using machine learning techniques) the optimal set of information (e.g., clustering, spectral and brightness data) to constrain the EoR.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/laes-eor/</guid>
+      <description>This project explores how intrinsic Lya radiative-transfer effects within galaxies modulate their observability through the neutral IGM, thereby affecting how Lyα emitters trace reionization. By modeling the progress of reionization and predicting which galaxies would be detectable, the project aims to identify — with machine-learning methods — the optimal combination of observables to constrain the EoR.</description>
     </item>
-    
     <item>
       <title>Lyman-alpha pumping during the dark ages</title>
-      <link>http://asgard-ari.github.io/project/lya-pumping/</link>
+      <link>https://asgard-ari.github.io/project/lya-pumping/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/lya-pumping/</guid>
-      <description>&lt;p&gt;The next generation of telescopes such as the SKA target the 21cm spinflip transition line of neutral hydrogen to map out the Epoch of Reionization (EoR). Ly𝛼 scattering changes the state of hydrogen and thus affects the 21cm signal through the so-called Wouthuysen–Field effect. While this effect is known since a long time, models studying it are very rudimentary. This is because the range of scales (≪pc mean free path of Ly𝛼 photons to &amp;gt;Mpc coherent regions in the EoR) is simply too large to model the effect correctly. In this project, you will run Ly𝛼 radiative transfer simulations of models of galaxies and their surroundings, record the scattering rates and try to find prescriptions to model this effect correctly in larger scale EoR simulations where the gas and radiative transfer around galaxies cannot properly be resolved.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/lya-pumping/</guid>
+      <description>This project uses Ly𝛼 radiative-transfer simulations of galaxies and their environments to quantify Wouthuysen–Field coupling and derive sub-grid prescriptions for large-scale 21 cm/EoR simulations. The aim is to bridge the vast scale gap—from sub-pc Ly𝛼 scattering to Mpc-scale reionization structures—so upcoming 21 cm experiments can model this effect accurately.</description>
     </item>
-    
     <item>
       <title>Modeling gas clouds in the vicinity of a black hole</title>
-      <link>http://asgard-ari.github.io/project/g2-cloud/</link>
+      <link>https://asgard-ari.github.io/project/g2-cloud/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/g2-cloud/</guid>
-      <description>&lt;p&gt;Gas clouds such as G2 orbit the central supermassive black hole of the Milky Way. On their journey they are subject to extreme gravitational acceleration which disrupts them eventually before the gas reaches the black hole. Counteracting this fragmentation is radiative cooling which &amp;ndash; aided by turbulent mixing &amp;ndash; continuously creates new, cold gas and effectively keeps the gas cloud &amp;ldquo;alive&amp;rdquo;.
-In this project you will perform hydrodynamical simulations to study the evolution of a gas cloud subject to gravitational fragmentation with the inclusion of gravitational cooling.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/g2-cloud/</guid>
+      <description>This project studies how gas clouds orbiting the Galactic Centre evolve under strong tidal forces, fragmentation, and radiative cooling. By performing hydrodynamical simulations that include gravitational fragmentation and cooling-driven condensation, it aims to understand the conditions under which such clouds survive or dissipate.</description>
     </item>
-    
     <item>
       <title>OVI resonant scattering?</title>
-      <link>http://asgard-ari.github.io/project/ovi-rt/</link>
+      <link>https://asgard-ari.github.io/project/ovi-rt/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/ovi-rt/</guid>
-      <description>&lt;p&gt;Recent observations have revealed extended halos of O VI emission around galaxies, tracing gas at temperatures of roughly a few hundred thousand Kelvin in the circumgalactic medium. However, the physical origin of this emission remains uncertain. While O VI photons may be produced locally through collisional excitation or recombination, they may also undergo resonant scattering, redistributing photons over large distances and altering the observed morphology and spectral signatures.&lt;/p&gt;
-&lt;p&gt;In this project you will develop and apply radiative transfer models for O VI emission and scattering in realistic circumgalactic gas distributions. The goal is to predict spectra, line profiles, and surface brightness distributions, and to determine whether the observed O VI halos can plausibly arise from resonant scattering or require substantial in-situ emission throughout the halo.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/ovi-rt/</guid>
+      <description>This project investigates whether the extended O VI emission observed around galaxies can be explained by resonant radiative transfer. By combining radiative transfer calculations with models of the circumgalactic medium, it aims to predict observable spectra and surface brightness profiles and assess the importance of scattering in shaping O VI halos.</description>
     </item>
-    
     <item>
       <title>Radiation Pressure–Driven Acceleration and Survival of Cold Gas</title>
-      <link>http://asgard-ari.github.io/project/cc-radiation-pressure/</link>
+      <link>https://asgard-ari.github.io/project/cc-radiation-pressure/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/cc-radiation-pressure/</guid>
-      <description>&lt;p&gt;Radiation pressure from young stars or AGN is often invoked as a mechanism to accelerate cold gas, yet its role in enabling — or preventing — the long-term survival of this gas remains poorly understood. Competing processes such as shear, instabilities, and radiative cooling complicate the dynamics, and current theories do not reliably predict when radiation pressure helps preserve clouds versus tearing them apart.&lt;br&gt;
-In this project, you will conduct radiation–hydrodynamic simulations to study how cold gas clouds respond to radiation pressure under a range of luminosities, optical depths, and ambient conditions. By identifying the regimes in which clouds accelerate, remain coherent, or fragment, the project will shed light on the physical pathways through which radiation pressure shapes multiphase outflows.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/cc-radiation-pressure/</guid>
+      <description>This project explores how radiation pressure accelerates cold gas and determines the conditions under which such gas can withstand shear forces and remain intact. Using radiation–hydrodynamic simulations, it aims to clarify when radiation pressure aids entrainment versus when it leads to cloud disruption.</description>
     </item>
-    
     <item>
       <title>Stability of Cold Streams in the Circumgalactic Medium</title>
-      <link>http://asgard-ari.github.io/project/cold-streams-lss/</link>
+      <link>https://asgard-ari.github.io/project/cold-streams-lss/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/cold-streams-lss/</guid>
-      <description>&lt;p&gt;Cold streams are believed to supply a major fraction of the gas that fuels galaxy growth at high redshift, yet their stability as they penetrate the hot circumgalactic medium remains an open question. While analytical models and idealized simulations provide criteria for when streams should survive or fragment, it is unclear how these predictions translate to the complex, dynamical environments found in realistic halos.&lt;br&gt;
-In this project, you will use large-volume cosmological simulations to identify and extract cold streams, characterize their thermodynamic and kinematic properties, and systematically compare them to theoretical survival criteria. This work will clarify the physical conditions that regulate stream persistence and help connect idealized stability models to the multiphase structure of the CGM.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/cold-streams-lss/</guid>
+      <description>This project investigates the survival of cold, filamentary streams feeding galaxies at high redshift by comparing their properties in cosmological simulations with existing analytical and small-scale stability criteria. The aim is to test how well theoretical predictions hold under realistic CGM conditions.</description>
     </item>
-    
     <item>
       <title>The effect of spectral stacking on the information content</title>
-      <link>http://asgard-ari.github.io/project/stacking/</link>
+      <link>https://asgard-ari.github.io/project/stacking/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/stacking/</guid>
-      <description>&lt;p&gt;Electromagnetic radiation is our primary window to observe galaxies and to constrain our theoretical models. In particular, resonant lines such as Lyman-alpha or MgII play a pivotal role in astrophysics as a tool to study low surface brightness region such as the circumgalactic medium. As the detection of a single object is so challenging, it is common practice to perform &amp;ldquo;stacking&amp;rdquo; of individual object, thus beating down the noise and enhancing the signal. However, from a theoretical perspective it is unclear what the stacking analysis does to the spectral shape or the information contained in the data.
-In this project, we will systematically explore the information content of individual spectra versus stacks. To do so, you will run radiative transfer simulations and assemble individual synthetic spectra, perform a stacking analysis, and build a fitting pipeline to obtain the information contained in the stacks.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/stacking/</guid>
+      <description>This project investigates how stacking resonant-line spectra (e.g. Lyα, Mg II) alters their spectral shape and information content, a key question for interpreting faint circumgalactic emission. By combining radiative-transfer simulations, synthetic spectra, and a dedicated stacking and fitting pipeline, the project will systematically compare the constraints achievable from individual spectra versus stacks.</description>
     </item>
-    
     <item>
       <title>The impact of adaptive mesh refinement on astrophysical turbulence</title>
-      <link>http://asgard-ari.github.io/project/turbulence-amr/</link>
+      <link>https://asgard-ari.github.io/project/turbulence-amr/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/turbulence-amr/</guid>
-      <description>&lt;p&gt;Turbulence plays a central role in many astrophysical systems, ranging from the interstellar medium and galaxy clusters to stellar atmospheres and accretion flows. Because fully resolving all relevant scales is computationally impossible, many simulations employ adaptive mesh refinement (AMR), which dynamically increases the resolution only where it is deemed necessary. While this approach greatly reduces computational cost, it may also influence the turbulent cascade and the resulting gas structure.&lt;/p&gt;
-&lt;p&gt;In this project you will perform and analyze turbulence simulations using different refinement strategies. By comparing quantities such as velocity power spectra, density distributions, turbulent dissipation rates, and mixing efficiencies, you will investigate how adaptive meshes affect the statistical properties of turbulence and identify potential biases introduced by commonly used refinement criteria.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/turbulence-amr/</guid>
+      <description>This project investigates how adaptive mesh refinement influences the statistical properties of turbulence in numerical simulations. By comparing simulations with different refinement strategies, it aims to determine how reliably adaptive methods capture turbulent cascades, mixing, and small-scale structure formation.</description>
     </item>
-    
     <item>
       <title>Thermal Instability and Heating Mechanisms in Stratified Atmospheres</title>
-      <link>http://asgard-ari.github.io/project/ti-stratified/</link>
+      <link>https://asgard-ari.github.io/project/ti-stratified/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/ti-stratified/</guid>
-      <description>&lt;p&gt;Thermal instability (TI) in stratified atmospheres is believed to play a central role in producing the cold gas observed in galaxy clusters’ intracluster medium. A key but poorly understood ingredient is the form of heating that balances cooling: previous work has typically assumed highly idealized, spatially uniform “magic heating” to maintain global thermal equilibrium.&lt;br&gt;
-In this project, you will explore TI both theoretically and with numerical simulations, replacing such ad hoc heating prescriptions with more realistic, physically motivated models. By mapping how different heating mechanisms influence condensation, stability criteria, and cold-gas morphology, this work will help build a more robust understanding of how multiphase structure forms in cluster atmospheres.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/ti-stratified/</guid>
+      <description>This project investigates how different, more realistic forms of heating regulate thermal instability in stratified atmospheres such as the intracluster medium, moving beyond the highly idealized ‘magic heating’ used in previous studies. Combining theoretical analysis with numerical simulations, it aims to clarify when and how cold gas can condense out of a hot, gravitationally stratified plasma.</description>
     </item>
-    
     <item>
       <title>Thermal Instability in Turbulent Multiphase Media</title>
-      <link>http://asgard-ari.github.io/project/ti-turb/</link>
+      <link>https://asgard-ari.github.io/project/ti-turb/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/ti-turb/</guid>
-      <description>&lt;p&gt;Thermal instability plays a key role in shaping the multiphase structure of the ISM, CGM, and ICM, yet its onset within turbulent environments remains poorly understood. In supersonic and subsonic turbulence, compressed regions can cool rapidly and condense, but the precise conditions for when and where this occurs are not well established.&lt;br&gt;
-In this project, you will perform turbulent-box simulations and follow the thermodynamic trajectories of gas parcels to determine how turbulence seeds and amplifies thermal instability. The goal is to build a predictive framework connecting local dynamical conditions—compression, cooling times, and turbulent driving—to the formation of cold gas in astrophysical environments.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/ti-turb/</guid>
+      <description>This project examines how and where thermal instability develops within turbulent flows in the ISM, CGM, and ICM by identifying the conditions under which compressed regions cool and condense. Using turbulent-box simulations that track the evolution of individual gas parcels, it aims to map out the pathways through which turbulence drives multiphase structure.</description>
     </item>
-    
   </channel>
 </rss>

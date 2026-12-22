@@ -1,32 +1,26 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Fernando Hidalgo Pineda | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/author/fernando-hidalgo-pineda/</link>
-      <atom:link href="http://asgard-ari.github.io/author/fernando-hidalgo-pineda/index.xml" rel="self" type="application/rss+xml" />
-    <description>Fernando Hidalgo Pineda</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 06 Apr 2026 00:00:00 +0000</lastBuildDate>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>Fernando Hidalgo Pineda</title>
-      <link>http://asgard-ari.github.io/author/fernando-hidalgo-pineda/</link>
-    </image>
-    
+    <title>Fernando Hidalgo Pineda on ASGARD</title>
+    <link>https://asgard-ari.github.io/author/fernando-hidalgo-pineda/</link>
+    <description>Recent content in Fernando Hidalgo Pineda on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 06 Apr 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://asgard-ari.github.io/author/fernando-hidalgo-pineda/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>The Launching of Galactic Winds from a Multiphase ISM</title>
-      <link>http://asgard-ari.github.io/publication/journal-article/2026-03-19-the-launching-of-galactic-winds-from-a-multiphase-ism/</link>
-      <pubDate>Mon, 06 Apr 2026 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/publication/journal-article/2026-03-19-the-launching-of-galactic-winds-from-a-multiphase-ism/</guid>
+      <link>https://asgard-ari.github.io/publication/journal-article/2026-03-19-the-launching-of-galactic-winds-from-a-multiphase-ism/</link>
+      <pubDate>Tue, 24 Mar 2026 20:44:00 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2026-03-19-the-launching-of-galactic-winds-from-a-multiphase-ism/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Better together: the complex interplay between radiative cooling and magnetic draping</title>
-      <link>http://asgard-ari.github.io/publication/journal-article/2023-10-28-better-together-the-complex-interplay-between-radiative-cooling-and-magnetic-draping/</link>
-      <pubDate>Sat, 28 Oct 2023 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/publication/journal-article/2023-10-28-better-together-the-complex-interplay-between-radiative-cooling-and-magnetic-draping/</guid>
-      <description></description>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-10-28-better-together-the-complex-interplay-between-radiative-cooling-and-magnetic-draping/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-10-28-better-together-the-complex-interplay-between-radiative-cooling-and-magnetic-draping/</guid>
+      <description>ABSTRACT&#xA;Rapidly outflowing cold H i gas is ubiquitously observed to be cospatial with a hot phase in galactic winds, yet the ablation time of cold gas by the hot phase should be much shorter than the acceleration time. Previous work showed efficient radiative cool&amp;hellip;</description>
     </item>
-    
   </channel>
 </rss>

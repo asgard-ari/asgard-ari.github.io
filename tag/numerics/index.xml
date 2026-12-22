@@ -1,36 +1,68 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Numerics | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/tag/numerics/</link>
-      <atom:link href="http://asgard-ari.github.io/tag/numerics/index.xml" rel="self" type="application/rss+xml" />
-    <description>Numerics</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>Numerics</title>
-      <link>http://asgard-ari.github.io/tag/numerics/</link>
-    </image>
-    
+    <title>Numerics on ASGARD</title>
+    <link>https://asgard-ari.github.io/tag/numerics/</link>
+    <description>Recent content in Numerics on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 01 Jun 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://asgard-ari.github.io/tag/numerics/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The (limited) effect of viscosity in multiphase turbulent mixing</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2026-06-01-the-limited-effect-of-viscosity-in-multiphase-turbulent-mixing/</link>
+      <pubDate>Mon, 22 Jun 2026 18:59:46 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2026-06-01-the-limited-effect-of-viscosity-in-multiphase-turbulent-mixing/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>MOGLI: model for multiphase gas using multifluid hydrodynamics</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-24-mogli-model-for-multiphase-gas-using-multifluid-hydrodynamics/</link>
+      <pubDate>Tue, 09 Dec 2025 22:22:49 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-24-mogli-model-for-multiphase-gas-using-multifluid-hydrodynamics/</guid>
+      <description>ABSTRACT&#xA;Multiphase gas, with hot ($\sim 10^6$ K) and cold ($\sim 10^4$ K) gas, is ubiquitous in astrophysical media across a wide range of scales. However, simulating multiphase gas has been a long-standing challenge, due to large separation between the size of&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Survival and mass growth of cold gas in a turbulent, multiphase medium</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2022-02-03-survival-and-mass-growth-of-cold-gas-in-a-turbulent-multiphase-medium/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2022-02-03-survival-and-mass-growth-of-cold-gas-in-a-turbulent-multiphase-medium/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>zELDA: fitting Lyman alpha line profiles using deep learning</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2022-01-18-zelda-fitting-lyman-alpha-line-profiles-using-deep-learning/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2022-01-18-zelda-fitting-lyman-alpha-line-profiles-using-deep-learning/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Radiative mixing layers: insights from turbulent combustion</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2021-02-17-radiative-mixing-layers-insights-from-turbulent-combustion/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2021-02-17-radiative-mixing-layers-insights-from-turbulent-combustion/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Is multiphase gas cloudy or misty?</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2020-05-01-is-multiphase-gas-cloudy-or-misty/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2020-05-01-is-multiphase-gas-cloudy-or-misty/</guid>
+      <description></description>
+    </item>
     <item>
       <title>How numerical methods shape simulated galactic winds</title>
-      <link>http://asgard-ari.github.io/project/winds-code-comparison/</link>
+      <link>https://asgard-ari.github.io/project/winds-code-comparison/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/winds-code-comparison/</guid>
-      <description>&lt;p&gt;Galactic winds are highly multiphase, turbulent, and numerically challenging. Their predicted properties can depend not only on the physical model, but also on the hydrodynamical method used to simulate them. Mesh-free finite-mass methods, Voronoi moving meshes, fixed grids, and adaptive mesh refinement each treat advection, mixing, shocks, and small-scale structure differently, which may affect how winds fragment, cool, and escape from galaxies.&lt;/p&gt;
-&lt;p&gt;In this project you will compare idealized or existing galactic wind simulations performed with different numerical methods. The goal is to quantify how robust key wind properties are across codes, including mass loading, energy loading, temperature and density distributions, phase structure, turbulent mixing, and observable emission or absorption signatures.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/winds-code-comparison/</guid>
+      <description>This project compares galactic wind simulations performed with different hydrodynamical methods, including mesh-free finite-mass, moving-mesh, fixed-grid, and adaptive-mesh approaches. By analyzing wind morphology, phase structure, mixing, and mass loading, it aims to identify which wind properties are robust and which depend on the numerical method.</description>
     </item>
-    
     <item>
       <title>The impact of adaptive mesh refinement on astrophysical turbulence</title>
-      <link>http://asgard-ari.github.io/project/turbulence-amr/</link>
+      <link>https://asgard-ari.github.io/project/turbulence-amr/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/turbulence-amr/</guid>
-      <description>&lt;p&gt;Turbulence plays a central role in many astrophysical systems, ranging from the interstellar medium and galaxy clusters to stellar atmospheres and accretion flows. Because fully resolving all relevant scales is computationally impossible, many simulations employ adaptive mesh refinement (AMR), which dynamically increases the resolution only where it is deemed necessary. While this approach greatly reduces computational cost, it may also influence the turbulent cascade and the resulting gas structure.&lt;/p&gt;
-&lt;p&gt;In this project you will perform and analyze turbulence simulations using different refinement strategies. By comparing quantities such as velocity power spectra, density distributions, turbulent dissipation rates, and mixing efficiencies, you will investigate how adaptive meshes affect the statistical properties of turbulence and identify potential biases introduced by commonly used refinement criteria.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/turbulence-amr/</guid>
+      <description>This project investigates how adaptive mesh refinement influences the statistical properties of turbulence in numerical simulations. By comparing simulations with different refinement strategies, it aims to determine how reliably adaptive methods capture turbulent cascades, mixing, and small-scale structure formation.</description>
     </item>
-    
   </channel>
 </rss>

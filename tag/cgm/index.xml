@@ -1,76 +1,215 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>CGM | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/tag/cgm/</link>
-      <atom:link href="http://asgard-ari.github.io/tag/cgm/index.xml" rel="self" type="application/rss+xml" />
-    <description>CGM</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>CGM</title>
-      <link>http://asgard-ari.github.io/tag/cgm/</link>
-    </image>
-    
+    <title>CGM on ASGARD</title>
+    <link>https://asgard-ari.github.io/tag/cgm/</link>
+    <description>Recent content in CGM on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://asgard-ari.github.io/tag/cgm/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Impact of Circumgalactic Rotation on Lya Radiative Transfer</title>
+      <link>https://asgard-ari.github.io/publication/preprint/2026-12-17-the-impact-of-circumgalactic-rotation-on-lya-radiative-transfer/</link>
+      <pubDate>Sat, 19 Dec 2026 20:09:22 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/preprint/2026-12-17-the-impact-of-circumgalactic-rotation-on-lya-radiative-transfer/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The (limited) effect of viscosity in multiphase turbulent mixing</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2026-06-01-the-limited-effect-of-viscosity-in-multiphase-turbulent-mixing/</link>
+      <pubDate>Mon, 22 Jun 2026 18:59:46 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2026-06-01-the-limited-effect-of-viscosity-in-multiphase-turbulent-mixing/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Simulations of multi-phase gas in and around galaxies</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2026-04-28-simulations-of-multi-phase-gas-in-and-around-galaxies/</link>
+      <pubDate>Mon, 22 Jun 2026 18:59:46 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2026-04-28-simulations-of-multi-phase-gas-in-and-around-galaxies/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Kinematics of H i and O vi Absorbers: Insights into the Turbulence Driver of the Multiphase Circumgalactic Medium</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2026-03-20-kinematics-of-h-i-and-o-vi-absorbers-insights-into-the-turbulence-driver-of-the-multiphase-circumgalactic-medium/</link>
+      <pubDate>Tue, 24 Mar 2026 20:44:29 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2026-03-20-kinematics-of-h-i-and-o-vi-absorbers-insights-into-the-turbulence-driver-of-the-multiphase-circumgalactic-medium/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The MUSE Ultra Deep Field (MUDF)</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2026-03-01-the-muse-ultra-deep-field-mudf/</link>
+      <pubDate>Tue, 24 Mar 2026 20:44:29 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2026-03-01-the-muse-ultra-deep-field-mudf/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Multi-cloud crushing – the collective survival of cold clouds in galactic outflows</title>
+      <link>https://asgard-ari.github.io/publication/preprint/2025-11-14-multi-cloud-crushing-the-collective-survival-of-cold-clouds-in-galactic-outflows/</link>
+      <pubDate>Sat, 15 Nov 2025 21:44:37 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/preprint/2025-11-14-multi-cloud-crushing-the-collective-survival-of-cold-clouds-in-galactic-outflows/</guid>
+      <description>Abstract&#xA;The ram-pressure acceleration of cold gas by hot outflows plays a crucial role in the dynamics of multiphase galactic winds. Recent numerical studies incorporating radiative cooling have identified a size threshold for idealized cold clouds to survive w&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Synergistic Radiative Transfer Modeling of Mg II and Lyα Emission in Multiphase, Clumpy Galactic Environments: Application to Low-redshift Lyman Continuum Leakers</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-09-20-synergistic-radiative-transfer-modeling-of-mg-ii-and-ly-emission-in-multiphase-clumpy-galactic-environments-application-to-low-redshift-lyman-continuum-leakers/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-09-20-synergistic-radiative-transfer-modeling-of-mg-ii-and-ly-emission-in-multiphase-clumpy-galactic-environments-application-to-low-redshift-lyman-continuum-leakers/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Modelling Mg ii resonance doublet spectra from star-forming galaxies at z ∼ 1</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-08-07-modelling-mg-ii-resonance-doublet-spectra-from-star-forming-galaxies-at-z-1/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-08-07-modelling-mg-ii-resonance-doublet-spectra-from-star-forming-galaxies-at-z-1/</guid>
+      <description>Abstract&#xA;We investigate the properties of cold gas at $10^4~\rm K$ around star-forming galaxies at z  ~  1 using Mg II spectra through radiative transfer modeling. We utilize a comprehensive dataset of 624 galaxies from the MAGG and MUDF programs. We focus on Mg II&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Constraining the geometry of the gas surrounding a typical galaxy at z = 3.4 with Lyα polarization</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-constraining-the-geometry-of-the-gas-surrounding-a-typical-galaxy-at-z-3-4-with-ly-polarization/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-constraining-the-geometry-of-the-gas-surrounding-a-typical-galaxy-at-z-3-4-with-ly-polarization/</guid>
+      <description>Lyman-α (Lyα) emission is the intrinsically strongest tracer of recombining ionized hydrogen in young star-forming galaxies, but its origin is still debated. Lyα arises when emitted photons scatter in neutral hydrogen, with each scattering event changing their propagation directi&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Beyond radial profiles: using log-normal distributions to model the multiphase circumgalactic medium</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2024-06-14-beyond-radial-profiles-using-log-normal-distributions-to-model-the-multiphase-circumgalactic-medium/</link>
+      <pubDate>Sun, 16 Nov 2025 09:56:25 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2024-06-14-beyond-radial-profiles-using-log-normal-distributions-to-model-the-multiphase-circumgalactic-medium/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ram pressure stripping in clusters: gravity can bind the ISM but not the CGM</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2024-06-05-ram-pressure-stripping-in-clusters-gravity-can-bind-the-ism-but-not-the-cgm/</link>
+      <pubDate>Sun, 16 Nov 2025 09:56:25 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2024-06-05-ram-pressure-stripping-in-clusters-gravity-can-bind-the-ism-but-not-the-cgm/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Erratum: “The Circumgalactic Medium of Extreme Emission Line Galaxies at z ∼ 2: Resolved Spectroscopy and Radiative Transfer Modeling of Spatially Extended Lyα Emission in the KBSS-KCWI Survey” (2023, ApJ, 953, 118)*</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2024-01-01-erratum-the-circumgalactic-medium-of-extreme-emission-line-galaxies-at-z-2-resolved-spectroscopy-and-radiative-transfer-modeling-of-spatially-extended-ly-emission-in-the-kbss-kcwi-survey-2023-apj-953-/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2024-01-01-erratum-the-circumgalactic-medium-of-extreme-emission-line-galaxies-at-z-2-resolved-spectroscopy-and-radiative-transfer-modeling-of-spatially-extended-ly-emission-in-the-kbss-kcwi-survey-2023-apj-953-/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Multiphase fragmentation: molecular shattering</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-08-21-multiphase-fragmentation-molecular-shattering/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-08-21-multiphase-fragmentation-molecular-shattering/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The Circumgalactic Medium of Extreme Emission Line Galaxies at z∼2: Resolved Spectroscopy and Radiative Transfer Modeling of Spatially Extended Lyα Emission in the KBSS-KCWI Survey*</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-08-01-the-circumgalactic-medium-of-extreme-emission-line-galaxies-at-z-2-resolved-spectroscopy-and-radiative-transfer-modeling-of-spatially-extended-ly-emission-in-the-kbss-kcwi-survey/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-08-01-the-circumgalactic-medium-of-extreme-emission-line-galaxies-at-z-2-resolved-spectroscopy-and-radiative-transfer-modeling-of-spatially-extended-ly-emission-in-the-kbss-kcwi-survey/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cooling-driven coagulation</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-07-04-cooling-driven-coagulation/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-07-04-cooling-driven-coagulation/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Radiative Transfer in Lyα Nebulae. I. Modeling a Continuous or Clumpy Spherical Halo with a Central Source</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-03-01-radiative-transfer-in-ly-nebulae-i-modeling-a-continuous-or-clumpy-spherical-halo-with-a-central-source/</link>
+      <pubDate>Sun, 16 Nov 2025 09:56:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-03-01-radiative-transfer-in-ly-nebulae-i-modeling-a-continuous-or-clumpy-spherical-halo-with-a-central-source/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Radiative Turbulent Mixing Layers and the Survival of Magellanic Debris</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2022-07-01-radiative-turbulent-mixing-layers-and-the-survival-of-magellanic-debris/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2022-07-01-radiative-turbulent-mixing-layers-and-the-survival-of-magellanic-debris/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Survival and mass growth of cold gas in a turbulent, multiphase medium</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2022-02-03-survival-and-mass-growth-of-cold-gas-in-a-turbulent-multiphase-medium/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2022-02-03-survival-and-mass-growth-of-cold-gas-in-a-turbulent-multiphase-medium/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The survival of multiphase dusty clouds in hot winds</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2021-12-21-the-survival-of-multiphase-dusty-clouds-in-hot-winds/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2021-12-21-the-survival-of-multiphase-dusty-clouds-in-hot-winds/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The Lyman Alpha Spectral Database (LASD)</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-the-lyman-alpha-spectral-database-lasd/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-the-lyman-alpha-spectral-database-lasd/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>How cold gas continuously entrains mass and momentum from a hot wind</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2020-02-21-how-cold-gas-continuously-entrains-mass-and-momentum-from-a-hot-wind/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2020-02-21-how-cold-gas-continuously-entrains-mass-and-momentum-from-a-hot-wind/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Line Formation of Lyα in Clumpy Circumgalactic and Intergalactic Media</title>
+      <link>https://asgard-ari.github.io/publication/conference-paper/2020-01-01-line-formation-of-ly-in-clumpy-circumgalactic-and-intergalactic-media/</link>
+      <pubDate>Sun, 16 Nov 2025 09:56:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/conference-paper/2020-01-01-line-formation-of-ly-in-clumpy-circumgalactic-and-intergalactic-media/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Slicing the cool circumgalactic medium along the major axis of a star-forming galaxy at z = 0.7</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-slicing-the-cool-circumgalactic-medium-along-the-major-axis-of-a-star-forming-galaxy-at-z-0-7/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-slicing-the-cool-circumgalactic-medium-along-the-major-axis-of-a-star-forming-galaxy-at-z-0-7/</guid>
+      <description></description>
+    </item>
     <item>
       <title>How do cosmic rays shape galactic winds?</title>
-      <link>http://asgard-ari.github.io/project/cr-winds-obs/</link>
+      <link>https://asgard-ari.github.io/project/cr-winds-obs/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/cr-winds-obs/</guid>
-      <description>&lt;p&gt;Galactic winds play a key role in regulating galaxy evolution by transporting gas, metals, and energy from galaxies into their surroundings. However, the physical mechanisms driving these outflows remain uncertain. One promising ingredient is cosmic rays, which can provide a distributed source of pressure and accelerate gas more gently than purely thermal feedback. Simulations predict that winds driven without cosmic rays tend to be highly fragmented and clumpy, whereas cosmic ray pressure may lead to smoother and more volume-filling outflows.&lt;/p&gt;
-&lt;p&gt;In this project you will analyze state-of-the-art simulations of galactic winds with and without cosmic rays and compare their predicted properties to observations. Particular emphasis will be placed on quantifying the degree of clumping, the distribution of gas phases, and observable tracers such as emission and absorption lines. The goal is to determine whether current observations favor a significant role for cosmic rays in shaping the structure of galactic winds.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/cr-winds-obs/</guid>
+      <description>This project investigates how cosmic rays influence the structure of galactic winds by comparing simulations with and without cosmic ray feedback. By analyzing the resulting gas morphology, clumping, and observable signatures, it aims to test theoretical predictions against observations of multiphase outflows around galaxies.</description>
     </item>
-    
     <item>
       <title>OVI resonant scattering?</title>
-      <link>http://asgard-ari.github.io/project/ovi-rt/</link>
+      <link>https://asgard-ari.github.io/project/ovi-rt/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/ovi-rt/</guid>
-      <description>&lt;p&gt;Recent observations have revealed extended halos of O VI emission around galaxies, tracing gas at temperatures of roughly a few hundred thousand Kelvin in the circumgalactic medium. However, the physical origin of this emission remains uncertain. While O VI photons may be produced locally through collisional excitation or recombination, they may also undergo resonant scattering, redistributing photons over large distances and altering the observed morphology and spectral signatures.&lt;/p&gt;
-&lt;p&gt;In this project you will develop and apply radiative transfer models for O VI emission and scattering in realistic circumgalactic gas distributions. The goal is to predict spectra, line profiles, and surface brightness distributions, and to determine whether the observed O VI halos can plausibly arise from resonant scattering or require substantial in-situ emission throughout the halo.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/ovi-rt/</guid>
+      <description>This project investigates whether the extended O VI emission observed around galaxies can be explained by resonant radiative transfer. By combining radiative transfer calculations with models of the circumgalactic medium, it aims to predict observable spectra and surface brightness profiles and assess the importance of scattering in shaping O VI halos.</description>
     </item>
-    
     <item>
       <title>Stability of Cold Streams in the Circumgalactic Medium</title>
-      <link>http://asgard-ari.github.io/project/cold-streams-lss/</link>
+      <link>https://asgard-ari.github.io/project/cold-streams-lss/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/cold-streams-lss/</guid>
-      <description>&lt;p&gt;Cold streams are believed to supply a major fraction of the gas that fuels galaxy growth at high redshift, yet their stability as they penetrate the hot circumgalactic medium remains an open question. While analytical models and idealized simulations provide criteria for when streams should survive or fragment, it is unclear how these predictions translate to the complex, dynamical environments found in realistic halos.&lt;br&gt;
-In this project, you will use large-volume cosmological simulations to identify and extract cold streams, characterize their thermodynamic and kinematic properties, and systematically compare them to theoretical survival criteria. This work will clarify the physical conditions that regulate stream persistence and help connect idealized stability models to the multiphase structure of the CGM.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/cold-streams-lss/</guid>
+      <description>This project investigates the survival of cold, filamentary streams feeding galaxies at high redshift by comparing their properties in cosmological simulations with existing analytical and small-scale stability criteria. The aim is to test how well theoretical predictions hold under realistic CGM conditions.</description>
     </item>
-    
     <item>
       <title>The effect of spectral stacking on the information content</title>
-      <link>http://asgard-ari.github.io/project/stacking/</link>
+      <link>https://asgard-ari.github.io/project/stacking/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/stacking/</guid>
-      <description>&lt;p&gt;Electromagnetic radiation is our primary window to observe galaxies and to constrain our theoretical models. In particular, resonant lines such as Lyman-alpha or MgII play a pivotal role in astrophysics as a tool to study low surface brightness region such as the circumgalactic medium. As the detection of a single object is so challenging, it is common practice to perform &amp;ldquo;stacking&amp;rdquo; of individual object, thus beating down the noise and enhancing the signal. However, from a theoretical perspective it is unclear what the stacking analysis does to the spectral shape or the information contained in the data.
-In this project, we will systematically explore the information content of individual spectra versus stacks. To do so, you will run radiative transfer simulations and assemble individual synthetic spectra, perform a stacking analysis, and build a fitting pipeline to obtain the information contained in the stacks.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/stacking/</guid>
+      <description>This project investigates how stacking resonant-line spectra (e.g. Lyα, Mg II) alters their spectral shape and information content, a key question for interpreting faint circumgalactic emission. By combining radiative-transfer simulations, synthetic spectra, and a dedicated stacking and fitting pipeline, the project will systematically compare the constraints achievable from individual spectra versus stacks.</description>
     </item>
-    
     <item>
       <title>Thermal Instability and Heating Mechanisms in Stratified Atmospheres</title>
-      <link>http://asgard-ari.github.io/project/ti-stratified/</link>
+      <link>https://asgard-ari.github.io/project/ti-stratified/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/ti-stratified/</guid>
-      <description>&lt;p&gt;Thermal instability (TI) in stratified atmospheres is believed to play a central role in producing the cold gas observed in galaxy clusters’ intracluster medium. A key but poorly understood ingredient is the form of heating that balances cooling: previous work has typically assumed highly idealized, spatially uniform “magic heating” to maintain global thermal equilibrium.&lt;br&gt;
-In this project, you will explore TI both theoretically and with numerical simulations, replacing such ad hoc heating prescriptions with more realistic, physically motivated models. By mapping how different heating mechanisms influence condensation, stability criteria, and cold-gas morphology, this work will help build a more robust understanding of how multiphase structure forms in cluster atmospheres.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/ti-stratified/</guid>
+      <description>This project investigates how different, more realistic forms of heating regulate thermal instability in stratified atmospheres such as the intracluster medium, moving beyond the highly idealized ‘magic heating’ used in previous studies. Combining theoretical analysis with numerical simulations, it aims to clarify when and how cold gas can condense out of a hot, gravitationally stratified plasma.</description>
     </item>
-    
     <item>
       <title>Thermal Instability in Turbulent Multiphase Media</title>
-      <link>http://asgard-ari.github.io/project/ti-turb/</link>
+      <link>https://asgard-ari.github.io/project/ti-turb/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/ti-turb/</guid>
-      <description>&lt;p&gt;Thermal instability plays a key role in shaping the multiphase structure of the ISM, CGM, and ICM, yet its onset within turbulent environments remains poorly understood. In supersonic and subsonic turbulence, compressed regions can cool rapidly and condense, but the precise conditions for when and where this occurs are not well established.&lt;br&gt;
-In this project, you will perform turbulent-box simulations and follow the thermodynamic trajectories of gas parcels to determine how turbulence seeds and amplifies thermal instability. The goal is to build a predictive framework connecting local dynamical conditions—compression, cooling times, and turbulent driving—to the formation of cold gas in astrophysical environments.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/ti-turb/</guid>
+      <description>This project examines how and where thermal instability develops within turbulent flows in the ISM, CGM, and ICM by identifying the conditions under which compressed regions cool and condense. Using turbulent-box simulations that track the evolution of individual gas parcels, it aims to map out the pathways through which turbulence drives multiphase structure.</description>
     </item>
-    
   </channel>
 </rss>

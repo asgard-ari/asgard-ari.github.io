@@ -1,16 +1,11 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Bertalan Szuchovszky | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/author/bertalan-szuchovszky/</link>
-      <atom:link href="http://asgard-ari.github.io/author/bertalan-szuchovszky/index.xml" rel="self" type="application/rss+xml" />
-    <description>Bertalan Szuchovszky</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>Bertalan Szuchovszky</title>
-      <link>http://asgard-ari.github.io/author/bertalan-szuchovszky/</link>
-    </image>
-    
+    <title>Bertalan Szuchovszky on ASGARD</title>
+    <link>https://asgard-ari.github.io/author/bertalan-szuchovszky/</link>
+    <description>Recent content in Bertalan Szuchovszky on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="https://asgard-ari.github.io/author/bertalan-szuchovszky/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>

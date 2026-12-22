@@ -1,26 +1,19 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Scholarship | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/tag/scholarship/</link>
-      <atom:link href="http://asgard-ari.github.io/tag/scholarship/index.xml" rel="self" type="application/rss+xml" />
-    <description>Scholarship</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 20 Apr 2026 12:00:00 +0200</lastBuildDate>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>Scholarship</title>
-      <link>http://asgard-ari.github.io/tag/scholarship/</link>
-    </image>
-    
+    <title>Scholarship on ASGARD</title>
+    <link>https://asgard-ari.github.io/tag/scholarship/</link>
+    <description>Recent content in Scholarship on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 20 Apr 2026 12:00:00 +0200</lastBuildDate>
+    <atom:link href="https://asgard-ari.github.io/tag/scholarship/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Fernando Hidalgo Pineda receives UMass-BW scholarship</title>
-      <link>http://asgard-ari.github.io/post/2026-04-20-fernando-umass-bw-scholarship/</link>
+      <link>https://asgard-ari.github.io/post/2026-04-20-fernando-umass-bw-scholarship/</link>
       <pubDate>Mon, 20 Apr 2026 12:00:00 +0200</pubDate>
-      <guid>http://asgard-ari.github.io/post/2026-04-20-fernando-umass-bw-scholarship/</guid>
-      <description>&lt;p&gt;Fernando Hidalgo Pineda has been selected for a research stay at the University of Massachusetts Amherst in fall 2026, through the Baden-Wurttemberg-UMass coordinated by the University of Hohenheim.&lt;/p&gt;
-&lt;p&gt;He has been awarded a scholarship funded by the Ministry of Science, Research and the Arts, Baden-Wurttemberg, to support the visit. Congratulations, Fernando!&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2026-04-20-fernando-umass-bw-scholarship/</guid>
+      <description>Fernando Hidalgo Pineda has been awarded a Baden-Wurttemberg-UMass scholarship for a research stay at UMass Amherst in fall 2026.</description>
     </item>
-    
   </channel>
 </rss>

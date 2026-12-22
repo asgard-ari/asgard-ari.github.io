@@ -1,36 +1,110 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>ICM | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/tag/icm/</link>
-      <atom:link href="http://asgard-ari.github.io/tag/icm/index.xml" rel="self" type="application/rss+xml" />
-    <description>ICM</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>ICM</title>
-      <link>http://asgard-ari.github.io/tag/icm/</link>
-    </image>
-    
+    <title>ICM on ASGARD</title>
+    <link>https://asgard-ari.github.io/tag/icm/</link>
+    <description>Recent content in ICM on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 28 Apr 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://asgard-ari.github.io/tag/icm/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Simulations of multi-phase gas in and around galaxies</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2026-04-28-simulations-of-multi-phase-gas-in-and-around-galaxies/</link>
+      <pubDate>Mon, 22 Jun 2026 18:59:46 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2026-04-28-simulations-of-multi-phase-gas-in-and-around-galaxies/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Constraining the geometry of the gas surrounding a typical galaxy at z = 3.4 with Lyα polarization</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-constraining-the-geometry-of-the-gas-surrounding-a-typical-galaxy-at-z-3-4-with-ly-polarization/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-constraining-the-geometry-of-the-gas-surrounding-a-typical-galaxy-at-z-3-4-with-ly-polarization/</guid>
+      <description>Lyman-α (Lyα) emission is the intrinsically strongest tracer of recombining ionized hydrogen in young star-forming galaxies, but its origin is still debated. Lyα arises when emitted photons scatter in neutral hydrogen, with each scattering event changing their propagation directi&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Ram pressure stripping in clusters: gravity can bind the ISM but not the CGM</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2024-06-05-ram-pressure-stripping-in-clusters-gravity-can-bind-the-ism-but-not-the-cgm/</link>
+      <pubDate>Sun, 16 Nov 2025 09:56:25 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2024-06-05-ram-pressure-stripping-in-clusters-gravity-can-bind-the-ism-but-not-the-cgm/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The Circumgalactic Medium of Extreme Emission Line Galaxies at z∼2: Resolved Spectroscopy and Radiative Transfer Modeling of Spatially Extended Lyα Emission in the KBSS-KCWI Survey*</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-08-01-the-circumgalactic-medium-of-extreme-emission-line-galaxies-at-z-2-resolved-spectroscopy-and-radiative-transfer-modeling-of-spatially-extended-ly-emission-in-the-kbss-kcwi-survey/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-08-01-the-circumgalactic-medium-of-extreme-emission-line-galaxies-at-z-2-resolved-spectroscopy-and-radiative-transfer-modeling-of-spatially-extended-ly-emission-in-the-kbss-kcwi-survey/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cooling-driven coagulation</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-07-04-cooling-driven-coagulation/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-07-04-cooling-driven-coagulation/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cloudy with a chance of rain: accretion braking of cold clouds</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-02-07-cloudy-with-a-chance-of-rain-accretion-braking-of-cold-clouds/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-02-07-cloudy-with-a-chance-of-rain-accretion-braking-of-cold-clouds/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The survival of multiphase dusty clouds in hot winds</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2021-12-21-the-survival-of-multiphase-dusty-clouds-in-hot-winds/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2021-12-21-the-survival-of-multiphase-dusty-clouds-in-hot-winds/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Revisiting the gas kinematics in SSA22 Lyman-α Blob 1 with radiative transfer modelling in a multiphase, clumpy medium</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2021-02-10-revisiting-the-gas-kinematics-in-ssa22-lyman-blob-1-with-radiative-transfer-modelling-in-a-multiphase-clumpy-medium/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2021-02-10-revisiting-the-gas-kinematics-in-ssa22-lyman-blob-1-with-radiative-transfer-modelling-in-a-multiphase-clumpy-medium/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The MUSE Deep Lensed Field on the Hubble Frontier Field MACS J0416. Star-forming complexes at cosmological distances</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-the-muse-deep-lensed-field-on-the-hubble-frontier-field-macs-j0416-star-forming-complexes-at-cosmological-distances/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-the-muse-deep-lensed-field-on-the-hubble-frontier-field-macs-j0416-star-forming-complexes-at-cosmological-distances/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Estimates of cluster masses in screened modified gravity</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-estimates-of-cluster-masses-in-screened-modified-gravity/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-estimates-of-cluster-masses-in-screened-modified-gravity/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Discovery of an exceptionally bright giant arc at z = 2.369, gravitationally lensed by the Planck cluster PSZ1 G311.65-18.48</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-discovery-of-an-exceptionally-bright-giant-arc-at-z-2-369-gravitationally-lensed-by-the-planck-cluster-psz1-g311-65-18-48/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-discovery-of-an-exceptionally-bright-giant-arc-at-z-2-369-gravitationally-lensed-by-the-planck-cluster-psz1-g311-65-18-48/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Gravitational redshift profiles in the f(R) and symmetron models</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-gravitational-redshift-profiles-in-the-f-r-and-symmetron-models/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-gravitational-redshift-profiles-in-the-f-r-and-symmetron-models/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Thermal Instability and Heating Mechanisms in Stratified Atmospheres</title>
-      <link>http://asgard-ari.github.io/project/ti-stratified/</link>
+      <link>https://asgard-ari.github.io/project/ti-stratified/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/ti-stratified/</guid>
-      <description>&lt;p&gt;Thermal instability (TI) in stratified atmospheres is believed to play a central role in producing the cold gas observed in galaxy clusters’ intracluster medium. A key but poorly understood ingredient is the form of heating that balances cooling: previous work has typically assumed highly idealized, spatially uniform “magic heating” to maintain global thermal equilibrium.&lt;br&gt;
-In this project, you will explore TI both theoretically and with numerical simulations, replacing such ad hoc heating prescriptions with more realistic, physically motivated models. By mapping how different heating mechanisms influence condensation, stability criteria, and cold-gas morphology, this work will help build a more robust understanding of how multiphase structure forms in cluster atmospheres.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/ti-stratified/</guid>
+      <description>This project investigates how different, more realistic forms of heating regulate thermal instability in stratified atmospheres such as the intracluster medium, moving beyond the highly idealized ‘magic heating’ used in previous studies. Combining theoretical analysis with numerical simulations, it aims to clarify when and how cold gas can condense out of a hot, gravitationally stratified plasma.</description>
     </item>
-    
     <item>
       <title>Thermal Instability in Turbulent Multiphase Media</title>
-      <link>http://asgard-ari.github.io/project/ti-turb/</link>
+      <link>https://asgard-ari.github.io/project/ti-turb/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/ti-turb/</guid>
-      <description>&lt;p&gt;Thermal instability plays a key role in shaping the multiphase structure of the ISM, CGM, and ICM, yet its onset within turbulent environments remains poorly understood. In supersonic and subsonic turbulence, compressed regions can cool rapidly and condense, but the precise conditions for when and where this occurs are not well established.&lt;br&gt;
-In this project, you will perform turbulent-box simulations and follow the thermodynamic trajectories of gas parcels to determine how turbulence seeds and amplifies thermal instability. The goal is to build a predictive framework connecting local dynamical conditions—compression, cooling times, and turbulent driving—to the formation of cold gas in astrophysical environments.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/ti-turb/</guid>
+      <description>This project examines how and where thermal instability develops within turbulent flows in the ISM, CGM, and ICM by identifying the conditions under which compressed regions cool and condense. Using turbulent-box simulations that track the evolution of individual gas parcels, it aims to map out the pathways through which turbulence drives multiphase structure.</description>
     </item>
-    
   </channel>
 </rss>

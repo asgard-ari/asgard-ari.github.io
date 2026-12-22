@@ -1,57 +1,40 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Announcement | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/tag/announcement/</link>
-      <atom:link href="http://asgard-ari.github.io/tag/announcement/index.xml" rel="self" type="application/rss+xml" />
-    <description>Announcement</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sun, 15 Nov 2026 09:00:00 +0100</lastBuildDate>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>Announcement</title>
-      <link>http://asgard-ari.github.io/tag/announcement/</link>
-    </image>
-    
+    <title>Announcement on ASGARD</title>
+    <link>https://asgard-ari.github.io/tag/announcement/</link>
+    <description>Recent content in Announcement on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 15 Nov 2026 09:00:00 +0100</lastBuildDate>
+    <atom:link href="https://asgard-ari.github.io/tag/announcement/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Postdoc Position Open</title>
-      <link>http://asgard-ari.github.io/post/2026-11-15-postdoc-position-open/</link>
+      <link>https://asgard-ari.github.io/post/2026-11-15-postdoc-position-open/</link>
       <pubDate>Sun, 15 Nov 2026 09:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/post/2026-11-15-postdoc-position-open/</guid>
-      <description>&lt;p&gt;We are hiring! A new postdoctoral position in the ASGARD group is open: &lt;a href=&#34;https://aas.org/jobregister/ad/a1d3da19&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://aas.org/jobregister/ad/a1d3da19&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Interested candidates should follow the AAS Job Register link for details and application instructions. Also feel free to reach out if there are any questions about the position!&lt;/p&gt;
-&lt;p&gt;ß&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2026-11-15-postdoc-position-open/</guid>
+      <description>We are hiring! A new postdoctoral position in the group is open (see AAS Job Register listing).</description>
     </item>
-    
     <item>
       <title>Fernando Hidalgo Pineda receives UMass-BW scholarship</title>
-      <link>http://asgard-ari.github.io/post/2026-04-20-fernando-umass-bw-scholarship/</link>
+      <link>https://asgard-ari.github.io/post/2026-04-20-fernando-umass-bw-scholarship/</link>
       <pubDate>Mon, 20 Apr 2026 12:00:00 +0200</pubDate>
-      <guid>http://asgard-ari.github.io/post/2026-04-20-fernando-umass-bw-scholarship/</guid>
-      <description>&lt;p&gt;Fernando Hidalgo Pineda has been selected for a research stay at the University of Massachusetts Amherst in fall 2026, through the Baden-Wurttemberg-UMass coordinated by the University of Hohenheim.&lt;/p&gt;
-&lt;p&gt;He has been awarded a scholarship funded by the Ministry of Science, Research and the Arts, Baden-Wurttemberg, to support the visit. Congratulations, Fernando!&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2026-04-20-fernando-umass-bw-scholarship/</guid>
+      <description>Fernando Hidalgo Pineda has been awarded a Baden-Wurttemberg-UMass scholarship for a research stay at UMass Amherst in fall 2026.</description>
     </item>
-    
     <item>
       <title>Numerical/Theoretical Journal Club started!</title>
-      <link>http://asgard-ari.github.io/post/2026-02-09-numerical-theoretical-journal-club/</link>
+      <link>https://asgard-ari.github.io/post/2026-02-09-numerical-theoretical-journal-club/</link>
       <pubDate>Mon, 09 Feb 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/post/2026-02-09-numerical-theoretical-journal-club/</guid>
-      <description>&lt;p&gt;We have started a weekly Numerical/Theoretical Journal Club, organized by Caitlin Doughty and Fernando Hidalgo-Pineda. The club meets every Monday, 14:00–14:30 in the library lounge of ARI. Sessions are informal; everyone is welcome.&lt;/p&gt;
-&lt;p&gt;To be added to the mailing list, for questions or to suggest papers, contact the organizers.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2026-02-09-numerical-theoretical-journal-club/</guid>
+      <description>&lt;p&gt;We have started a weekly Numerical/Theoretical Journal Club, organized by Caitlin Doughty and Fernando Hidalgo-Pineda. The club meets every Monday, 14:00–14:30 in the library lounge of ARI. Sessions are informal; everyone is welcome.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Postdoc Position Open</title>
-      <link>http://asgard-ari.github.io/post/2025-12-03-postdoc-position-open/</link>
+      <link>https://asgard-ari.github.io/post/2025-12-03-postdoc-position-open/</link>
       <pubDate>Wed, 03 Dec 2025 09:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/post/2025-12-03-postdoc-position-open/</guid>
-      <description>&lt;p&gt;A postdoctoral position in the group is open: &lt;a href=&#34;https://aas.org/jobregister/ad/5573c942&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://aas.org/jobregister/ad/5573c942&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Interested candidates should follow the AAS Job Register link for details and application instructions. Also feel free to reach out if there are any questions about the position!&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2025-12-03-postdoc-position-open/</guid>
+      <description>A postdoctoral position is open (see AAS Job Register listing).</description>
     </item>
-    
   </channel>
 </rss>

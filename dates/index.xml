@@ -1,636 +1,446 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Dates | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/dates/</link>
-      <atom:link href="http://asgard-ari.github.io/dates/index.xml" rel="self" type="application/rss+xml" />
-    <description>Dates</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 02 Dec 2026 14:00:00 +0100</lastBuildDate>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>Dates</title>
-      <link>http://asgard-ari.github.io/dates/</link>
-    </image>
-    
+    <title>Group meetings on ASGARD</title>
+    <link>https://asgard-ari.github.io/dates/</link>
+    <description>Recent content in Group meetings on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 02 Dec 2026 14:00:00 +0100</lastBuildDate>
+    <atom:link href="https://asgard-ari.github.io/dates/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Introduction of Tirso Marin-Gilabert &amp; group logistics discussion</title>
-      <link>http://asgard-ari.github.io/dates/2026-12-02-tirso-intro-group-logistics/</link>
+      <link>https://asgard-ari.github.io/dates/2026-12-02-tirso-intro-group-logistics/</link>
       <pubDate>Wed, 02 Dec 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-12-02-tirso-intro-group-logistics/</guid>
-      <description>&lt;ul&gt;
-&lt;li&gt;Quick intro round &amp;amp; intro talk of new postdoc Tirso Marin-Gilabert, ~15+5 min&lt;/li&gt;
-&lt;li&gt;General group logistics discussion (rest of the time)&lt;/li&gt;
-&lt;/ul&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-12-02-tirso-intro-group-logistics/</guid>
+      <description>&lt;ul&gt;&#xA;&lt;li&gt;Quick intro round &amp;amp; intro talk of new postdoc Tirso Marin-Gilabert, ~15+5 min&lt;/li&gt;&#xA;&lt;li&gt;General group logistics discussion (rest of the time)&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
-    
     <item>
       <title>Lucia Haerer &amp; Thibault Vieu (MPIK) — External talks</title>
-      <link>http://asgard-ari.github.io/dates/2026-11-25-lucia-haerer-thibault-vieu/</link>
+      <link>https://asgard-ari.github.io/dates/2026-11-25-lucia-haerer-thibault-vieu/</link>
       <pubDate>Wed, 25 Nov 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-11-25-lucia-haerer-thibault-vieu/</guid>
-      <description>&lt;p&gt;Joined general talk by Lucia &amp;amp; Thibault (MPIK) [~40+15]&lt;/p&gt;
-&lt;p&gt;Title: Interacting winds in star clusters: 3D MHD simulations&lt;/p&gt;
-&lt;p&gt;Abstract: Young star clusters have recently been recognised as cosmic ray sources. We model the interaction of massive-star winds in such clusters using 3D MHD simulations. This lets us characterise the environment in which particles are accelerated and transported. Following a brief introduction of cosmic ray production around star clusters, we present our simulation setup and recent results.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-11-25-lucia-haerer-thibault-vieu/</guid>
+      <description>&lt;p&gt;Joined general talk by Lucia &amp;amp; Thibault (MPIK) [~40+15]&lt;/p&gt;&#xA;&lt;p&gt;Title: Interacting winds in star clusters: 3D MHD simulations&lt;/p&gt;&#xA;&lt;p&gt;Abstract: Young star clusters have recently been recognised as cosmic ray sources. We model the interaction of massive-star winds in such clusters using 3D MHD simulations. This lets us characterise the environment in which particles are accelerated and transported. Following a brief introduction of cosmic ray production around star clusters, we present our simulation setup and recent results.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Groningen FLOW conference recap &amp; LLM workflows discussion</title>
-      <link>http://asgard-ari.github.io/dates/2026-11-18-flow-conference-llm-workflows/</link>
+      <link>https://asgard-ari.github.io/dates/2026-11-18-flow-conference-llm-workflows/</link>
       <pubDate>Wed, 18 Nov 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-11-18-flow-conference-llm-workflows/</guid>
-      <description>&lt;ul&gt;
-&lt;li&gt;Fernando Hidalgo Pineda: recap of the FLOW conference in Groningen, ~10+5 min&lt;/li&gt;
-&lt;li&gt;Discussion on LLM workflows, with an introduction and moderation by Benedikt Seidl&lt;/li&gt;
-&lt;/ul&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-11-18-flow-conference-llm-workflows/</guid>
+      <description>&lt;ul&gt;&#xA;&lt;li&gt;Fernando Hidalgo Pineda: recap of the FLOW conference in Groningen, ~10+5 min&lt;/li&gt;&#xA;&lt;li&gt;Discussion on LLM workflows, with an introduction and moderation by Benedikt Seidl&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
-    
     <item>
       <title>&#34;Bring a plot&#34; / quick project update round</title>
-      <link>http://asgard-ari.github.io/dates/2026-11-11-bring-a-plot-update-round/</link>
+      <link>https://asgard-ari.github.io/dates/2026-11-11-bring-a-plot-update-round/</link>
       <pubDate>Wed, 11 Nov 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-11-11-bring-a-plot-update-round/</guid>
-      <description>&lt;p&gt;&amp;ldquo;Bring a plot&amp;rdquo; / quick project update round.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-11-11-bring-a-plot-update-round/</guid>
+      <description>&lt;p&gt;&amp;ldquo;Bring a plot&amp;rdquo; / quick project update round.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Yizhan Zhang (Fudan University) &amp; Seok-Jun Chang (MPA) — Talks</title>
-      <link>http://asgard-ari.github.io/dates/2026-11-04-yizhan-zhang-seok-jun-chang/</link>
+      <link>https://asgard-ari.github.io/dates/2026-11-04-yizhan-zhang-seok-jun-chang/</link>
       <pubDate>Wed, 04 Nov 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-11-04-yizhan-zhang-seok-jun-chang/</guid>
-      <description>&lt;ul&gt;
-&lt;li&gt;Talk by Yizhan Zhang (Fudan University), ~20+10 min&lt;/li&gt;
-&lt;li&gt;Talk by Seok-Jun Chang (MPA), ~20+10 min&lt;/li&gt;
-&lt;/ul&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-11-04-yizhan-zhang-seok-jun-chang/</guid>
+      <description>&lt;ul&gt;&#xA;&lt;li&gt;Talk by Yizhan Zhang (Fudan University), ~20+10 min&lt;/li&gt;&#xA;&lt;li&gt;Talk by Seok-Jun Chang (MPA), ~20+10 min&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
-    
     <item>
       <title>Quick intro / &#34;bring a plot&#34; round</title>
-      <link>http://asgard-ari.github.io/dates/2026-10-28-bring-a-plot/</link>
+      <link>https://asgard-ari.github.io/dates/2026-10-28-bring-a-plot/</link>
       <pubDate>Wed, 28 Oct 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-10-28-bring-a-plot/</guid>
-      <description>&lt;p&gt;Quick intro / &amp;ldquo;bring a plot&amp;rdquo; round — everyone brings one plot from their current work.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-10-28-bring-a-plot/</guid>
+      <description>&lt;p&gt;Quick intro / &amp;ldquo;bring a plot&amp;rdquo; round — everyone brings one plot from their current work.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Leonard Storcks (IWR, Uni Heidelberg) — External talk &#43; project updates/intros (Bertalan, Tom)</title>
-      <link>http://asgard-ari.github.io/dates/2026-10-21-leonard-storcks-bertalan-tom/</link>
+      <link>https://asgard-ari.github.io/dates/2026-10-21-leonard-storcks-bertalan-tom/</link>
       <pubDate>Wed, 21 Oct 2026 14:00:00 +0200</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-10-21-leonard-storcks-bertalan-tom/</guid>
-      <description>&lt;ul&gt;
-&lt;li&gt;External talk by Leonard Storcks (IWR, Uni Heidelberg), 20+10 min&lt;/li&gt;
-&lt;li&gt;Project updates / intros by Bertalan and Tom&lt;/li&gt;
-&lt;/ul&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-10-21-leonard-storcks-bertalan-tom/</guid>
+      <description>&lt;ul&gt;&#xA;&lt;li&gt;External talk by Leonard Storcks (IWR, Uni Heidelberg), 20+10 min&lt;/li&gt;&#xA;&lt;li&gt;Project updates / intros by Bertalan and Tom&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
-    
     <item>
       <title>Akash Vani — External talk (MPA) &#43; discussion on group initiatives</title>
-      <link>http://asgard-ari.github.io/dates/2026-10-14-akash-vani-group-initiatives/</link>
+      <link>https://asgard-ari.github.io/dates/2026-10-14-akash-vani-group-initiatives/</link>
       <pubDate>Wed, 14 Oct 2026 14:00:00 +0200</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-10-14-akash-vani-group-initiatives/</guid>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;14:00&lt;/strong&gt; External talk by Akash Vani (MPA), 20+10 min — &lt;strong&gt;in the library lounge&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;Afterwards: general discussion on &amp;ldquo;(group) initiatives this semester&amp;rdquo; — &lt;strong&gt;in the Weberstr. lounge&lt;/strong&gt;&lt;/li&gt;
-&lt;/ul&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-10-14-akash-vani-group-initiatives/</guid>
+      <description>&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;14:00&lt;/strong&gt; External talk by Akash Vani (MPA), 20+10 min — &lt;strong&gt;in the library lounge&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;li&gt;Afterwards: general discussion on &amp;ldquo;(group) initiatives this semester&amp;rdquo; — &lt;strong&gt;in the Weberstr. lounge&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
-    
     <item>
       <title>Group meeting restart: intro round, US-Tour recap (Fernando) &amp; planning</title>
-      <link>http://asgard-ari.github.io/dates/2026-10-07-intro-round-us-tour-recap/</link>
+      <link>https://asgard-ari.github.io/dates/2026-10-07-intro-round-us-tour-recap/</link>
       <pubDate>Wed, 07 Oct 2026 14:00:00 +0200</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-10-07-intro-round-us-tour-recap/</guid>
-      <description>&lt;p&gt;First group meeting of the semester:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Intro round&lt;/li&gt;
-&lt;li&gt;US-Tour recap (Fernando)&lt;/li&gt;
-&lt;li&gt;Discussion: how to organize group meetings this semester&lt;/li&gt;
-&lt;/ul&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-10-07-intro-round-us-tour-recap/</guid>
+      <description>&lt;p&gt;First group meeting of the semester:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Intro round&lt;/li&gt;&#xA;&lt;li&gt;US-Tour recap (Fernando)&lt;/li&gt;&#xA;&lt;li&gt;Discussion: how to organize group meetings this semester&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
-    
     <item>
       <title>Update round</title>
-      <link>http://asgard-ari.github.io/dates/2026-08-12-updates/</link>
+      <link>https://asgard-ari.github.io/dates/2026-08-12-updates/</link>
       <pubDate>Wed, 12 Aug 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-08-12-updates/</guid>
-      <description>&lt;p&gt;Update round from the Alizeh, Beril et al. :)&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-08-12-updates/</guid>
+      <description>&lt;p&gt;Update round from the Alizeh, Beril et al. :)&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>ICM conference recap (Fernando) &amp; Update round</title>
-      <link>http://asgard-ari.github.io/dates/2026-07-29-icmrecap/</link>
+      <link>https://asgard-ari.github.io/dates/2026-07-29-icmrecap/</link>
       <pubDate>Wed, 29 Jul 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-07-29-icmrecap/</guid>
-      <description>&lt;ul&gt;
-&lt;li&gt;Fernando will talk about the Brno conference (~15+10)&lt;/li&gt;
-&lt;li&gt;Round what everyone has been up to (~3+2 each)&lt;/li&gt;
-&lt;/ul&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-07-29-icmrecap/</guid>
+      <description>&lt;ul&gt;&#xA;&lt;li&gt;Fernando will talk about the Brno conference (~15+10)&lt;/li&gt;&#xA;&lt;li&gt;Round what everyone has been up to (~3+2 each)&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
-    
     <item>
       <title>ARI summer party (no group meeting)</title>
-      <link>http://asgard-ari.github.io/dates/2026-07-22-ari-summer-party/</link>
+      <link>https://asgard-ari.github.io/dates/2026-07-22-ari-summer-party/</link>
       <pubDate>Wed, 22 Jul 2026 15:30:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-07-22-ari-summer-party/</guid>
-      <description>&lt;p&gt;ARI summer party (we&amp;rsquo;ll skip group meeting&amp;hellip;)&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-07-22-ari-summer-party/</guid>
+      <description>&lt;p&gt;ARI summer party (we&amp;rsquo;ll skip group meeting&amp;hellip;)&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Research update (Fernando),  conference recaps</title>
-      <link>http://asgard-ari.github.io/dates/2026-07-15-research-update-fernando-conferences--turbook/</link>
+      <link>https://asgard-ari.github.io/dates/2026-07-15-research-update-fernando-conferences--turbook/</link>
       <pubDate>Wed, 15 Jul 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-07-15-research-update-fernando-conferences--turbook/</guid>
-      <description>&lt;p&gt;Fernando will give an update on his research (~10+10).
-Also Ole &amp;amp; Max will talk about the AIML conference and Max will share news from the ISTA conference&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-07-15-research-update-fernando-conferences--turbook/</guid>
+      <description>&lt;p&gt;Fernando will give an update on his research (~10+10).&#xA;Also Ole &amp;amp; Max will talk about the AIML conference and Max will share news from the ISTA conference&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Quick round of updates</title>
-      <link>http://asgard-ari.github.io/dates/2026-07-08-updates/</link>
+      <link>https://asgard-ari.github.io/dates/2026-07-08-updates/</link>
       <pubDate>Wed, 08 Jul 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-07-08-updates/</guid>
-      <description>&lt;p&gt;Everyone will give a quick round of updates! :)&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-07-08-updates/</guid>
+      <description>&lt;p&gt;Everyone will give a quick round of updates! :)&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Round of intros and research updates</title>
-      <link>http://asgard-ari.github.io/dates/2026-07-01-intro-update-round/</link>
+      <link>https://asgard-ari.github.io/dates/2026-07-01-intro-update-round/</link>
       <pubDate>Wed, 01 Jul 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-07-01-intro-update-round/</guid>
-      <description>&lt;p&gt;Everyone a ~5+3 (research project) intro / update. Please add (&amp;lt;=3!) slides to joined presentation (see Mattermost).&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-07-01-intro-update-round/</guid>
+      <description>&lt;p&gt;Everyone a ~5+3 (research project) intro / update. Please add (&amp;lt;=3!) slides to joined presentation (see Mattermost).&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Group retreat</title>
-      <link>http://asgard-ari.github.io/dates/2026-06-17-group-retreat/</link>
+      <link>https://asgard-ari.github.io/dates/2026-06-17-group-retreat/</link>
       <pubDate>Wed, 17 Jun 2026 10:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-06-17-group-retreat/</guid>
-      <description>&lt;p&gt;No group meeting this week because of our mini group retreat / hike :)&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-06-17-group-retreat/</guid>
+      <description>&lt;p&gt;No group meeting this week because of our mini group retreat / hike :)&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Oleg Gnedin &amp; Benedikt Seidl — External talks</title>
-      <link>http://asgard-ari.github.io/dates/2026-06-10-oleg-gnedin/</link>
+      <link>https://asgard-ari.github.io/dates/2026-06-10-oleg-gnedin/</link>
       <pubDate>Wed, 10 Jun 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-06-10-oleg-gnedin/</guid>
-      <description>&lt;p&gt;External talks by Oleg Gnedin and Benedikt Seidl&lt;/p&gt;
-&lt;h2 id=&#34;oleg-gnedin-evolution-of-globular-cluster-systems-from-high-redshift-to-the-present&#34;&gt;Oleg Gnedin: Evolution of Globular Cluster Systems from High Redshift to the Present&lt;/h2&gt;
-&lt;p&gt;Globular clusters are massive star clusters that formed in high-redshift galaxies and remained gravitationally bound until the present. They serve as tracers of most active episodes of galactic star formation and allow us to reconstruct the assembly history of the Milky Way and nearby galaxies. I will describe a long-term program to model the formation and disruption of globular clusters throughout cosmic time, using a combination of cosmological simulations with adaptive mesh refinement and accurate semi-analytic modeling. These simulations predicted that massive star clusters should be the dominant stellar populations of high-redshift galaxies, as has now been confirmed by JWST observations of strongly lensed galaxies. The feedback of massive clusters regulates the star formation history of their host galaxies and their observability, and the shape of the cluster mass function serves as an indicator of burstiness of the galactic star formation. The semi-analytical model allows us to follow the long-term evolution of these clusters and provides evidence that the massive clusters observed at high redshift are true progenitors of old globular clusters in the local universe. We have also developed efficient algorithms for detecting stellar streams created by disrupting globular clusters, which revealed tens of previously undiscovered streams in the Gaia data. Mock catalogs of the predicted populations of survived Galactic globular clusters and stellar streams from disrupted clusters are available for all interested researchers.&lt;/p&gt;
-&lt;h2 id=&#34;benedikt-seidl-from-talking-like-a-caveman-to-multi-agent-orchestration-trends-in-agentic-coding&#34;&gt;Benedikt Seidl: From talking like a caveman to multi-agent orchestration: Trends in agentic coding&lt;/h2&gt;
-&lt;p&gt;In a world of AI-assisted coding, it is hard to keep up with the daily news cycle, and even harder to identify the trends that actually help you. I will present my experience working on a software development team and what actually helped me in my day-to-day work. This talk gives a brief, incomplete, but digestible overview of the capabilities of select skills like caveman or RTK, specialized MCP servers that talk to papers, and how to orchestrate multiple agents on your projects without going mad.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-06-10-oleg-gnedin/</guid>
+      <description>&lt;p&gt;External talks by Oleg Gnedin and Benedikt Seidl&lt;/p&gt;&#xA;&lt;h2 id=&#34;oleg-gnedin-evolution-of-globular-cluster-systems-from-high-redshift-to-the-present&#34;&gt;Oleg Gnedin: Evolution of Globular Cluster Systems from High Redshift to the Present&lt;/h2&gt;&#xA;&lt;p&gt;Globular clusters are massive star clusters that formed in high-redshift galaxies and remained gravitationally bound until the present. They serve as tracers of most active episodes of galactic star formation and allow us to reconstruct the assembly history of the Milky Way and nearby galaxies. I will describe a long-term program to model the formation and disruption of globular clusters throughout cosmic time, using a combination of cosmological simulations with adaptive mesh refinement and accurate semi-analytic modeling. These simulations predicted that massive star clusters should be the dominant stellar populations of high-redshift galaxies, as has now been confirmed by JWST observations of strongly lensed galaxies. The feedback of massive clusters regulates the star formation history of their host galaxies and their observability, and the shape of the cluster mass function serves as an indicator of burstiness of the galactic star formation. The semi-analytical model allows us to follow the long-term evolution of these clusters and provides evidence that the massive clusters observed at high redshift are true progenitors of old globular clusters in the local universe. We have also developed efficient algorithms for detecting stellar streams created by disrupting globular clusters, which revealed tens of previously undiscovered streams in the Gaia data. Mock catalogs of the predicted populations of survived Galactic globular clusters and stellar streams from disrupted clusters are available for all interested researchers.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>AIM preparation / Hackathon</title>
-      <link>http://asgard-ari.github.io/dates/2026-06-03-aim-preparation-hackathon/</link>
+      <link>https://asgard-ari.github.io/dates/2026-06-03-aim-preparation-hackathon/</link>
       <pubDate>Wed, 03 Jun 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-06-03-aim-preparation-hackathon/</guid>
-      <description>&lt;p&gt;Group session for AIM preparation/hackathon.&lt;/p&gt;
-&lt;p&gt;Special location: Weberstr. lounge.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-06-03-aim-preparation-hackathon/</guid>
+      <description>&lt;p&gt;Group session for AIM preparation/hackathon.&lt;/p&gt;&#xA;&lt;p&gt;Special location: Weberstr. lounge.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Ole Wittig project update &amp; turbulence book</title>
-      <link>http://asgard-ari.github.io/dates/2026-05-27-ole-wittig-turbulence-book/</link>
+      <link>https://asgard-ari.github.io/dates/2026-05-27-ole-wittig-turbulence-book/</link>
       <pubDate>Wed, 27 May 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-05-27-ole-wittig-turbulence-book/</guid>
-      <description>&lt;p&gt;Project update by Ole Wittig (about 10+10) followed by a turbulence book discussion.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-05-27-ole-wittig-turbulence-book/</guid>
+      <description>&lt;p&gt;Project update by Ole Wittig (about 10+10) followed by a turbulence book discussion.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Lachlan Lancaster — External talk (CCA)</title>
-      <link>http://asgard-ari.github.io/dates/2026-05-20-lachlan-lancaster/</link>
+      <link>https://asgard-ari.github.io/dates/2026-05-20-lachlan-lancaster/</link>
       <pubDate>Wed, 20 May 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-05-20-lachlan-lancaster/</guid>
-      <description>&lt;p&gt;External seminar by Lachlan Lancaster (CCA).
-Usual location: Library lounge&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-05-20-lachlan-lancaster/</guid>
+      <description>&lt;p&gt;External seminar by Lachlan Lancaster (CCA).&#xA;Usual location: Library lounge&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Project update Alankar &amp; Turbulence book (Fernando)</title>
-      <link>http://asgard-ari.github.io/dates/2026-05-13-project-updates-alankar-silvia/</link>
+      <link>https://asgard-ari.github.io/dates/2026-05-13-project-updates-alankar-silvia/</link>
       <pubDate>Wed, 13 May 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-05-13-project-updates-alankar-silvia/</guid>
-      <description>&lt;p&gt;Project updates by Alanka (about 10+10) and turbulence book (ca.) first chapter by Fernando.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-05-13-project-updates-alankar-silvia/</guid>
+      <description>&lt;p&gt;Project updates by Alanka (about 10+10) and turbulence book (ca.) first chapter by Fernando.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Short external talk: Uli Steinwandel (MPA) &#43; project update: Caitlin</title>
-      <link>http://asgard-ari.github.io/dates/2026-05-06-uli-steinwandel-caitlin/</link>
+      <link>https://asgard-ari.github.io/dates/2026-05-06-uli-steinwandel-caitlin/</link>
       <pubDate>Wed, 06 May 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-05-06-uli-steinwandel-caitlin/</guid>
-      <description>&lt;p&gt;Short external talk by Uli Steinwandel (MPA), followed by a project update by Caitlin (about 10 minutes each).&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-05-06-uli-steinwandel-caitlin/</guid>
+      <description>&lt;p&gt;Short external talk by Uli Steinwandel (MPA), followed by a project update by Caitlin (about 10 minutes each).&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Project update: Benedikt Seidl &#43; Lya lecture part 2 (Max)</title>
-      <link>http://asgard-ari.github.io/dates/2026-04-29-project-update-benedikt-seidl-max/</link>
+      <link>https://asgard-ari.github.io/dates/2026-04-29-project-update-benedikt-seidl-max/</link>
       <pubDate>Wed, 29 Apr 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-04-29-project-update-benedikt-seidl-max/</guid>
-      <description>&lt;p&gt;Project update by Benedikt Seidl, followed by Max with Lya lecture part 2.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-04-29-project-update-benedikt-seidl-max/</guid>
+      <description>&lt;p&gt;Project update by Benedikt Seidl, followed by Max with Lya lecture part 2.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Rainer Weinberger — External talk (AIP)</title>
-      <link>http://asgard-ari.github.io/dates/2026-04-22-rainer-weinberger/</link>
+      <link>https://asgard-ari.github.io/dates/2026-04-22-rainer-weinberger/</link>
       <pubDate>Wed, 22 Apr 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-04-22-rainer-weinberger/</guid>
-      <description>&lt;p&gt;External seminar by Rainer Weinberger from the Astrophysical Institute Potsdam (AIP).&lt;/p&gt;
-&lt;p&gt;Abstract and location details will be added when available.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-04-22-rainer-weinberger/</guid>
+      <description>&lt;p&gt;External seminar by Rainer Weinberger from the Astrophysical Institute Potsdam (AIP).&lt;/p&gt;&#xA;&lt;p&gt;Abstract and location details will be added when available.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Project updates: Rafael &amp; Fernando &#43; turbulence review chapter 8 &amp; 9 (Max)</title>
-      <link>http://asgard-ari.github.io/dates/2026-04-15-project-updates-rafael-fernando-max/</link>
+      <link>https://asgard-ari.github.io/dates/2026-04-15-project-updates-rafael-fernando-max/</link>
       <pubDate>Wed, 15 Apr 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-04-15-project-updates-rafael-fernando-max/</guid>
-      <description>&lt;p&gt;Project updates by Rafael and Fernando (about 10 minutes each), followed by Max on turbulence review chapters 8 and 9.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-04-15-project-updates-rafael-fernando-max/</guid>
+      <description>&lt;p&gt;Project updates by Rafael and Fernando (about 10 minutes each), followed by Max on turbulence review chapters 8 and 9.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>(skip, Easter break)</title>
-      <link>http://asgard-ari.github.io/dates/2026-04-08-skip-easter-break/</link>
+      <link>https://asgard-ari.github.io/dates/2026-04-08-skip-easter-break/</link>
       <pubDate>Wed, 08 Apr 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-04-08-skip-easter-break/</guid>
-      <description>&lt;p&gt;No group meeting this week because of Easter break.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-04-08-skip-easter-break/</guid>
+      <description>&lt;p&gt;No group meeting this week because of Easter break.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Antti Rantala — External seminar (KICC)</title>
-      <link>http://asgard-ari.github.io/dates/2026-04-01-antti-rantala/</link>
+      <link>https://asgard-ari.github.io/dates/2026-04-01-antti-rantala/</link>
       <pubDate>Wed, 01 Apr 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-04-01-antti-rantala/</guid>
-      <description>&lt;p&gt;External seminar by Antti Rantala from the Kavli Institute for Cosmology, Cambridge (KICC).&lt;/p&gt;
-&lt;p&gt;More details (location, abstract, slides) to follow.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-04-01-antti-rantala/</guid>
+      <description>&lt;p&gt;External seminar by Antti Rantala from the Kavli Institute for Cosmology, Cambridge (KICC).&lt;/p&gt;&#xA;&lt;p&gt;More details (location, abstract, slides) to follow.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Meet the new neighbors — Victor Ksoll &amp; update round</title>
-      <link>http://asgard-ari.github.io/dates/2026-03-25-victor-ksoll/</link>
+      <link>https://asgard-ari.github.io/dates/2026-03-25-victor-ksoll/</link>
       <pubDate>Wed, 25 Mar 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-03-25-victor-ksoll/</guid>
-      <description>&lt;p&gt;Meet the new neighbors talk by Victor Ksoll and update round (moderated by Caitlin).&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-03-25-victor-ksoll/</guid>
+      <description>&lt;p&gt;Meet the new neighbors talk by Victor Ksoll and update round (moderated by Caitlin).&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Seok-Jun Chang — External talk (MPA)</title>
-      <link>http://asgard-ari.github.io/dates/2026-03-18-seok-jun-chang/</link>
+      <link>https://asgard-ari.github.io/dates/2026-03-18-seok-jun-chang/</link>
       <pubDate>Wed, 18 Mar 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-03-18-seok-jun-chang/</guid>
-      <description>&lt;p&gt;External seminar by Seok-Jun Chang from the Max Planck Institute for Astrophysics (MPA).&lt;/p&gt;
-&lt;p&gt;Abstract and location details will be added when available.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-03-18-seok-jun-chang/</guid>
+      <description>&lt;p&gt;External seminar by Seok-Jun Chang from the Max Planck Institute for Astrophysics (MPA).&lt;/p&gt;&#xA;&lt;p&gt;Abstract and location details will be added when available.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>ZAH Astronomer Convention</title>
-      <link>http://asgard-ari.github.io/dates/2026-03-11-zah-science-dat/</link>
+      <link>https://asgard-ari.github.io/dates/2026-03-11-zah-science-dat/</link>
       <pubDate>Wed, 11 Mar 2026 09:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-03-11-zah-science-dat/</guid>
-      <description>&lt;p&gt;ZAH Science Day&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-03-11-zah-science-dat/</guid>
+      <description>&lt;p&gt;ZAH Science Day&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>(no group meeting - teaching week Max)</title>
-      <link>http://asgard-ari.github.io/dates/2026-03-04-skip-teaching/</link>
+      <link>https://asgard-ari.github.io/dates/2026-03-04-skip-teaching/</link>
       <pubDate>Wed, 04 Mar 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-03-04-skip-teaching/</guid>
-      <description>&lt;p&gt;No group meeting this week.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-03-04-skip-teaching/</guid>
+      <description>&lt;p&gt;No group meeting this week.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Lya escape — Blackboard talk &amp; Turbulence review</title>
-      <link>http://asgard-ari.github.io/dates/2026-02-25-max-gronke-backboard/</link>
+      <link>https://asgard-ari.github.io/dates/2026-02-25-max-gronke-backboard/</link>
       <pubDate>Wed, 25 Feb 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-02-25-max-gronke-backboard/</guid>
-      <description>&lt;p&gt;Last chapter of the turbulence review and black board talk by Max on Lyman-alpha (Lya) escape.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-02-25-max-gronke-backboard/</guid>
+      <description>&lt;p&gt;Last chapter of the turbulence review and black board talk by Max on Lyman-alpha (Lya) escape.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Update round &amp; Meet the new neighbors</title>
-      <link>http://asgard-ari.github.io/dates/2026-01-21-natalia-lahen/</link>
+      <link>https://asgard-ari.github.io/dates/2026-01-21-natalia-lahen/</link>
       <pubDate>Wed, 18 Feb 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-01-21-natalia-lahen/</guid>
-      <description>&lt;p&gt;Update round (moderated by Fernando) &amp;amp; meet the new neighbors talk by Natalia Lahen.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-01-21-natalia-lahen/</guid>
+      <description>&lt;p&gt;Update round (moderated by Fernando) &amp;amp; meet the new neighbors talk by Natalia Lahen.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Special talk: Prof. Ming Sun — Jellyfish galaxies</title>
-      <link>http://asgard-ari.github.io/dates/2026-02-16-ming-sun/</link>
+      <link>https://asgard-ari.github.io/dates/2026-02-16-ming-sun/</link>
       <pubDate>Mon, 16 Feb 2026 11:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-02-16-ming-sun/</guid>
-      <description>&lt;p&gt;Prof. Ming Sun (University of Alabama, Huntsville) — special talk on Jellyfish galaxies.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-02-16-ming-sun/</guid>
+      <description>&lt;p&gt;Prof. Ming Sun (University of Alabama, Huntsville) — special talk on Jellyfish galaxies.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Meet the new neighbors &amp; turbulence review</title>
-      <link>http://asgard-ari.github.io/dates/2026-02-11-max-gronke/</link>
+      <link>https://asgard-ari.github.io/dates/2026-02-11-max-gronke/</link>
       <pubDate>Wed, 11 Feb 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-02-11-max-gronke/</guid>
-      <description>&lt;p&gt;Meet the new neighbors talk by Rainer Spurzem (title: N-Body and Dense Star Clusters - Method, Projects, Limits)
-and  &amp;amp; turbulence review (chapters 5-6).&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-02-11-max-gronke/</guid>
+      <description>&lt;p&gt;Meet the new neighbors talk by Rainer Spurzem (title: N-Body and Dense Star Clusters - Method, Projects, Limits)&#xA;and  &amp;amp; turbulence review (chapters 5-6).&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Numerical/Theoretical Journal Club — weekly</title>
-      <link>http://asgard-ari.github.io/dates/2026-02-09-numerical-theoretical-journal-club/</link>
+      <link>https://asgard-ari.github.io/dates/2026-02-09-numerical-theoretical-journal-club/</link>
       <pubDate>Mon, 09 Feb 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-02-09-numerical-theoretical-journal-club/</guid>
-      <description>&lt;p&gt;We have started a weekly Numerical/Theoretical Journal Club, organized by Caitlin Doughty and Fernando Hidalgo-Pineda. The club meets every Monday, 14:00–14:30 in the library lounge of ARI. Sessions are informal — bring a short paper or topic to discuss; everyone is welcome.&lt;/p&gt;
-&lt;p&gt;For questions or to suggest papers, contact the organizers.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-02-09-numerical-theoretical-journal-club/</guid>
+      <description>&lt;p&gt;We have started a weekly Numerical/Theoretical Journal Club, organized by Caitlin Doughty and Fernando Hidalgo-Pineda. The club meets every Monday, 14:00–14:30 now in the Weberstr. lounge (previously the library lounge of ARI). Sessions are informal — bring a short paper or topic to discuss; everyone is welcome.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Meet the new neighbors (Philipp Girichiris) &amp; update round </title>
-      <link>http://asgard-ari.github.io/dates/2026-02-04/</link>
+      <link>https://asgard-ari.github.io/dates/2026-02-04/</link>
       <pubDate>Wed, 04 Feb 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-02-04/</guid>
-      <description>&lt;p&gt;Meet the new neighbors talk &amp;amp; project updates (moderator: Rafael).&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-02-04/</guid>
+      <description>&lt;p&gt;Meet the new neighbors talk &amp;amp; project updates (moderator: Rafael).&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Meet the new neighbors — Navonil Saha &amp; Turbulence review</title>
-      <link>http://asgard-ari.github.io/dates/2026-01-28-navonil-saha/</link>
+      <link>https://asgard-ari.github.io/dates/2026-01-28-navonil-saha/</link>
       <pubDate>Wed, 28 Jan 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-01-28-navonil-saha/</guid>
-      <description>&lt;p&gt;Meet the new neighbors talk and turbulence review (chapters 3 &amp;amp; 4).&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-01-28-navonil-saha/</guid>
+      <description>&lt;p&gt;Meet the new neighbors talk and turbulence review (chapters 3 &amp;amp; 4).&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Meet the new neighbors and external talk — Lise Ramambason and Alankar Dutta</title>
-      <link>http://asgard-ari.github.io/dates/2026-01-14-lise-ramambason/</link>
+      <link>https://asgard-ari.github.io/dates/2026-01-14-lise-ramambason/</link>
       <pubDate>Wed, 14 Jan 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2026-01-14-lise-ramambason/</guid>
-      <description>&lt;p&gt;Meet the new neighbors talk &amp;amp; talk by Alankar Dutta (MPA)&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2026-01-14-lise-ramambason/</guid>
+      <description>&lt;p&gt;Meet the new neighbors talk &amp;amp; talk by Alankar Dutta (MPA)&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Meet the new neighbors &amp; external talk — Caroline Bertemes &amp; Chris Byrohl</title>
-      <link>http://asgard-ari.github.io/dates/2025-12-17-caroline-chris-byrohl/</link>
+      <link>https://asgard-ari.github.io/dates/2025-12-17-caroline-chris-byrohl/</link>
       <pubDate>Wed, 17 Dec 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-12-17-caroline-chris-byrohl/</guid>
-      <description>&lt;p&gt;Meet the new neighbors talk &amp;amp; external talk.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-12-17-caroline-chris-byrohl/</guid>
+      <description>&lt;p&gt;Meet the new neighbors talk &amp;amp; external talk.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Meet the new neighbors &amp; Project Update — Oleg Egorov, Jiazhou Xu</title>
-      <link>http://asgard-ari.github.io/dates/2025-12-10-philipp-girichidis-fernando-max/</link>
+      <link>https://asgard-ari.github.io/dates/2025-12-10-philipp-girichidis-fernando-max/</link>
       <pubDate>Wed, 10 Dec 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-12-10-philipp-girichidis-fernando-max/</guid>
-      <description>&lt;p&gt;Meet the new neighbors talk &amp;amp; Project update (linear stability of KHI with viscosity)&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-12-10-philipp-girichidis-fernando-max/</guid>
+      <description>&lt;p&gt;Meet the new neighbors talk &amp;amp; Project update (linear stability of KHI with viscosity)&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>External talk — Jonathan Stern</title>
-      <link>http://asgard-ari.github.io/dates/2025-12-03-jonathan-stern/</link>
+      <link>https://asgard-ari.github.io/dates/2025-12-03-jonathan-stern/</link>
       <pubDate>Wed, 03 Dec 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-12-03-jonathan-stern/</guid>
-      <description>&lt;h2 id=&#34;external-talk&#34;&gt;External talk.&lt;/h2&gt;
-&lt;p&gt;title: &amp;ldquo;External talk — Jonathan Stern&amp;rdquo;
-date: 2025-12-03T14:00:00+01:00
-speakers:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&amp;ldquo;Jonathan Stern&amp;rdquo;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr&gt;
-&lt;p&gt;External talk.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-12-03-jonathan-stern/</guid>
+      <description>&lt;h2 id=&#34;external-talk&#34;&gt;External talk.&lt;/h2&gt;&#xA;&lt;p&gt;title: &amp;ldquo;External talk — Jonathan Stern&amp;rdquo;&#xA;date: 2025-12-03T14:00:00+01:00&#xA;speakers:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&amp;ldquo;Jonathan Stern&amp;rdquo;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;External talk.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Meet the new neighbors &amp; Turbulence Review I-II — Andreas Sander, Rafael, Benedikt</title>
-      <link>http://asgard-ari.github.io/dates/2025-11-26-andreas-sander-rafael-benedikt/</link>
+      <link>https://asgard-ari.github.io/dates/2025-11-26-andreas-sander-rafael-benedikt/</link>
       <pubDate>Wed, 26 Nov 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-11-26-andreas-sander-rafael-benedikt/</guid>
-      <description>&lt;p&gt;Meet the new neighbors talk &amp;amp; Turbulence Review I-II.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-11-26-andreas-sander-rafael-benedikt/</guid>
+      <description>&lt;p&gt;Meet the new neighbors talk &amp;amp; Turbulence Review I-II.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>External talks — Hitesh Kishore Das, Seok-Jun Chang, Sunmyon Chon</title>
-      <link>http://asgard-ari.github.io/dates/2025-11-19-hitesh-seok-jun-sunmyon/</link>
+      <link>https://asgard-ari.github.io/dates/2025-11-19-hitesh-seok-jun-sunmyon/</link>
       <pubDate>Wed, 19 Nov 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-11-19-hitesh-seok-jun-sunmyon/</guid>
-      <description>&lt;p&gt;External talks.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-11-19-hitesh-seok-jun-sunmyon/</guid>
+      <description>&lt;p&gt;External talks.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Meet the new neighbors &amp; Multiphase 25 recap — Tobias Buck, Fernando, Rafael, Ritali, Alankar, Max</title>
-      <link>http://asgard-ari.github.io/dates/2025-11-12-tobias-buck-fernando-etal/</link>
+      <link>https://asgard-ari.github.io/dates/2025-11-12-tobias-buck-fernando-etal/</link>
       <pubDate>Wed, 12 Nov 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-11-12-tobias-buck-fernando-etal/</guid>
-      <description>&lt;p&gt;Meet the new neighbors talk and Multiphase 25 recap.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-11-12-tobias-buck-fernando-etal/</guid>
+      <description>&lt;p&gt;Meet the new neighbors talk and Multiphase 25 recap.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>The curious escape of Lyman-α photons</title>
-      <link>http://asgard-ari.github.io/dates/2025-11-10-lyman-alpha-escape/</link>
+      <link>https://asgard-ari.github.io/dates/2025-11-10-lyman-alpha-escape/</link>
       <pubDate>Mon, 10 Nov 2025 15:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-11-10-lyman-alpha-escape/</guid>
-      <description>&lt;p&gt;Recent results on how Lyman-α photons escape through ionized channels.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-11-10-lyman-alpha-escape/</guid>
+      <description>&lt;p&gt;Recent results on how Lyman-α photons escape through ionized channels.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Meet the new neighbors — Kathryn Kreckel &amp; Oleg Egorov</title>
-      <link>http://asgard-ari.github.io/dates/2025-10-29-kathryn-kreckel-oleg-egorov/</link>
+      <link>https://asgard-ari.github.io/dates/2025-10-29-kathryn-kreckel-oleg-egorov/</link>
       <pubDate>Wed, 29 Oct 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-10-29-kathryn-kreckel-oleg-egorov/</guid>
-      <description>&lt;p&gt;Meet the new neighbors talks.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-10-29-kathryn-kreckel-oleg-egorov/</guid>
+      <description>&lt;p&gt;Meet the new neighbors talks.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Meet the new neighbors / conference recap — Kai Wu &amp; Silvia</title>
-      <link>http://asgard-ari.github.io/dates/2025-10-22-kai-wu-silvia/</link>
+      <link>https://asgard-ari.github.io/dates/2025-10-22-kai-wu-silvia/</link>
       <pubDate>Wed, 22 Oct 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-10-22-kai-wu-silvia/</guid>
-      <description>&lt;p&gt;Meet the new neighbors talk, conference recap and mini arXiv round.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-10-22-kai-wu-silvia/</guid>
+      <description>&lt;p&gt;Meet the new neighbors talk, conference recap and mini arXiv round.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Conference recaps — Fernando, Alankar, Seok-Jun</title>
-      <link>http://asgard-ari.github.io/dates/2025-10-15-fernando-alankar-seok-jun/</link>
+      <link>https://asgard-ari.github.io/dates/2025-10-15-fernando-alankar-seok-jun/</link>
       <pubDate>Wed, 15 Oct 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-10-15-fernando-alankar-seok-jun/</guid>
-      <description>&lt;p&gt;Conference recaps and project updates.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-10-15-fernando-alankar-seok-jun/</guid>
+      <description>&lt;p&gt;Conference recaps and project updates.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Magneto-radiative instabilities in outflows</title>
-      <link>http://asgard-ari.github.io/dates/2025-10-15-magneto-rt-talk/</link>
+      <link>https://asgard-ari.github.io/dates/2025-10-15-magneto-rt-talk/</link>
       <pubDate>Wed, 15 Oct 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-10-15-magneto-rt-talk/</guid>
-      <description>&lt;p&gt;A look at instabilities in magnetised radiative outflows.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-10-15-magneto-rt-talk/</guid>
+      <description>&lt;p&gt;A look at instabilities in magnetised radiative outflows.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Update round: shotgun style — All</title>
-      <link>http://asgard-ari.github.io/dates/2025-09-24-update-shotgun/</link>
+      <link>https://asgard-ari.github.io/dates/2025-09-24-update-shotgun/</link>
       <pubDate>Wed, 24 Sep 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-09-24-update-shotgun/</guid>
-      <description>&lt;p&gt;Group update round (shotgun style).&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-09-24-update-shotgun/</guid>
+      <description>&lt;p&gt;Group update round (shotgun style).&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Introduction &amp; RT on GPUs — Rafael &amp; Chris Byrohl</title>
-      <link>http://asgard-ari.github.io/dates/2025-09-17-rafael-chris-byrohl/</link>
+      <link>https://asgard-ari.github.io/dates/2025-09-17-rafael-chris-byrohl/</link>
       <pubDate>Wed, 17 Sep 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-09-17-rafael-chris-byrohl/</guid>
-      <description>&lt;p&gt;Introductions and radiative transfer on GPUs.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-09-17-rafael-chris-byrohl/</guid>
+      <description>&lt;p&gt;Introductions and radiative transfer on GPUs.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Cooling flows in TRMLs &amp; arXiv round — Alankar &amp; group</title>
-      <link>http://asgard-ari.github.io/dates/2025-09-10-alankar-all/</link>
+      <link>https://asgard-ari.github.io/dates/2025-09-10-alankar-all/</link>
       <pubDate>Wed, 10 Sep 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-09-10-alankar-all/</guid>
-      <description>&lt;p&gt;Cooling flows in TRMLs and an arXiv round.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-09-10-alankar-all/</guid>
+      <description>&lt;p&gt;Cooling flows in TRMLs and an arXiv round.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>MPA recap &amp; arXiv round — Hitesh &amp; group</title>
-      <link>http://asgard-ari.github.io/dates/2025-09-03-hitesh-all/</link>
+      <link>https://asgard-ari.github.io/dates/2025-09-03-hitesh-all/</link>
       <pubDate>Wed, 03 Sep 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-09-03-hitesh-all/</guid>
-      <description>&lt;p&gt;MPA recap and arXiv round.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-09-03-hitesh-all/</guid>
+      <description>&lt;p&gt;MPA recap and arXiv round.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Observations for theorists &amp; Adjacent Correlation Analysis — Johannes Buchner &amp; Guang-Xing Li</title>
-      <link>http://asgard-ari.github.io/dates/2025-08-13-johannes-buchner-guang-xing-li/</link>
+      <link>https://asgard-ari.github.io/dates/2025-08-13-johannes-buchner-guang-xing-li/</link>
       <pubDate>Wed, 13 Aug 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-08-13-johannes-buchner-guang-xing-li/</guid>
-      <description>&lt;p&gt;Guest presentations: Observations for theorists and Adjacent Correlation Analysis.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-08-13-johannes-buchner-guang-xing-li/</guid>
+      <description>&lt;p&gt;Guest presentations: Observations for theorists and Adjacent Correlation Analysis.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Project update &amp; arXiv round — Ioannis &amp; group</title>
-      <link>http://asgard-ari.github.io/dates/2025-08-06-ioannis/</link>
+      <link>https://asgard-ari.github.io/dates/2025-08-06-ioannis/</link>
       <pubDate>Wed, 06 Aug 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-08-06-ioannis/</guid>
-      <description>&lt;p&gt;Project update and arXiv round.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-08-06-ioannis/</guid>
+      <description>&lt;p&gt;Project update and arXiv round.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>TI in turbulence / ELAN modeling / Sunburst Arc — Ankita, Pietro, Vicky</title>
-      <link>http://asgard-ari.github.io/dates/2025-07-30-ankita-pietro-vicky/</link>
+      <link>https://asgard-ari.github.io/dates/2025-07-30-ankita-pietro-vicky/</link>
       <pubDate>Wed, 30 Jul 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-07-30-ankita-pietro-vicky/</guid>
-      <description>&lt;p&gt;Talks on TI in turbulence, ELAN modeling, and the Sunburst Arc.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-07-30-ankita-pietro-vicky/</guid>
+      <description>&lt;p&gt;Talks on TI in turbulence, ELAN modeling, and the Sunburst Arc.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>AIP conference recap — Hitesh, Alankar, Ritali, Fernando, Max</title>
-      <link>http://asgard-ari.github.io/dates/2025-07-23-aip-recap/</link>
+      <link>https://asgard-ari.github.io/dates/2025-07-23-aip-recap/</link>
       <pubDate>Wed, 23 Jul 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-07-23-aip-recap/</guid>
-      <description>&lt;p&gt;AIP conference recap and related project updates.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-07-23-aip-recap/</guid>
+      <description>&lt;p&gt;AIP conference recap and related project updates.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Project Update &amp; Stockholm conference recap — Rajesh &amp; Silvia</title>
-      <link>http://asgard-ari.github.io/dates/2025-07-16-rajesh-silvia/</link>
+      <link>https://asgard-ari.github.io/dates/2025-07-16-rajesh-silvia/</link>
       <pubDate>Wed, 16 Jul 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-07-16-rajesh-silvia/</guid>
-      <description>&lt;p&gt;Project update and Stockholm conference recap.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-07-16-rajesh-silvia/</guid>
+      <description>&lt;p&gt;Project update and Stockholm conference recap.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>TI &amp; subgrid turbulence — Hitesh &amp; Vadim Semenov</title>
-      <link>http://asgard-ari.github.io/dates/2025-07-09-hitesh-vadim-semenov/</link>
+      <link>https://asgard-ari.github.io/dates/2025-07-09-hitesh-vadim-semenov/</link>
       <pubDate>Wed, 09 Jul 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-07-09-hitesh-vadim-semenov/</guid>
-      <description>&lt;p&gt;Talk on TI &amp;amp; subgrid turbulence.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-07-09-hitesh-vadim-semenov/</guid>
+      <description>&lt;p&gt;Talk on TI &amp;amp; subgrid turbulence.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Mini-hackathon</title>
-      <link>http://asgard-ari.github.io/dates/2025-07-02-mini-hackathon/</link>
+      <link>https://asgard-ari.github.io/dates/2025-07-02-mini-hackathon/</link>
       <pubDate>Wed, 02 Jul 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/dates/2025-07-02-mini-hackathon/</guid>
-      <description>&lt;p&gt;Mini-hackathon — group session.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/2025-07-02-mini-hackathon/</guid>
+      <description>&lt;p&gt;Mini-hackathon — group session.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title></title>
-      <link>http://asgard-ari.github.io/dates/readme/</link>
+      <link>https://asgard-ari.github.io/dates/readme/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/dates/readme/</guid>
-      <description>&lt;h1 id=&#34;dates-meetings&#34;&gt;Dates (meetings)&lt;/h1&gt;
-&lt;p&gt;This folder contains the meeting pages for the group. Each meeting is a standard Hugo content page with front matter. Keep the files sorted or name them with the date prefix to make them easier to scan.&lt;/p&gt;
-&lt;p&gt;Quick tips:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Create a new meeting scaffold with the archetype: &lt;code&gt;hugo new dates/my-talk.md&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Required front matter fields: &lt;code&gt;title&lt;/code&gt;, &lt;code&gt;date&lt;/code&gt;, &lt;code&gt;speakers&lt;/code&gt; (array).&lt;/li&gt;
-&lt;li&gt;The list page is generated from &lt;code&gt;layouts/dates/list.html&lt;/code&gt; and individual pages use &lt;code&gt;layouts/dates/single.html&lt;/code&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Example:&lt;/p&gt;
-&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-fallback&#34; data-lang=&#34;fallback&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;---
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;title: &amp;#34;My New Talk&amp;#34;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;date: 2025-12-10T14:00:00+01:00
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;speakers:
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  - &amp;#34;Dr. Example&amp;#34;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;---
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;Short abstract or links.
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;If you&amp;rsquo;d rather keep meetings under &lt;code&gt;content/research/&lt;/code&gt;, let me know and I can revert or create an alias. This README is for maintainers and does not affect the site build.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/dates/readme/</guid>
+      <description>&lt;h1 id=&#34;dates-meetings&#34;&gt;Dates (meetings)&lt;/h1&gt;&#xA;&lt;p&gt;This folder contains the meeting pages for the group. Each meeting is a standard Hugo content page with front matter. Keep the files sorted or name them with the date prefix to make them easier to scan.&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

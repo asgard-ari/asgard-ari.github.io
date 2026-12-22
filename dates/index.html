@@ -1,1746 +1,557 @@
-<!DOCTYPE html>
-<!-- This site was created with Hugo Blox. https://hugoblox.com -->
-<!-- Last Published: December 19, 2026 --><html lang="en-us" >
-
-
+<!doctype html>
+<html lang="en-us">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  
-  
-  
-    <meta name="generator" content="Hugo Blox Builder 5.9.7" />
-  
-
-  
-  
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  
-
-
-
-
-
-
-
-
-
-
-  
-
-
-
-
-
-
-
-  
-  
-
-  
-  
-  
-
-  
-  
-
-  
-  
-
-  
-
-  <link rel="stylesheet" href="/css/vendor-bundle.min.26c458e6907dc03073573976b7f4044e.css" media="print" onload="this.media='all'">
-
-  
-  
-  
-    
-    
-      <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.4/css/academicons.min.css" integrity="sha512-IW0nhlW5MgNydsXJO40En2EoCkTTjZhI3yuODrZIc8cQ4h1XcF53PsqDHa09NqnkXuIe0Oiyyj171BqZFwISBw==" crossorigin="anonymous" media="print" onload="this.media='all'">
-    
-
-    
-    
-    
-    
-      
-      
-    
-    
-    
-
-    
-    
-    
-      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.7.1/dist/leaflet.min.css" integrity="" crossorigin="anonymous" media="print" onload="this.media='all'">
-    
-
-    
-
-    
-    
-      
-      
-
-      
-      
-
-      
-    
-      
-      
-
-      
-      
-
-      
-    
-      
-      
-
-      
-      
-
-      
-    
-      
-      
-
-      
-      
-
-      
-    
-      
-      
-
-      
-      
-
-      
-    
-      
-      
-
-      
-      
-
-      
-    
-      
-      
-
-      
-      
-
-      
-    
-      
-      
-
-      
-      
-
-      
-    
-      
-      
-
-      
-      
-
-      
-    
-      
-      
-
-      
-      
-
-      
-    
-      
-      
-
-      
-      
-        
-      
-
-      
-    
-      
-      
-
-      
-      
-
-      
-    
-      
-      
-
-      
-      
-
-      
-    
-  
-
-  
-  
-  
-  
-  
-  
-  <link rel="stylesheet" href="/css/wowchemy.a162bff8ba2e4114a98a815350db6300.css" />
-
-  
-  
-  
-
-  
-  
-  
-  
-  
-  
-  
-    
-    
-    <link rel="stylesheet" href="/css/libs/chroma/github-light.min.css" title="hl-light" media="print" onload="this.media='all'" >
-    <link rel="stylesheet" href="/css/libs/chroma/dracula.min.css" title="hl-dark" media="print" onload="this.media='all'" disabled>
-  
-
-  
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  
-  
-
-
-
-
-
-
-  <meta name="author" content="Max Gronke" />
-
-
-
-
-
-  
-
-<meta name="description" content="The ASGARD (Astrophysical Gas and Radiation Dynamics) group. We study gas dynamics, radiative transfer, and other astrophysical phenomena." />
-
-
-
-<link rel="alternate" hreflang="en-us" href="http://asgard-ari.github.io/dates/" />
-<link rel="canonical" href="http://asgard-ari.github.io/dates/" />
-
-
-
-  <link rel="manifest" href="/manifest.webmanifest" />
-
-
-
-<link rel="icon" type="image/png" href="/media/icon_hu_10bf8d6ee6a36f4a.png" />
-<link rel="apple-touch-icon" type="image/png" href="/media/icon_hu_97fd35af14b0d81f.png" />
-
-<meta name="theme-color" content="#1565c0" />
-
-
-
-
-
-
-
-
-
-
-  
-  
-
-
-
-
-
-
-<meta property="twitter:card" content="summary" />
-
-  <meta property="twitter:site" content="@GetResearchDev" />
-  <meta property="twitter:creator" content="@GetResearchDev" />
-<meta property="twitter:image" content="http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png" />
-
-
-
-  
-
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="ASGARD Group" />
-<meta property="og:url" content="http://asgard-ari.github.io/dates/" />
-<meta property="og:title" content="Dates | ASGARD Group" />
-<meta property="og:description" content="The ASGARD (Astrophysical Gas and Radiation Dynamics) group. We study gas dynamics, radiative transfer, and other astrophysical phenomena." /><meta property="og:image" content="http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png" /><meta property="og:locale" content="en-us" />
-
-  
-    <meta property="og:updated_time" content="2026-12-02T14:00:00&#43;01:00" />
-  
-
-
-
-
-
-
-
-
-
-
-  
-  
-  
-
-  
-  
-    <link rel="alternate" href="/dates/index.xml" type="application/rss+xml" title="ASGARD Group" />
-  
-
-  
-
-
-  
-  <title>Dates | ASGARD Group</title>
-
-  
-  
-  
-  
-
-
-
-
-
-
-
-
-
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Group meetings · ASGARD</title>
+<meta name="description" content="ASGARD (Astrophysical Gas &amp; Radiation Dynamics) studies how gas moves, mixes and shines in and around galaxies, using theory, simulations and observations. Based at ARI, Heidelberg …">
+<link rel="canonical" href="https://asgard-ari.github.io/dates/">
+<meta property="og:title" content="Group meetings · ASGARD">
+<meta property="og:description" content="ASGARD (Astrophysical Gas &amp; Radiation Dynamics) studies how gas moves, mixes and shines in and around galaxies, using theory, simulations and observations. Based at ARI, Heidelberg …">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://asgard-ari.github.io/dates/">
+<meta name="theme-color" content="#0E0C10">
+<link rel="alternate" type="application/rss+xml" href="/dates/index.xml" title="ASGARD">
+<link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:image" content="https://asgard-ari.github.io/images/brand/logo-square-dark-bg_hu_9a5c2095e89c7ac2.jpg">
+<script>
+ 
+(function(){try{var t=localStorage.getItem('asgard-theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/css/main.min.041a0f50be3c212e13d6827b01a6de076ab7a4595d8a20d17f2f19b634304e83.css" integrity="sha256-BBoPUL48IS4T1oJ7AabeB2q3pFldiiDRfy8ZtjQwToM=">
 
 </head>
-
-
-<body id="top" data-spy="scroll" data-offset="70" data-target="#TableOfContents" class="page-wrapper   " data-wc-page-id="31a70b300792684eafe0049e50c691c7" >
-
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  <script src="/js/wowchemy-init.min.9e4214442a7711d35691acd58f6f6361.js"></script>
-
-  
-
-
-<aside class="search-modal" id="search">
-  <div class="container">
-    <section class="search-header">
-
-      <div class="row no-gutters justify-content-between mb-3">
-        <div class="col-6">
-          <h1>Search</h1>
-        </div>
-        <div class="col-6 col-search-close">
-          <a class="js-search" href="#" aria-label="Close"><i class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
-        </div>
-      </div>
-
-      <div id="search-box">
-        
-        <input name="q" id="search-query" placeholder="Search..." autocapitalize="off"
-        autocomplete="off" autocorrect="off" spellcheck="false" type="search" class="form-control"
-        aria-label="Search...">
-        
-      </div>
-
-      
-      
-
-      
-
-    </section>
-    <section class="section-search-results">
-
-      <div id="search-hits">
-        
-      </div>
-
-    </section>
-  </div>
-</aside>
-
-
-
-  <div class="page-header header--fixed">
-  
-  
-  
-  
-  
-
-
-
-
-
-
-
-
-
-
-
-
-<header>
-  <nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
-    <div class="container-xl">
-
-      
-      <div class="d-none d-lg-inline-flex">
-        <a class="navbar-brand" href="/">ASGARD Group</a>
-      </div>
-      
-
-      
-      <button type="button" class="navbar-toggler" data-toggle="collapse"
-              data-target="#navbar-content" aria-controls="navbar-content" aria-expanded="false" aria-label="Toggle navigation">
-      <span><i class="fas fa-bars"></i></span>
-      </button>
-      
-
-      
-      <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none">
-        <a class="navbar-brand" href="/">ASGARD Group</a>
-      </div>
-      
-
-      
-      
-      <div class="navbar-collapse main-menu-item collapse justify-content-end" id="navbar-content">
-
-        
-        <ul class="navbar-nav d-md-inline-flex">
-          
-
-          
-
-          
-          
-          
-
-          
-
-          
-          
-          
-          
-
-          
-            
-              
-              
-            
-            
-          
-
-          <li class="nav-item">
-            <a class="nav-link " href="/post"><span>News</span></a>
-          </li>
-
-          
-          
-
-          
-
-          
-          
-          
-            
-          
-
-          
-
-          
-          
-          
-          
-
-          
-            
-              
-              
-            
-            
-          
-
-          <li class="nav-item">
-            <a class="nav-link " href="/people"><span>People</span></a>
-          </li>
-
-          
-          
-
-          
-
-          
-          
-          
-            
-          
-
-          
-
-          
-          
-          
-          
-
-          
-            
-              
-              
-            
-            
-          
-
-          <li class="nav-item">
-            <a class="nav-link " href="/dates"><span>Dates</span></a>
-          </li>
-
-          
-          
-
-          
-
-          
-          
-          
-            
-          
-
-          
-
-          
-          
-          
-          
-
-          
-            
-              
-              
-            
-            
-          
-
-          <li class="nav-item">
-            <a class="nav-link " href="/publication"><span>Publications</span></a>
-          </li>
-
-          
-          
-
-          
-
-          
-          
-          
-            
-          
-
-          
-
-          
-          
-          
-          
-
-          
-            
-              
-              
-            
-            
-          
-
-          <li class="nav-item">
-            <a class="nav-link " href="/project"><span>Projects</span></a>
-          </li>
-
-          
-          
-
-          
-
-          
-          
-          
-            
-          
-
-          
-
-          
-          
-          
-          
-
-          
-            
-              
-              
-            
-            
-          
-
-          <li class="nav-item">
-            <a class="nav-link " href="/contact"><span>Contact</span></a>
-          </li>
-
-          
-          
-
-        
-
-          
-        </ul>
-      </div>
-
-      <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
-
-        
-        
-          
-        
-
-        
-        
-        
-        <li class="nav-item">
-          <a class="nav-link js-search" href="#" aria-label="Search"><i class="fas fa-search" aria-hidden="true"></i></a>
-        </li>
-        
-
-        
-        
-        
-        <li class="nav-item dropdown theme-dropdown">
-          <a href="#" class="nav-link" data-toggle="dropdown" aria-haspopup="true" aria-label="Display preferences">
-            <i class="fas fa-moon" aria-hidden="true"></i>
-          </a>
-          <div class="dropdown-menu">
-            <a href="#" class="dropdown-item js-set-theme-light">
-              <span>Light</span>
-            </a>
-            <a href="#" class="dropdown-item js-set-theme-dark">
-              <span>Dark</span>
-            </a>
-            <a href="#" class="dropdown-item js-set-theme-auto">
-              <span>Automatic</span>
-            </a>
-          </div>
-        </li>
-        
-
-        
-        
-
+<body class="kind-section section-dates">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="brand" href="/">
+<picture>
+  <source media="(max-width: 820px)" srcset="/images/brand/logo-icon_hu_acead9155105da21.webp" width="40" height="40">
+  <img class="logo" src="/images/brand/logo-horizontal-dark-bg_hu_16e69d367c9cc8fb.webp" srcset="/images/brand/logo-horizontal-dark-bg_hu_16e69d367c9cc8fb.webp 1x, /images/brand/logo-horizontal-dark-bg_hu_15d687541c07fb9e.webp 2x" width="171" height="48" alt="ASGARD – Astrophysical Gas &amp; Radiation Dynamics" loading="eager" decoding="async">
+</picture>
+</a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul class="nav__links">
+        <li><a href="/research/">Research</a></li>
+        <li><a href="/people/">People</a></li>
+        <li><a href="/publication/">Publications</a></li>
+        <li><a href="/post/">News</a></li>
+        <li><a href="/dates/" class="is-active" aria-current="page">Meetings</a></li>
+        <li><a href="/contact/">Contact</a></li>
       </ul>
-
+      <a class="pill" href="/#join">Join us</a>
+    </nav>
+    <div class="header-tools">
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch dark mode" aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
     </div>
-  </nav>
+  </div>
 </header>
 
+<main id="main">
 
-  </div>
 
-  <div class="page-body">
-    
-    
-    
+<header class="wrap page-head">
+  <h1 class="h1">Group meetings</h1>
+</header>
 
-    
-  <section class="dates-list container">
-      <header>
-      <h1>Dates</h1>
-      <div class="lead"><p>This section lists the research group meetings (talks and seminars). Upcoming meetings are shown first; past meetings are shown lower on the page.</p>
-<p><strong>Weekly group meetings: Wednesdays, 14:00–15:00</strong> in the ARI seminar room (see the agenda posted below).</p>
-<p><strong>Numerical/Theoretical Journal Club:</strong> organized by Caitlin Doughty and Fernando Hidalgo-Pineda — <strong>Mondays, 14:00–14:30</strong> in the library lounge of ARI.</p>
+<div class="wrap page-body"><div class="info-box prose" style="margin-bottom:56px"><p>This section lists the research group meetings (talks and seminars). Upcoming meetings are shown first; past meetings are shown lower on the page.</p>
+<p><strong>Weekly group meetings: Wednesdays, 14:00–15:00</strong> in the Weberstr. lounge (Weberstr. 13; see the agenda posted below).</p>
+<p><strong>Numerical/Theoretical Journal Club:</strong> organized by Caitlin Doughty and Fernando Hidalgo-Pineda — <strong>Mondays, 14:00–14:30</strong>, also in the Weberstr. lounge.</p>
 </div>
-    </header>
-
-    
-
-    
-    
-
-    
-    
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-          
-        
-      
-    
-      
-        
-      
-    
-
-    
-    
-
-    <div class="upcoming">
-      <h2>Upcoming</h2>
-      
-        <p>No upcoming meetings scheduled.</p>
-      
+  <section class="group" aria-labelledby="upcoming">
+    <h2 class="group__title" id="upcoming">Upcoming</h2>
+    <div class="list list--end" data-meetings="upcoming">
     </div>
-
-    <div class="past" style="opacity:0.7;margin-top:2rem;">
-      <h2>Past</h2>
-      
-        <ul class="list-unstyled">
-        
-          <li class="mb-2">
-            <a href="/dates/2026-12-02-tirso-intro-group-logistics/"><strong>2026-12-02</strong> — Introduction of Tirso Marin-Gilabert &amp; group logistics discussion</a>
-            
-              <div class="small text-muted">Speakers: Tirso Marin-Gilabert, All</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-11-25-lucia-haerer-thibault-vieu/"><strong>2026-11-25</strong> — Lucia Haerer &amp; Thibault Vieu (MPIK) — External talks</a>
-            
-              <div class="small text-muted">Speakers: Lucia Haerer (MPIK), Thibault Vieu (MPIK)</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-11-18-flow-conference-llm-workflows/"><strong>2026-11-18</strong> — Groningen FLOW conference recap &amp; LLM workflows discussion</a>
-            
-              <div class="small text-muted">Speakers: Fernando Hidalgo Pineda, Benedikt Seidl</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-11-11-bring-a-plot-update-round/"><strong>2026-11-11</strong> — &#34;Bring a plot&#34; / quick project update round</a>
-            
-              <div class="small text-muted">Speakers: All</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-11-04-yizhan-zhang-seok-jun-chang/"><strong>2026-11-04</strong> — Yizhan Zhang (Fudan University) &amp; Seok-Jun Chang (MPA) — Talks</a>
-            
-              <div class="small text-muted">Speakers: Yizhan Zhang (Fudan University), Seok-Jun Chang (MPA)</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-10-28-bring-a-plot/"><strong>2026-10-28</strong> — Quick intro / &#34;bring a plot&#34; round</a>
-            
-              <div class="small text-muted">Speakers: All</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-10-21-leonard-storcks-bertalan-tom/"><strong>2026-10-21</strong> — Leonard Storcks (IWR, Uni Heidelberg) — External talk &#43; project updates/intros (Bertalan, Tom)</a>
-            
-              <div class="small text-muted">Speakers: Leonard Storcks (IWR, Uni Heidelberg), Bertalan, Tom</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-10-14-akash-vani-group-initiatives/"><strong>2026-10-14</strong> — Akash Vani — External talk (MPA) &#43; discussion on group initiatives</a>
-            
-              <div class="small text-muted">Speakers: Akash Vani (MPA)</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-10-07-intro-round-us-tour-recap/"><strong>2026-10-07</strong> — Group meeting restart: intro round, US-Tour recap (Fernando) &amp; planning</a>
-            
-              <div class="small text-muted">Speakers: Fernando</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-08-12-updates/"><strong>2026-08-12</strong> — Update round</a>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-07-29-icmrecap/"><strong>2026-07-29</strong> — ICM conference recap (Fernando) &amp; Update round</a>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-07-22-ari-summer-party/"><strong>2026-07-22</strong> — ARI summer party (no group meeting)</a>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-07-15-research-update-fernando-conferences--turbook/"><strong>2026-07-15</strong> — Research update (Fernando),  conference recaps</a>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-07-08-updates/"><strong>2026-07-08</strong> — Quick round of updates</a>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-07-01-intro-update-round/"><strong>2026-07-01</strong> — Round of intros and research updates</a>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-06-17-group-retreat/"><strong>2026-06-17</strong> — Group retreat</a>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-06-10-oleg-gnedin/"><strong>2026-06-10</strong> — Oleg Gnedin &amp; Benedikt Seidl — External talks</a>
-            
-              <div class="small text-muted">Speakers: Oleg Gnedin</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-06-03-aim-preparation-hackathon/"><strong>2026-06-03</strong> — AIM preparation / Hackathon</a>
-            
-              <div class="small text-muted">Speakers: Group</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-05-27-ole-wittig-turbulence-book/"><strong>2026-05-27</strong> — Ole Wittig project update &amp; turbulence book</a>
-            
-              <div class="small text-muted">Speakers: Ole Wittig</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-05-20-lachlan-lancaster/"><strong>2026-05-20</strong> — Lachlan Lancaster — External talk (CCA)</a>
-            
-              <div class="small text-muted">Speakers: Lachlan Lancaster (CCA)</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-05-13-project-updates-alankar-silvia/"><strong>2026-05-13</strong> — Project update Alankar &amp; Turbulence book (Fernando)</a>
-            
-              <div class="small text-muted">Speakers: Alankar, Fernando</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-05-06-uli-steinwandel-caitlin/"><strong>2026-05-06</strong> — Short external talk: Uli Steinwandel (MPA) &#43; project update: Caitlin</a>
-            
-              <div class="small text-muted">Speakers: Uli Steinwandel (MPA), Caitlin</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-04-29-project-update-benedikt-seidl-max/"><strong>2026-04-29</strong> — Project update: Benedikt Seidl &#43; Lya lecture part 2 (Max)</a>
-            
-              <div class="small text-muted">Speakers: Benedikt Seidl, Max</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-04-22-rainer-weinberger/"><strong>2026-04-22</strong> — Rainer Weinberger — External talk (AIP)</a>
-            
-              <div class="small text-muted">Speakers: Rainer Weinberger (AIP)</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-04-15-project-updates-rafael-fernando-max/"><strong>2026-04-15</strong> — Project updates: Rafael &amp; Fernando &#43; turbulence review chapter 8 &amp; 9 (Max)</a>
-            
-              <div class="small text-muted">Speakers: Rafael, Fernando, Max</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-04-08-skip-easter-break/"><strong>2026-04-08</strong> — (skip, Easter break)</a>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-04-01-antti-rantala/"><strong>2026-04-01</strong> — Antti Rantala — External seminar (KICC)</a>
-            
-              <div class="small text-muted">Speakers: Antti Rantala (KICC)</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-03-25-victor-ksoll/"><strong>2026-03-25</strong> — Meet the new neighbors — Victor Ksoll &amp; update round</a>
-            
-              <div class="small text-muted">Speakers: Victor Ksoll</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-03-18-seok-jun-chang/"><strong>2026-03-18</strong> — Seok-Jun Chang — External talk (MPA)</a>
-            
-              <div class="small text-muted">Speakers: Seok-Jun Chang (MPA)</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-03-11-zah-science-dat/"><strong>2026-03-11</strong> — ZAH Astronomer Convention</a>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-03-04-skip-teaching/"><strong>2026-03-04</strong> — (no group meeting - teaching week Max)</a>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-02-25-max-gronke-backboard/"><strong>2026-02-25</strong> — Lya escape — Blackboard talk &amp; Turbulence review</a>
-            
-              <div class="small text-muted">Speakers: Max Gronke</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-01-21-natalia-lahen/"><strong>2026-02-18</strong> — Update round &amp; Meet the new neighbors</a>
-            
-              <div class="small text-muted">Speakers: Natalia Lahen</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-02-16-ming-sun/"><strong>2026-02-16</strong> — Special talk: Prof. Ming Sun — Jellyfish galaxies</a>
-            
-              <div class="small text-muted">Speakers: Prof. Ming Sun (University of Alabama, Huntsville)</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-02-11-max-gronke/"><strong>2026-02-11</strong> — Meet the new neighbors &amp; turbulence review</a>
-            
-              <div class="small text-muted">Speakers: Rainer Spurzem</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-02-09-numerical-theoretical-journal-club/"><strong>2026-02-09</strong> — Numerical/Theoretical Journal Club — weekly</a>
-            
-              <div class="small text-muted">Speakers: Caitlin Doughty, Fernando Hidalgo-Pineda</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-02-04/"><strong>2026-02-04</strong> — Meet the new neighbors (Philipp Girichiris) &amp; update round </a>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-01-28-navonil-saha/"><strong>2026-01-28</strong> — Meet the new neighbors — Navonil Saha &amp; Turbulence review</a>
-            
-              <div class="small text-muted">Speakers: Navonil Saha, Fernando, Max</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2026-01-14-lise-ramambason/"><strong>2026-01-14</strong> — Meet the new neighbors and external talk — Lise Ramambason and Alankar Dutta</a>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-12-17-caroline-chris-byrohl/"><strong>2025-12-17</strong> — Meet the new neighbors &amp; external talk — Caroline Bertemes &amp; Chris Byrohl</a>
-            
-              <div class="small text-muted">Speakers: Caroline Bertemes, Chris Byrohl</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-12-10-philipp-girichidis-fernando-max/"><strong>2025-12-10</strong> — Meet the new neighbors &amp; Project Update — Oleg Egorov, Jiazhou Xu</a>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-12-03-jonathan-stern/"><strong>2025-12-03</strong> — External talk — Jonathan Stern</a>
-            
-              <div class="small text-muted">Speakers: Jonathan Stern</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-11-26-andreas-sander-rafael-benedikt/"><strong>2025-11-26</strong> — Meet the new neighbors &amp; Turbulence Review I-II — Andreas Sander, Rafael, Benedikt</a>
-            
-              <div class="small text-muted">Speakers: Andreas Sander, Rafael, Benedikt</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-11-19-hitesh-seok-jun-sunmyon/"><strong>2025-11-19</strong> — External talks — Hitesh Kishore Das, Seok-Jun Chang, Sunmyon Chon</a>
-            
-              <div class="small text-muted">Speakers: Hitesh Kishore Das, Seok-Jun Chang, Sunmyon Chon</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-11-12-tobias-buck-fernando-etal/"><strong>2025-11-12</strong> — Meet the new neighbors &amp; Multiphase 25 recap — Tobias Buck, Fernando, Rafael, Ritali, Alankar, Max</a>
-            
-              <div class="small text-muted">Speakers: Tobias Buck, Fernando, Rafael, Ritali, Alankar, Max</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-11-10-lyman-alpha-escape/"><strong>2025-11-10</strong> — The curious escape of Lyman-α photons</a>
-            
-              <div class="small text-muted">Speakers: Silvia Almada-Monter</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-10-29-kathryn-kreckel-oleg-egorov/"><strong>2025-10-29</strong> — Meet the new neighbors — Kathryn Kreckel &amp; Oleg Egorov</a>
-            
-              <div class="small text-muted">Speakers: Kathryn Kreckel, Oleg Egorov</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-10-22-kai-wu-silvia/"><strong>2025-10-22</strong> — Meet the new neighbors / conference recap — Kai Wu &amp; Silvia</a>
-            
-              <div class="small text-muted">Speakers: Kai Wu, Silvia</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-10-15-fernando-alankar-seok-jun/"><strong>2025-10-15</strong> — Conference recaps — Fernando, Alankar, Seok-Jun</a>
-            
-              <div class="small text-muted">Speakers: Fernando, Alankar, Seok-Jun</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-10-15-magneto-rt-talk/"><strong>2025-10-15</strong> — Magneto-radiative instabilities in outflows</a>
-            
-              <div class="small text-muted">Speakers: Max Gronke</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-09-24-update-shotgun/"><strong>2025-09-24</strong> — Update round: shotgun style — All</a>
-            
-              <div class="small text-muted">Speakers: All</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-09-17-rafael-chris-byrohl/"><strong>2025-09-17</strong> — Introduction &amp; RT on GPUs — Rafael &amp; Chris Byrohl</a>
-            
-              <div class="small text-muted">Speakers: Rafael, Chris Byrohl</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-09-10-alankar-all/"><strong>2025-09-10</strong> — Cooling flows in TRMLs &amp; arXiv round — Alankar &amp; group</a>
-            
-              <div class="small text-muted">Speakers: Alankar, Group</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-09-03-hitesh-all/"><strong>2025-09-03</strong> — MPA recap &amp; arXiv round — Hitesh &amp; group</a>
-            
-              <div class="small text-muted">Speakers: Hitesh, Group</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-08-13-johannes-buchner-guang-xing-li/"><strong>2025-08-13</strong> — Observations for theorists &amp; Adjacent Correlation Analysis — Johannes Buchner &amp; Guang-Xing Li</a>
-            
-              <div class="small text-muted">Speakers: Johannes Buchner, Guang-Xing Li</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-08-06-ioannis/"><strong>2025-08-06</strong> — Project update &amp; arXiv round — Ioannis &amp; group</a>
-            
-              <div class="small text-muted">Speakers: Ioannis, Group</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-07-30-ankita-pietro-vicky/"><strong>2025-07-30</strong> — TI in turbulence / ELAN modeling / Sunburst Arc — Ankita, Pietro, Vicky</a>
-            
-              <div class="small text-muted">Speakers: Ankita, Pietro, Vicky</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-07-23-aip-recap/"><strong>2025-07-23</strong> — AIP conference recap — Hitesh, Alankar, Ritali, Fernando, Max</a>
-            
-              <div class="small text-muted">Speakers: Hitesh, Alankar, Ritali, Fernando, Max</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-07-16-rajesh-silvia/"><strong>2025-07-16</strong> — Project Update &amp; Stockholm conference recap — Rajesh &amp; Silvia</a>
-            
-              <div class="small text-muted">Speakers: Rajesh, Silvia</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-07-09-hitesh-vadim-semenov/"><strong>2025-07-09</strong> — TI &amp; subgrid turbulence — Hitesh &amp; Vadim Semenov</a>
-            
-              <div class="small text-muted">Speakers: Hitesh, Vadim Semenov</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/2025-07-02-mini-hackathon/"><strong>2025-07-02</strong> — Mini-hackathon</a>
-            
-              <div class="small text-muted">Speakers: Group</div>
-            
-          </li>
-        
-          <li class="mb-2">
-            <a href="/dates/readme/"><strong>0001-01-01</strong> — </a>
-            
-          </li>
-        
-        </ul>
-      
+    <p class="muted" data-meetings-empty>No upcoming meetings scheduled yet.</p>
+  </section>
+  <section class="group is-past" aria-labelledby="past">
+    <h2 class="group__title" id="past">Past</h2>
+    <div class="list list--end" data-meetings="past"><div data-start="1796216400"><a class="item" href="/dates/2026-12-02-tirso-intro-group-logistics/">
+  <time class="item__date" datetime="2026-12-02T14:00">2 Dec 2026</time>
+  <span class="item__body">
+    <span class="item__title">Introduction of Tirso Marin-Gilabert &amp; group logistics discussion</span>
+    <span class="item__text">Wed 14:00 · Tirso Marin-Gilabert, All</span>
+  </span>
+</a>
+</div><div data-start="1795611600"><a class="item" href="/dates/2026-11-25-lucia-haerer-thibault-vieu/">
+  <time class="item__date" datetime="2026-11-25T14:00">25 Nov 2026</time>
+  <span class="item__body">
+    <span class="item__title">Lucia Haerer &amp; Thibault Vieu (MPIK) — External talks</span>
+    <span class="item__text">Wed 14:00 · Lucia Haerer (MPIK), Thibault Vieu (MPIK)</span>
+  </span>
+</a>
+</div><div data-start="1795006800"><a class="item" href="/dates/2026-11-18-flow-conference-llm-workflows/">
+  <time class="item__date" datetime="2026-11-18T14:00">18 Nov 2026</time>
+  <span class="item__body">
+    <span class="item__title">Groningen FLOW conference recap &amp; LLM workflows discussion</span>
+    <span class="item__text">Wed 14:00 · Fernando Hidalgo Pineda, Benedikt Seidl</span>
+  </span>
+</a>
+</div><div data-start="1794402000"><a class="item" href="/dates/2026-11-11-bring-a-plot-update-round/">
+  <time class="item__date" datetime="2026-11-11T14:00">11 Nov 2026</time>
+  <span class="item__body">
+    <span class="item__title">&#34;Bring a plot&#34; / quick project update round</span>
+    <span class="item__text">Wed 14:00 · All</span>
+  </span>
+</a>
+</div><div data-start="1793797200"><a class="item" href="/dates/2026-11-04-yizhan-zhang-seok-jun-chang/">
+  <time class="item__date" datetime="2026-11-04T14:00">4 Nov 2026</time>
+  <span class="item__body">
+    <span class="item__title">Yizhan Zhang (Fudan University) &amp; Seok-Jun Chang (MPA) — Talks</span>
+    <span class="item__text">Wed 14:00 · Yizhan Zhang (Fudan University), Seok-Jun Chang (MPA)</span>
+  </span>
+</a>
+</div><div data-start="1793192400"><a class="item" href="/dates/2026-10-28-bring-a-plot/">
+  <time class="item__date" datetime="2026-10-28T14:00">28 Oct 2026</time>
+  <span class="item__body">
+    <span class="item__title">Quick intro / &#34;bring a plot&#34; round</span>
+    <span class="item__text">Wed 14:00 · All</span>
+  </span>
+</a>
+</div><div data-start="1792584000"><a class="item" href="/dates/2026-10-21-leonard-storcks-bertalan-tom/">
+  <time class="item__date" datetime="2026-10-21T14:00">21 Oct 2026</time>
+  <span class="item__body">
+    <span class="item__title">Leonard Storcks (IWR, Uni Heidelberg) — External talk &#43; project updates/intros (Bertalan, Tom)</span>
+    <span class="item__text">Wed 14:00 · Leonard Storcks (IWR, Uni Heidelberg), Bertalan, Tom</span>
+  </span>
+</a>
+</div><div data-start="1791979200"><a class="item" href="/dates/2026-10-14-akash-vani-group-initiatives/">
+  <time class="item__date" datetime="2026-10-14T14:00">14 Oct 2026</time>
+  <span class="item__body">
+    <span class="item__title">Akash Vani — External talk (MPA) &#43; discussion on group initiatives</span>
+    <span class="item__text">Wed 14:00 · Seminar / External · Akash Vani (MPA)</span>
+  </span>
+</a>
+</div><div data-start="1791374400"><a class="item" href="/dates/2026-10-07-intro-round-us-tour-recap/">
+  <time class="item__date" datetime="2026-10-07T14:00">7 Oct 2026</time>
+  <span class="item__body">
+    <span class="item__title">Group meeting restart: intro round, US-Tour recap (Fernando) &amp; planning</span>
+    <span class="item__text">Wed 14:00 · Fernando</span>
+  </span>
+</a>
+</div><div data-start="1786539600"><a class="item" href="/dates/2026-08-12-updates/">
+  <time class="item__date" datetime="2026-08-12T14:00">12 Aug 2026</time>
+  <span class="item__body">
+    <span class="item__title">Update round</span>
+    <span class="item__text">Wed 14:00</span>
+  </span>
+</a>
+</div><div data-start="1785330000"><a class="item" href="/dates/2026-07-29-icmrecap/">
+  <time class="item__date" datetime="2026-07-29T14:00">29 Jul 2026</time>
+  <span class="item__body">
+    <span class="item__title">ICM conference recap (Fernando) &amp; Update round</span>
+    <span class="item__text">Wed 14:00</span>
+  </span>
+</a>
+</div><div data-start="1784730600"><a class="item" href="/dates/2026-07-22-ari-summer-party/">
+  <time class="item__date" datetime="2026-07-22T15:30">22 Jul 2026</time>
+  <span class="item__body">
+    <span class="item__title">ARI summer party (no group meeting)</span>
+    <span class="item__text">Wed 15:30</span>
+  </span>
+</a>
+</div><div data-start="1784120400"><a class="item" href="/dates/2026-07-15-research-update-fernando-conferences--turbook/">
+  <time class="item__date" datetime="2026-07-15T14:00">15 Jul 2026</time>
+  <span class="item__body">
+    <span class="item__title">Research update (Fernando),  conference recaps</span>
+    <span class="item__text">Wed 14:00</span>
+  </span>
+</a>
+</div><div data-start="1783515600"><a class="item" href="/dates/2026-07-08-updates/">
+  <time class="item__date" datetime="2026-07-08T14:00">8 Jul 2026</time>
+  <span class="item__body">
+    <span class="item__title">Quick round of updates</span>
+    <span class="item__text">Wed 14:00</span>
+  </span>
+</a>
+</div><div data-start="1782910800"><a class="item" href="/dates/2026-07-01-intro-update-round/">
+  <time class="item__date" datetime="2026-07-01T14:00">1 Jul 2026</time>
+  <span class="item__body">
+    <span class="item__title">Round of intros and research updates</span>
+    <span class="item__text">Wed 14:00</span>
+  </span>
+</a>
+</div><div data-start="1781686800"><a class="item" href="/dates/2026-06-17-group-retreat/">
+  <time class="item__date" datetime="2026-06-17T10:00">17 Jun 2026</time>
+  <span class="item__body">
+    <span class="item__title">Group retreat</span>
+    <span class="item__text">Wed 10:00</span>
+  </span>
+</a>
+</div><div data-start="1781096400"><a class="item" href="/dates/2026-06-10-oleg-gnedin/">
+  <time class="item__date" datetime="2026-06-10T14:00">10 Jun 2026</time>
+  <span class="item__body">
+    <span class="item__title">Oleg Gnedin &amp; Benedikt Seidl — External talks</span>
+    <span class="item__text">Wed 14:00 · Seminar / External · Oleg Gnedin</span>
+  </span>
+</a>
+</div><div data-start="1780491600"><a class="item" href="/dates/2026-06-03-aim-preparation-hackathon/">
+  <time class="item__date" datetime="2026-06-03T14:00">3 Jun 2026</time>
+  <span class="item__body">
+    <span class="item__title">AIM preparation / Hackathon</span>
+    <span class="item__text">Wed 14:00 · Weberstr. lounge · Group</span>
+  </span>
+</a>
+</div><div data-start="1779886800"><a class="item" href="/dates/2026-05-27-ole-wittig-turbulence-book/">
+  <time class="item__date" datetime="2026-05-27T14:00">27 May 2026</time>
+  <span class="item__body">
+    <span class="item__title">Ole Wittig project update &amp; turbulence book</span>
+    <span class="item__text">Wed 14:00 · Ole Wittig</span>
+  </span>
+</a>
+</div><div data-start="1779282000"><a class="item" href="/dates/2026-05-20-lachlan-lancaster/">
+  <time class="item__date" datetime="2026-05-20T14:00">20 May 2026</time>
+  <span class="item__body">
+    <span class="item__title">Lachlan Lancaster — External talk (CCA)</span>
+    <span class="item__text">Wed 14:00 · Seminar / External · Lachlan Lancaster (CCA)</span>
+  </span>
+</a>
+</div><div data-start="1778677200"><a class="item" href="/dates/2026-05-13-project-updates-alankar-silvia/">
+  <time class="item__date" datetime="2026-05-13T14:00">13 May 2026</time>
+  <span class="item__body">
+    <span class="item__title">Project update Alankar &amp; Turbulence book (Fernando)</span>
+    <span class="item__text">Wed 14:00 · Alankar, Fernando</span>
+  </span>
+</a>
+</div><div data-start="1778072400"><a class="item" href="/dates/2026-05-06-uli-steinwandel-caitlin/">
+  <time class="item__date" datetime="2026-05-06T14:00">6 May 2026</time>
+  <span class="item__body">
+    <span class="item__title">Short external talk: Uli Steinwandel (MPA) &#43; project update: Caitlin</span>
+    <span class="item__text">Wed 14:00 · Seminar / External · Uli Steinwandel (MPA), Caitlin</span>
+  </span>
+</a>
+</div><div data-start="1777467600"><a class="item" href="/dates/2026-04-29-project-update-benedikt-seidl-max/">
+  <time class="item__date" datetime="2026-04-29T14:00">29 Apr 2026</time>
+  <span class="item__body">
+    <span class="item__title">Project update: Benedikt Seidl &#43; Lya lecture part 2 (Max)</span>
+    <span class="item__text">Wed 14:00 · Benedikt Seidl, Max</span>
+  </span>
+</a>
+</div><div data-start="1776862800"><a class="item" href="/dates/2026-04-22-rainer-weinberger/">
+  <time class="item__date" datetime="2026-04-22T14:00">22 Apr 2026</time>
+  <span class="item__body">
+    <span class="item__title">Rainer Weinberger — External talk (AIP)</span>
+    <span class="item__text">Wed 14:00 · Seminar / External · Rainer Weinberger (AIP)</span>
+  </span>
+</a>
+</div><div data-start="1776258000"><a class="item" href="/dates/2026-04-15-project-updates-rafael-fernando-max/">
+  <time class="item__date" datetime="2026-04-15T14:00">15 Apr 2026</time>
+  <span class="item__body">
+    <span class="item__title">Project updates: Rafael &amp; Fernando &#43; turbulence review chapter 8 &amp; 9 (Max)</span>
+    <span class="item__text">Wed 14:00 · Rafael, Fernando, Max</span>
+  </span>
+</a>
+</div><div data-start="1775653200"><a class="item" href="/dates/2026-04-08-skip-easter-break/">
+  <time class="item__date" datetime="2026-04-08T14:00">8 Apr 2026</time>
+  <span class="item__body">
+    <span class="item__title">(skip, Easter break)</span>
+    <span class="item__text">Wed 14:00</span>
+  </span>
+</a>
+</div><div data-start="1775048400"><a class="item" href="/dates/2026-04-01-antti-rantala/">
+  <time class="item__date" datetime="2026-04-01T14:00">1 Apr 2026</time>
+  <span class="item__body">
+    <span class="item__title">Antti Rantala — External seminar (KICC)</span>
+    <span class="item__text">Wed 14:00 · Antti Rantala (KICC)</span>
+  </span>
+</a>
+</div><div data-start="1774443600"><a class="item" href="/dates/2026-03-25-victor-ksoll/">
+  <time class="item__date" datetime="2026-03-25T14:00">25 Mar 2026</time>
+  <span class="item__body">
+    <span class="item__title">Meet the new neighbors — Victor Ksoll &amp; update round</span>
+    <span class="item__text">Wed 14:00 · Victor Ksoll</span>
+  </span>
+</a>
+</div><div data-start="1773838800"><a class="item" href="/dates/2026-03-18-seok-jun-chang/">
+  <time class="item__date" datetime="2026-03-18T14:00">18 Mar 2026</time>
+  <span class="item__body">
+    <span class="item__title">Seok-Jun Chang — External talk (MPA)</span>
+    <span class="item__text">Wed 14:00 · Seminar / External · Seok-Jun Chang (MPA)</span>
+  </span>
+</a>
+</div><div data-start="1773216000"><a class="item" href="/dates/2026-03-11-zah-science-dat/">
+  <time class="item__date" datetime="2026-03-11T09:00">11 Mar 2026</time>
+  <span class="item__body">
+    <span class="item__title">ZAH Astronomer Convention</span>
+    <span class="item__text">Wed 09:00</span>
+  </span>
+</a>
+</div><div data-start="1772629200"><a class="item" href="/dates/2026-03-04-skip-teaching/">
+  <time class="item__date" datetime="2026-03-04T14:00">4 Mar 2026</time>
+  <span class="item__body">
+    <span class="item__title">(no group meeting - teaching week Max)</span>
+    <span class="item__text">Wed 14:00</span>
+  </span>
+</a>
+</div><div data-start="1772024400"><a class="item" href="/dates/2026-02-25-max-gronke-backboard/">
+  <time class="item__date" datetime="2026-02-25T14:00">25 Feb 2026</time>
+  <span class="item__body">
+    <span class="item__title">Lya escape — Blackboard talk &amp; Turbulence review</span>
+    <span class="item__text">Wed 14:00 · Max Gronke</span>
+  </span>
+</a>
+</div><div data-start="1771419600"><a class="item" href="/dates/2026-01-21-natalia-lahen/">
+  <time class="item__date" datetime="2026-02-18T14:00">18 Feb 2026</time>
+  <span class="item__body">
+    <span class="item__title">Update round &amp; Meet the new neighbors</span>
+    <span class="item__text">Wed 14:00 · Natalia Lahen</span>
+  </span>
+</a>
+</div><div data-start="1771236000"><a class="item" href="/dates/2026-02-16-ming-sun/">
+  <time class="item__date" datetime="2026-02-16T11:00">16 Feb 2026</time>
+  <span class="item__body">
+    <span class="item__title">Special talk: Prof. Ming Sun — Jellyfish galaxies</span>
+    <span class="item__text">Mon 11:00 · Prof. Ming Sun (University of Alabama, Huntsville)</span>
+  </span>
+</a>
+</div><div data-start="1770814800"><a class="item" href="/dates/2026-02-11-max-gronke/">
+  <time class="item__date" datetime="2026-02-11T14:00">11 Feb 2026</time>
+  <span class="item__body">
+    <span class="item__title">Meet the new neighbors &amp; turbulence review</span>
+    <span class="item__text">Wed 14:00 · Rainer Spurzem</span>
+  </span>
+</a>
+</div><div data-start="1770642000"><a class="item" href="/dates/2026-02-09-numerical-theoretical-journal-club/">
+  <time class="item__date" datetime="2026-02-09T14:00">9 Feb 2026</time>
+  <span class="item__body">
+    <span class="item__title">Numerical/Theoretical Journal Club — weekly</span>
+    <span class="item__text">Mon 14:00 · Weberstr. lounge · Caitlin Doughty, Fernando Hidalgo-Pineda</span>
+  </span>
+</a>
+</div><div data-start="1770210000"><a class="item" href="/dates/2026-02-04/">
+  <time class="item__date" datetime="2026-02-04T14:00">4 Feb 2026</time>
+  <span class="item__body">
+    <span class="item__title">Meet the new neighbors (Philipp Girichiris) &amp; update round </span>
+    <span class="item__text">Wed 14:00</span>
+  </span>
+</a>
+</div><div data-start="1769605200"><a class="item" href="/dates/2026-01-28-navonil-saha/">
+  <time class="item__date" datetime="2026-01-28T14:00">28 Jan 2026</time>
+  <span class="item__body">
+    <span class="item__title">Meet the new neighbors — Navonil Saha &amp; Turbulence review</span>
+    <span class="item__text">Wed 14:00 · Navonil Saha, Fernando, Max</span>
+  </span>
+</a>
+</div><div data-start="1768395600"><a class="item" href="/dates/2026-01-14-lise-ramambason/">
+  <time class="item__date" datetime="2026-01-14T14:00">14 Jan 2026</time>
+  <span class="item__body">
+    <span class="item__title">Meet the new neighbors and external talk — Lise Ramambason and Alankar Dutta</span>
+    <span class="item__text">Wed 14:00</span>
+  </span>
+</a>
+</div><div data-start="1765976400"><a class="item" href="/dates/2025-12-17-caroline-chris-byrohl/">
+  <time class="item__date" datetime="2025-12-17T14:00">17 Dec 2025</time>
+  <span class="item__body">
+    <span class="item__title">Meet the new neighbors &amp; external talk — Caroline Bertemes &amp; Chris Byrohl</span>
+    <span class="item__text">Wed 14:00 · Caroline Bertemes, Chris Byrohl</span>
+  </span>
+</a>
+</div><div data-start="1765371600"><a class="item" href="/dates/2025-12-10-philipp-girichidis-fernando-max/">
+  <time class="item__date" datetime="2025-12-10T14:00">10 Dec 2025</time>
+  <span class="item__body">
+    <span class="item__title">Meet the new neighbors &amp; Project Update — Oleg Egorov, Jiazhou Xu</span>
+    <span class="item__text">Wed 14:00</span>
+  </span>
+</a>
+</div><div data-start="1764766800"><a class="item" href="/dates/2025-12-03-jonathan-stern/">
+  <time class="item__date" datetime="2025-12-03T14:00">3 Dec 2025</time>
+  <span class="item__body">
+    <span class="item__title">External talk — Jonathan Stern</span>
+    <span class="item__text">Wed 14:00 · Jonathan Stern</span>
+  </span>
+</a>
+</div><div data-start="1764162000"><a class="item" href="/dates/2025-11-26-andreas-sander-rafael-benedikt/">
+  <time class="item__date" datetime="2025-11-26T14:00">26 Nov 2025</time>
+  <span class="item__body">
+    <span class="item__title">Meet the new neighbors &amp; Turbulence Review I-II — Andreas Sander, Rafael, Benedikt</span>
+    <span class="item__text">Wed 14:00 · Andreas Sander, Rafael, Benedikt</span>
+  </span>
+</a>
+</div><div data-start="1763557200"><a class="item" href="/dates/2025-11-19-hitesh-seok-jun-sunmyon/">
+  <time class="item__date" datetime="2025-11-19T14:00">19 Nov 2025</time>
+  <span class="item__body">
+    <span class="item__title">External talks — Hitesh Kishore Das, Seok-Jun Chang, Sunmyon Chon</span>
+    <span class="item__text">Wed 14:00 · Hitesh Kishore Das, Seok-Jun Chang, Sunmyon Chon</span>
+  </span>
+</a>
+</div><div data-start="1762952400"><a class="item" href="/dates/2025-11-12-tobias-buck-fernando-etal/">
+  <time class="item__date" datetime="2025-11-12T14:00">12 Nov 2025</time>
+  <span class="item__body">
+    <span class="item__title">Meet the new neighbors &amp; Multiphase 25 recap — Tobias Buck, Fernando, Rafael, Ritali, Alankar, Max</span>
+    <span class="item__text">Wed 14:00 · Tobias Buck, Fernando, Rafael, Ritali, Alankar, Max</span>
+  </span>
+</a>
+</div><div data-start="1762783200"><a class="item" href="/dates/2025-11-10-lyman-alpha-escape/">
+  <time class="item__date" datetime="2025-11-10T15:00">10 Nov 2025</time>
+  <span class="item__body">
+    <span class="item__title">The curious escape of Lyman-α photons</span>
+    <span class="item__text">Mon 15:00 · Silvia Almada-Monter</span>
+  </span>
+</a>
+</div><div data-start="1761742800"><a class="item" href="/dates/2025-10-29-kathryn-kreckel-oleg-egorov/">
+  <time class="item__date" datetime="2025-10-29T14:00">29 Oct 2025</time>
+  <span class="item__body">
+    <span class="item__title">Meet the new neighbors — Kathryn Kreckel &amp; Oleg Egorov</span>
+    <span class="item__text">Wed 14:00 · Kathryn Kreckel, Oleg Egorov</span>
+  </span>
+</a>
+</div><div data-start="1761138000"><a class="item" href="/dates/2025-10-22-kai-wu-silvia/">
+  <time class="item__date" datetime="2025-10-22T14:00">22 Oct 2025</time>
+  <span class="item__body">
+    <span class="item__title">Meet the new neighbors / conference recap — Kai Wu &amp; Silvia</span>
+    <span class="item__text">Wed 14:00 · Kai Wu, Silvia</span>
+  </span>
+</a>
+</div><div data-start="1760533200"><a class="item" href="/dates/2025-10-15-fernando-alankar-seok-jun/">
+  <time class="item__date" datetime="2025-10-15T14:00">15 Oct 2025</time>
+  <span class="item__body">
+    <span class="item__title">Conference recaps — Fernando, Alankar, Seok-Jun</span>
+    <span class="item__text">Wed 14:00 · Fernando, Alankar, Seok-Jun</span>
+  </span>
+</a>
+</div><div data-start="1760533200"><a class="item" href="/dates/2025-10-15-magneto-rt-talk/">
+  <time class="item__date" datetime="2025-10-15T14:00">15 Oct 2025</time>
+  <span class="item__body">
+    <span class="item__title">Magneto-radiative instabilities in outflows</span>
+    <span class="item__text">Wed 14:00 · Max Gronke</span>
+  </span>
+</a>
+</div><div data-start="1758718800"><a class="item" href="/dates/2025-09-24-update-shotgun/">
+  <time class="item__date" datetime="2025-09-24T14:00">24 Sep 2025</time>
+  <span class="item__body">
+    <span class="item__title">Update round: shotgun style — All</span>
+    <span class="item__text">Wed 14:00 · All</span>
+  </span>
+</a>
+</div><div data-start="1758114000"><a class="item" href="/dates/2025-09-17-rafael-chris-byrohl/">
+  <time class="item__date" datetime="2025-09-17T14:00">17 Sep 2025</time>
+  <span class="item__body">
+    <span class="item__title">Introduction &amp; RT on GPUs — Rafael &amp; Chris Byrohl</span>
+    <span class="item__text">Wed 14:00 · Rafael, Chris Byrohl</span>
+  </span>
+</a>
+</div><div data-start="1757509200"><a class="item" href="/dates/2025-09-10-alankar-all/">
+  <time class="item__date" datetime="2025-09-10T14:00">10 Sep 2025</time>
+  <span class="item__body">
+    <span class="item__title">Cooling flows in TRMLs &amp; arXiv round — Alankar &amp; group</span>
+    <span class="item__text">Wed 14:00 · Alankar, Group</span>
+  </span>
+</a>
+</div><div data-start="1756904400"><a class="item" href="/dates/2025-09-03-hitesh-all/">
+  <time class="item__date" datetime="2025-09-03T14:00">3 Sep 2025</time>
+  <span class="item__body">
+    <span class="item__title">MPA recap &amp; arXiv round — Hitesh &amp; group</span>
+    <span class="item__text">Wed 14:00 · Hitesh, Group</span>
+  </span>
+</a>
+</div><div data-start="1755090000"><a class="item" href="/dates/2025-08-13-johannes-buchner-guang-xing-li/">
+  <time class="item__date" datetime="2025-08-13T14:00">13 Aug 2025</time>
+  <span class="item__body">
+    <span class="item__title">Observations for theorists &amp; Adjacent Correlation Analysis — Johannes Buchner &amp; Guang-Xing Li</span>
+    <span class="item__text">Wed 14:00 · Johannes Buchner, Guang-Xing Li</span>
+  </span>
+</a>
+</div><div data-start="1754485200"><a class="item" href="/dates/2025-08-06-ioannis/">
+  <time class="item__date" datetime="2025-08-06T14:00">6 Aug 2025</time>
+  <span class="item__body">
+    <span class="item__title">Project update &amp; arXiv round — Ioannis &amp; group</span>
+    <span class="item__text">Wed 14:00 · Ioannis, Group</span>
+  </span>
+</a>
+</div><div data-start="1753880400"><a class="item" href="/dates/2025-07-30-ankita-pietro-vicky/">
+  <time class="item__date" datetime="2025-07-30T14:00">30 Jul 2025</time>
+  <span class="item__body">
+    <span class="item__title">TI in turbulence / ELAN modeling / Sunburst Arc — Ankita, Pietro, Vicky</span>
+    <span class="item__text">Wed 14:00 · Ankita, Pietro, Vicky</span>
+  </span>
+</a>
+</div><div data-start="1753275600"><a class="item" href="/dates/2025-07-23-aip-recap/">
+  <time class="item__date" datetime="2025-07-23T14:00">23 Jul 2025</time>
+  <span class="item__body">
+    <span class="item__title">AIP conference recap — Hitesh, Alankar, Ritali, Fernando, Max</span>
+    <span class="item__text">Wed 14:00 · Hitesh, Alankar, Ritali, Fernando, Max</span>
+  </span>
+</a>
+</div><div data-start="1752670800"><a class="item" href="/dates/2025-07-16-rajesh-silvia/">
+  <time class="item__date" datetime="2025-07-16T14:00">16 Jul 2025</time>
+  <span class="item__body">
+    <span class="item__title">Project Update &amp; Stockholm conference recap — Rajesh &amp; Silvia</span>
+    <span class="item__text">Wed 14:00 · Rajesh, Silvia</span>
+  </span>
+</a>
+</div><div data-start="1752066000"><a class="item" href="/dates/2025-07-09-hitesh-vadim-semenov/">
+  <time class="item__date" datetime="2025-07-09T14:00">9 Jul 2025</time>
+  <span class="item__body">
+    <span class="item__title">TI &amp; subgrid turbulence — Hitesh &amp; Vadim Semenov</span>
+    <span class="item__text">Wed 14:00 · Hitesh, Vadim Semenov</span>
+  </span>
+</a>
+</div><div data-start="1751461200"><a class="item" href="/dates/2025-07-02-mini-hackathon/">
+  <time class="item__date" datetime="2025-07-02T14:00">2 Jul 2025</time>
+  <span class="item__body">
+    <span class="item__title">Mini-hackathon</span>
+    <span class="item__text">Wed 14:00 · Group</span>
+  </span>
+</a>
+</div><div data-start="-62135596800"><a class="item" href="/dates/readme/">
+  <time class="item__date" datetime="0001-01-01T00:00">1 Jan 0001</time>
+  <span class="item__body">
+    <span class="item__title"></span>
+    <span class="item__text">Mon 00:00</span>
+  </span>
+</a>
+</div>
     </div>
   </section>
-
-  </div>
-
-  <div class="page-footer">
-    
-    
-    <div class="container">
-      <footer class="site-footer">
-
-  
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  
-  
-  
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-
-
-
-
-
-  <p class="powered-by">
-    
-    
-    
-      
-      
-      
-      
-      
-      
-      Published with <a href="https://hugoblox.com/?utm_campaign=poweredby" target="_blank" rel="noopener">Hugo Blox Builder</a> — the free, <a href="https://github.com/HugoBlox/hugo-blox-builder" target="_blank" rel="noopener">open source</a> website builder that empowers creators.
-    
-  </p>
-</footer>
-
-    </div>
-    
-  </div>
-
-  
-
-
-<script src="/js/vendor-bundle.min.0dfcdd67ca42b8dbc94d6bf1aa446ffb.js"></script>
-
-
-
-
-  
-
-  
-  
-
-  
-
-
-
-
-
-
-  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.7.1/dist/leaflet.min.js" integrity="" crossorigin="anonymous"></script>
-
-
-
-
-
-
-
-
-  
-  <script id="search-hit-fuse-template" type="text/x-template">
-    <div class="search-hit" id="summary-{{key}}">
-      <div class="search-hit-content">
-        <div class="search-hit-name">
-          <a href="{{relpermalink}}">{{title}}</a>
-          <div class="article-metadata search-hit-type">{{type}}</div>
-          <p class="search-hit-description">{{snippet}}</p>
-        </div>
-      </div>
-    </div>
-  </script>
-  
-    <script src="https://cdn.jsdelivr.net/gh/krisk/Fuse@v3.2.1/dist/fuse.min.js" integrity="sha512-o38bmzBGX+hD3JHWUFCDA09btWaqrNmoJ3RXLlrysA7PP01Kgs4UlE4MhelE1v5dJR3+cxlR4qQlotsW7jKsnw==" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/gh/julmot/mark.js@8.11.1/dist/jquery.mark.min.js" integrity="sha512-mhbv5DqBMgrWL+32MmsDOt/OAvqr/cHimk6B8y/bx/xS88MVkYGPiVv2ixKVrkywF2qHplNRUvFsAHUdxZ3Krg==" crossorigin="anonymous"></script>
-  
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  
-  
-  
-  
-  
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<script id="page-data" type="application/json">{"use_headroom":true}</script>
-
-
-  <script src="/js/wowchemy-headroom.db4755770454eb63685f8de785c0a172.js" type="module"></script>
-
-
-
-
-
-
-
-
-
-  
-  
-
-
-<script src="/en/js/wowchemy.min.69fc52a6dc16aaf1a452cfbb36466dac.js"></script>
-
-
-
-  <script src="/js/wowchemy-map.a26e9d2f7238ba5b868384f1c5bc6477.js" type="module"></script>
-
-
-
-
-  
-<div id="modal" class="modal fade" role="dialog">
-  <div class="modal-dialog">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title">Cite</h5>
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">&times;</span>
-        </button>
-      </div>
-      <div class="modal-body">
-        
-        <pre><code></code></pre>
-      </div>
-      <div class="modal-footer">
-        <a class="btn btn-outline-primary my-1 js-copy-cite" href="#" target="_blank">
-          <i class="fas fa-copy"></i> Copy
-        </a>
-        <a class="btn btn-outline-primary my-1 js-download-cite" href="#" target="_blank">
-          <i class="fas fa-download"></i> Download
-        </a>
-        <div id="modal-error"></div>
-      </div>
-    </div>
-  </div>
 </div>
 
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div class="footer-col">
+      <a class="brand brand--footer" href="/">
+<picture>
+  <img class="logo" src="/images/brand/logo-horizontal-dark-bg_hu_f5de77d65e53a250.webp" srcset="/images/brand/logo-horizontal-dark-bg_hu_f5de77d65e53a250.webp 1x, /images/brand/logo-horizontal-dark-bg_hu_51ba52054d5f74a6.webp 2x" width="228" height="64" alt="ASGARD – Astrophysical Gas &amp; Radiation Dynamics" loading="lazy" decoding="async">
+</picture>
+</a><span>Astronomisches Rechen-Institut, Zentrum für Astronomie</span><span>Heidelberg University</span><a class="accent" href="mailto:max.gronke@uni-heidelberg.de">max.gronke@uni-heidelberg.de</a>
+      <ul class="footer-links"><li><a href="/project/">Thesis projects</a></li><li><a href="/dates/">Group meetings</a></li><li><a href="/people/#former">Former members</a></li><li><a href="/post/index.xml">RSS</a></li>
+      </ul>
+    </div>
+    <div class="funding">
+    <img src="/uploads/erc/erc_funding_hu_98d0eec4a172755.webp" srcset="/uploads/erc/erc_funding_hu_98d0eec4a172755.webp 240w" sizes="102px" alt="European Research Council" width="102" height="43" loading="lazy" decoding="async">
 
-  <script src="/js/wowchemy-publication.9c0e895144aef5a693008b5c5d450147.js" type="module"></script>
+      <p>This project received funding from the European Research Council (ERC) under the European Union’s Horizon 2020 research and innovation programme (grant agreement No 101165038).</p>
+    </div>
+  </div>
+</footer>
 
 
+<script src="/js/site.min.7636c810a85916ee233c0ae7c5287c1a72fa5e8602e3d979463f9e341ef459b2.js" integrity="sha256-djbIEKhZFu4jPArnxSh8GnL6XoYC49l5Rj&#43;eNB70WbI=" defer></script>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<script>
+(function(){
+  var up=document.querySelector('[data-meetings=upcoming]'),past=document.querySelector('[data-meetings=past]');
+  if(!up||!past)return;var now=Date.now()/1000,moved=[];
+  Array.prototype.slice.call(up.children).forEach(function(el){if(+el.getAttribute('data-start')+7200<now)moved.push(el);});
+  moved.reverse().forEach(function(el){past.insertBefore(el,past.firstChild);});
+  var e=document.querySelector('[data-meetings-empty]');if(e)e.hidden=up.children.length>0;
+})();
+</script>
 
 </body>
 </html>

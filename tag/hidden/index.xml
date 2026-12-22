@@ -1,36 +1,25 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Hidden | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/tag/hidden/</link>
-      <atom:link href="http://asgard-ari.github.io/tag/hidden/index.xml" rel="self" type="application/rss+xml" />
-    <description>Hidden</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>Hidden</title>
-      <link>http://asgard-ari.github.io/tag/hidden/</link>
-    </image>
-    
+    <title>Hidden on ASGARD</title>
+    <link>https://asgard-ari.github.io/tag/hidden/</link>
+    <description>Recent content in Hidden on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="https://asgard-ari.github.io/tag/hidden/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>How numerical methods shape simulated galactic winds</title>
-      <link>http://asgard-ari.github.io/project/winds-code-comparison/</link>
+      <link>https://asgard-ari.github.io/project/winds-code-comparison/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/winds-code-comparison/</guid>
-      <description>&lt;p&gt;Galactic winds are highly multiphase, turbulent, and numerically challenging. Their predicted properties can depend not only on the physical model, but also on the hydrodynamical method used to simulate them. Mesh-free finite-mass methods, Voronoi moving meshes, fixed grids, and adaptive mesh refinement each treat advection, mixing, shocks, and small-scale structure differently, which may affect how winds fragment, cool, and escape from galaxies.&lt;/p&gt;
-&lt;p&gt;In this project you will compare idealized or existing galactic wind simulations performed with different numerical methods. The goal is to quantify how robust key wind properties are across codes, including mass loading, energy loading, temperature and density distributions, phase structure, turbulent mixing, and observable emission or absorption signatures.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/winds-code-comparison/</guid>
+      <description>This project compares galactic wind simulations performed with different hydrodynamical methods, including mesh-free finite-mass, moving-mesh, fixed-grid, and adaptive-mesh approaches. By analyzing wind morphology, phase structure, mixing, and mass loading, it aims to identify which wind properties are robust and which depend on the numerical method.</description>
     </item>
-    
     <item>
       <title>OVI resonant scattering?</title>
-      <link>http://asgard-ari.github.io/project/ovi-rt/</link>
+      <link>https://asgard-ari.github.io/project/ovi-rt/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/ovi-rt/</guid>
-      <description>&lt;p&gt;Recent observations have revealed extended halos of O VI emission around galaxies, tracing gas at temperatures of roughly a few hundred thousand Kelvin in the circumgalactic medium. However, the physical origin of this emission remains uncertain. While O VI photons may be produced locally through collisional excitation or recombination, they may also undergo resonant scattering, redistributing photons over large distances and altering the observed morphology and spectral signatures.&lt;/p&gt;
-&lt;p&gt;In this project you will develop and apply radiative transfer models for O VI emission and scattering in realistic circumgalactic gas distributions. The goal is to predict spectra, line profiles, and surface brightness distributions, and to determine whether the observed O VI halos can plausibly arise from resonant scattering or require substantial in-situ emission throughout the halo.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/ovi-rt/</guid>
+      <description>This project investigates whether the extended O VI emission observed around galaxies can be explained by resonant radiative transfer. By combining radiative transfer calculations with models of the circumgalactic medium, it aims to predict observable spectra and surface brightness profiles and assess the importance of scattering in shaping O VI halos.</description>
     </item>
-    
   </channel>
 </rss>

@@ -1,36 +1,362 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Galactic Winds | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/tag/galactic-winds/</link>
-      <atom:link href="http://asgard-ari.github.io/tag/galactic-winds/index.xml" rel="self" type="application/rss+xml" />
-    <description>Galactic Winds</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>Galactic Winds</title>
-      <link>http://asgard-ari.github.io/tag/galactic-winds/</link>
-    </image>
-    
+    <title>Galactic Winds on ASGARD</title>
+    <link>https://asgard-ari.github.io/tag/galactic-winds/</link>
+    <description>Recent content in Galactic Winds on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://asgard-ari.github.io/tag/galactic-winds/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Impact of Circumgalactic Rotation on Lya Radiative Transfer</title>
+      <link>https://asgard-ari.github.io/publication/preprint/2026-12-17-the-impact-of-circumgalactic-rotation-on-lya-radiative-transfer/</link>
+      <pubDate>Sat, 19 Dec 2026 20:09:22 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/preprint/2026-12-17-the-impact-of-circumgalactic-rotation-on-lya-radiative-transfer/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Woven by the Whirls: The growth and entrainment of cold clouds in turbulent hot winds</title>
+      <link>https://asgard-ari.github.io/publication/preprint/2025-10-03-woven-by-the-whirls-the-growth-and-entrainment-of-cold-clouds-in-turbulent-hot-winds/</link>
+      <pubDate>Sun, 16 Nov 2025 09:56:25 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/preprint/2025-10-03-woven-by-the-whirls-the-growth-and-entrainment-of-cold-clouds-in-turbulent-hot-winds/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The (limited) effect of viscosity in multiphase turbulent mixing</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2026-06-01-the-limited-effect-of-viscosity-in-multiphase-turbulent-mixing/</link>
+      <pubDate>Mon, 22 Jun 2026 18:59:46 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2026-06-01-the-limited-effect-of-viscosity-in-multiphase-turbulent-mixing/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The Launching of Galactic Winds from a Multiphase ISM</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2026-03-19-the-launching-of-galactic-winds-from-a-multiphase-ism/</link>
+      <pubDate>Tue, 24 Mar 2026 20:44:00 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2026-03-19-the-launching-of-galactic-winds-from-a-multiphase-ism/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lyman-α escape through anisotropic media</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2026-03-03-lyman-escape-through-anisotropic-media/</link>
+      <pubDate>Tue, 24 Mar 2026 20:44:03 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2026-03-03-lyman-escape-through-anisotropic-media/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The MUSE Ultra Deep Field (MUDF)</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2026-03-01-the-muse-ultra-deep-field-mudf/</link>
+      <pubDate>Tue, 24 Mar 2026 20:44:29 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2026-03-01-the-muse-ultra-deep-field-mudf/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Multi-cloud crushing – the collective survival of cold clouds in galactic outflows</title>
+      <link>https://asgard-ari.github.io/publication/preprint/2025-11-14-multi-cloud-crushing-the-collective-survival-of-cold-clouds-in-galactic-outflows/</link>
+      <pubDate>Sat, 15 Nov 2025 21:44:37 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/preprint/2025-11-14-multi-cloud-crushing-the-collective-survival-of-cold-clouds-in-galactic-outflows/</guid>
+      <description>Abstract&#xA;The ram-pressure acceleration of cold gas by hot outflows plays a crucial role in the dynamics of multiphase galactic winds. Recent numerical studies incorporating radiative cooling have identified a size threshold for idealized cold clouds to survive w&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Fading in the flow: suppression of cold gas growth in expanding galactic outflows</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-24-fading-in-the-flow-suppression-of-cold-gas-growth-in-expanding-galactic-outflows/</link>
+      <pubDate>Tue, 09 Dec 2025 22:22:48 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-24-fading-in-the-flow-suppression-of-cold-gas-growth-in-expanding-galactic-outflows/</guid>
+      <description>ABSTRACT&#xA;Multiphase outflows, revealed by multiwavelength observations, are crucial in redistributing gas and metals within and around galaxies. These outflows are often modelled theoretically using wind tunnel simulations of a cold ($\sim 10^4$ K) cloud interac&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Survival of Higher Overdensity Cold Gas in a Turbulent, Multiphase Medium</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-survival-of-higher-overdensity-cold-gas-in-a-turbulent-multiphase-medium/</link>
+      <pubDate>Fri, 14 Nov 2025 20:08:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-survival-of-higher-overdensity-cold-gas-in-a-turbulent-multiphase-medium/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Synergistic Radiative Transfer Modeling of Mg II and Lyα Emission in Multiphase, Clumpy Galactic Environments: Application to Low-redshift Lyman Continuum Leakers</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-09-20-synergistic-radiative-transfer-modeling-of-mg-ii-and-ly-emission-in-multiphase-clumpy-galactic-environments-application-to-low-redshift-lyman-continuum-leakers/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-09-20-synergistic-radiative-transfer-modeling-of-mg-ii-and-ly-emission-in-multiphase-clumpy-galactic-environments-application-to-low-redshift-lyman-continuum-leakers/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Modelling Mg ii resonance doublet spectra from star-forming galaxies at z ∼ 1</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-08-07-modelling-mg-ii-resonance-doublet-spectra-from-star-forming-galaxies-at-z-1/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-08-07-modelling-mg-ii-resonance-doublet-spectra-from-star-forming-galaxies-at-z-1/</guid>
+      <description>Abstract&#xA;We investigate the properties of cold gas at $10^4~\rm K$ around star-forming galaxies at z  ~  1 using Mg II spectra through radiative transfer modeling. We utilize a comprehensive dataset of 624 galaxies from the MAGG and MUDF programs. We focus on Mg II&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Deciphering Spatially Resolved Lyman-Alpha Profiles in Reionization Analogs: The Sunburst Arc at Cosmic Noon</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-04-08-deciphering-spatially-resolved-lyman-alpha-profiles-in-reionization-analogs-the-sunburst-arc-at-cosmic-noon/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-04-08-deciphering-spatially-resolved-lyman-alpha-profiles-in-reionization-analogs-the-sunburst-arc-at-cosmic-noon/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Constraining the geometry of the gas surrounding a typical galaxy at z = 3.4 with Lyα polarization</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-constraining-the-geometry-of-the-gas-surrounding-a-typical-galaxy-at-z-3-4-with-ly-polarization/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-constraining-the-geometry-of-the-gas-surrounding-a-typical-galaxy-at-z-3-4-with-ly-polarization/</guid>
+      <description>Lyman-α (Lyα) emission is the intrinsically strongest tracer of recombining ionized hydrogen in young star-forming galaxies, but its origin is still debated. Lyα arises when emitted photons scatter in neutral hydrogen, with each scattering event changing their propagation directi&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Probing cold gas with Mg ii and Ly α radiative transfer</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2024-07-19-probing-cold-gas-with-mg-ii-and-ly-radiative-transfer/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2024-07-19-probing-cold-gas-with-mg-ii-and-ly-radiative-transfer/</guid>
+      <description>ABSTRACT&#xA;The Mg ii resonance doublet at 2796 Å and 2803 Å is an increasingly important tool to study cold, $T \sim 10^{4},$ K, gas – an observational-driven development requiring theoretical support. We develop a new Monte Carlo radiative transfer code to systemat&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Ram pressure stripping in clusters: gravity can bind the ISM but not the CGM</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2024-06-05-ram-pressure-stripping-in-clusters-gravity-can-bind-the-ism-but-not-the-cgm/</link>
+      <pubDate>Sun, 16 Nov 2025 09:56:25 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2024-06-05-ram-pressure-stripping-in-clusters-gravity-can-bind-the-ism-but-not-the-cgm/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Strength in numbers: A multiphase wind model with multiple cloud populations</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2024-05-06-strength-in-numbers-a-multiphase-wind-model-with-multiple-cloud-populations/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2024-05-06-strength-in-numbers-a-multiphase-wind-model-with-multiple-cloud-populations/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>First detection and modelling of spatially resolved Lyα in TW Hya</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2024-03-18-first-detection-and-modelling-of-spatially-resolved-ly-in-tw-hya/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2024-03-18-first-detection-and-modelling-of-spatially-resolved-ly-in-tw-hya/</guid>
+      <description>ABSTRACT&#xA;Lyman-α (Lyα) is the strongest emission line in the accretion-generated ultraviolet spectra from T Tauri stars and, as such, plays a critical role in regulating chemistry within the surrounding protoplanetary discs. Due to its resonant nature, the scatteri&amp;hellip;</description>
+    </item>
+    <item>
+      <title>ALPACA: a new semi-analytical model for metal absorption lines emerging from clumpy galactic environments</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2024-02-27-alpaca-a-new-semi-analytical-model-for-metal-absorption-lines-emerging-from-clumpy-galactic-environments/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2024-02-27-alpaca-a-new-semi-analytical-model-for-metal-absorption-lines-emerging-from-clumpy-galactic-environments/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>A Morphokinematic Study of the Enigmatic Emission Nebula NGC 6164/5 Surrounding the Magnetic O-type Star HD 148937</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2024-01-01-a-morphokinematic-study-of-the-enigmatic-emission-nebula-ngc-6164-5-surrounding-the-magnetic-o-type-star-hd-148937/</link>
+      <pubDate>Sun, 16 Nov 2025 09:56:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2024-01-01-a-morphokinematic-study-of-the-enigmatic-emission-nebula-ngc-6164-5-surrounding-the-magnetic-o-type-star-hd-148937/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Better together: the complex interplay between radiative cooling and magnetic draping</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-10-28-better-together-the-complex-interplay-between-radiative-cooling-and-magnetic-draping/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-10-28-better-together-the-complex-interplay-between-radiative-cooling-and-magnetic-draping/</guid>
+      <description>ABSTRACT&#xA;Rapidly outflowing cold H i gas is ubiquitously observed to be cospatial with a hot phase in galactic winds, yet the ablation time of cold gas by the hot phase should be much shorter than the acceleration time. Previous work showed efficient radiative cool&amp;hellip;</description>
+    </item>
+    <item>
+      <title>CLASSY VII Lyα Profiles: The Structure and Kinematics of Neutral Gas and Implications for LyC Escape in Reionization-era Analogs*</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-10-01-classy-vii-ly-profiles-the-structure-and-kinematics-of-neutral-gas-and-implications-for-lyc-escape-in-reionization-era-analogs/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-10-01-classy-vii-ly-profiles-the-structure-and-kinematics-of-neutral-gas-and-implications-for-lyc-escape-in-reionization-era-analogs/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The Circumgalactic Medium of Extreme Emission Line Galaxies at z∼2: Resolved Spectroscopy and Radiative Transfer Modeling of Spatially Extended Lyα Emission in the KBSS-KCWI Survey*</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-08-01-the-circumgalactic-medium-of-extreme-emission-line-galaxies-at-z-2-resolved-spectroscopy-and-radiative-transfer-modeling-of-spatially-extended-ly-emission-in-the-kbss-kcwi-survey/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-08-01-the-circumgalactic-medium-of-extreme-emission-line-galaxies-at-z-2-resolved-spectroscopy-and-radiative-transfer-modeling-of-spatially-extended-ly-emission-in-the-kbss-kcwi-survey/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Radiative Transfer in Lyα Nebulae. I. Modeling a Continuous or Clumpy Spherical Halo with a Central Source</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-03-01-radiative-transfer-in-ly-nebulae-i-modeling-a-continuous-or-clumpy-spherical-halo-with-a-central-source/</link>
+      <pubDate>Sun, 16 Nov 2025 09:56:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-03-01-radiative-transfer-in-ly-nebulae-i-modeling-a-continuous-or-clumpy-spherical-halo-with-a-central-source/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cloudy with a chance of rain: accretion braking of cold clouds</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-02-07-cloudy-with-a-chance-of-rain-accretion-braking-of-cold-clouds/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-02-07-cloudy-with-a-chance-of-rain-accretion-braking-of-cold-clouds/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lyα Scattering Models Trace Accretion and Outflow Kinematics in T Tauri Systems*</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-02-01-ly-scattering-models-trace-accretion-and-outflow-kinematics-in-t-tauri-systems/</link>
+      <pubDate>Sun, 16 Nov 2025 09:56:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-02-01-ly-scattering-models-trace-accretion-and-outflow-kinematics-in-t-tauri-systems/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Radiative Turbulent Mixing Layers and the Survival of Magellanic Debris</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2022-07-01-radiative-turbulent-mixing-layers-and-the-survival-of-magellanic-debris/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2022-07-01-radiative-turbulent-mixing-layers-and-the-survival-of-magellanic-debris/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Deciphering the Lyman-α emission line: towards the understanding of galactic properties extracted from Lyα spectra via radiative transfer modelling</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2022-05-24-deciphering-the-lyman-emission-line-towards-the-understanding-of-galactic-properties-extracted-from-ly-spectra-via-radiative-transfer-modelling/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2022-05-24-deciphering-the-lyman-emission-line-towards-the-understanding-of-galactic-properties-extracted-from-ly-spectra-via-radiative-transfer-modelling/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Where outflows meet inflows: gas kinematics in SSA22 Ly α blob 2 decoded by advanced radiative transfer modelling</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2022-05-11-where-outflows-meet-inflows-gas-kinematics-in-ssa22-ly-blob-2-decoded-by-advanced-radiative-transfer-modelling/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2022-05-11-where-outflows-meet-inflows-gas-kinematics-in-ssa22-ly-blob-2-decoded-by-advanced-radiative-transfer-modelling/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>zELDA: fitting Lyman alpha line profiles using deep learning</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2022-01-18-zelda-fitting-lyman-alpha-line-profiles-using-deep-learning/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2022-01-18-zelda-fitting-lyman-alpha-line-profiles-using-deep-learning/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The survival of multiphase dusty clouds in hot winds</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2021-12-21-the-survival-of-multiphase-dusty-clouds-in-hot-winds/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2021-12-21-the-survival-of-multiphase-dusty-clouds-in-hot-winds/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Stellar feedback in a clumpy galaxy at z ∼ 3.4</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2021-09-09-stellar-feedback-in-a-clumpy-galaxy-at-z-3-4/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2021-09-09-stellar-feedback-in-a-clumpy-galaxy-at-z-3-4/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The X-SHOOTER Lyman α survey at z = 2 (XLS-z2) I: what makes a galaxy a Lyman α emitter?</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2021-06-02-the-x-shooter-lyman-survey-at-z-2-xls-z2-i-what-makes-a-galaxy-a-lyman-emitter/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2021-06-02-the-x-shooter-lyman-survey-at-z-2-xls-z2-i-what-makes-a-galaxy-a-lyman-emitter/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Three Lyman-α-emitting filaments converging to a massive galaxy group at z = 2.91: discussing the case for cold gas infall</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-three-lyman-emitting-filaments-converging-to-a-massive-galaxy-group-at-z-2-91-discussing-the-case-for-cold-gas-infall/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-three-lyman-emitting-filaments-converging-to-a-massive-galaxy-group-at-z-2-91-discussing-the-case-for-cold-gas-infall/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Revisiting the gas kinematics in SSA22 Lyman-α Blob 1 with radiative transfer modelling in a multiphase, clumpy medium</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2021-02-10-revisiting-the-gas-kinematics-in-ssa22-lyman-blob-1-with-radiative-transfer-modelling-in-a-multiphase-clumpy-medium/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2021-02-10-revisiting-the-gas-kinematics-in-ssa22-lyman-blob-1-with-radiative-transfer-modelling-in-a-multiphase-clumpy-medium/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Can Galaxy Evolution Mimic Cosmic Reionization?</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2021-02-01-can-galaxy-evolution-mimic-cosmic-reionization/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2021-02-01-can-galaxy-evolution-mimic-cosmic-reionization/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Radiation Hydrodynamics of Turbulent H ii Regions in Molecular Clouds: A Physical Origin of LyC Leakage and the Associated Lyα Spectra</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2021-02-01-radiation-hydrodynamics-of-turbulent-h-ii-regions-in-molecular-clouds-a-physical-origin-of-lyc-leakage-and-the-associated-ly-spectra/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2021-02-01-radiation-hydrodynamics-of-turbulent-h-ii-regions-in-molecular-clouds-a-physical-origin-of-lyc-leakage-and-the-associated-ly-spectra/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Three Lyα Emitting Galaxies within a Quasar Proximity Zone at z ∼ 5.8</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2020-06-01-three-ly-emitting-galaxies-within-a-quasar-proximity-zone-at-z-5-8/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2020-06-01-three-ly-emitting-galaxies-within-a-quasar-proximity-zone-at-z-5-8/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>How cold gas continuously entrains mass and momentum from a hot wind</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2020-02-21-how-cold-gas-continuously-entrains-mass-and-momentum-from-a-hot-wind/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2020-02-21-how-cold-gas-continuously-entrains-mass-and-momentum-from-a-hot-wind/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The growth and entrainment of cold gas in a hot wind</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-the-growth-and-entrainment-of-cold-gas-in-a-hot-wind/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-the-growth-and-entrainment-of-cold-gas-in-a-hot-wind/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The Imprint of Cosmic Ray Driven Outflows on Lyman-α Spectra</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2018-07-20-the-imprint-of-cosmic-ray-driven-outflows-on-lyman-spectra/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2018-07-20-the-imprint-of-cosmic-ray-driven-outflows-on-lyman-spectra/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Unlocking the Full Potential of Extragalactic Lyα through Its Polarization Properties</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2018-04-01-unlocking-the-full-potential-of-extragalactic-ly-through-its-polarization-properties/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2018-04-01-unlocking-the-full-potential-of-extragalactic-ly-through-its-polarization-properties/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Modelling the gas kinematics of an atypical Ly α emitting compact dwarf galaxy</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-modelling-the-gas-kinematics-of-an-atypical-ly-emitting-compact-dwarf-galaxy/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-modelling-the-gas-kinematics-of-an-atypical-ly-emitting-compact-dwarf-galaxy/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Modeling 237 Lyman-α spectra of the MUSE-Wide survey</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-modeling-237-lyman-spectra-of-the-muse-wide-survey/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-modeling-237-lyman-spectra-of-the-muse-wide-survey/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Illuminating gas inflows/outflows in the MUSE deepest fields: Lyα nebulae around forming galaxies at z ≃ 3.3</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-illuminating-gas-inflows-outflows-in-the-muse-deepest-fields-ly-nebulae-around-forming-galaxies-at-z-3-3/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-illuminating-gas-inflows-outflows-in-the-muse-deepest-fields-ly-nebulae-around-forming-galaxies-at-z-3-3/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lyman-α Spectra from Multiphase Outflows, and their Connection to Shell Models</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-lyman-spectra-from-multiphase-outflows-and-their-connection-to-shell-models/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-lyman-spectra-from-multiphase-outflows-and-their-connection-to-shell-models/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Raman-scattered O VI λ1032 and He II λ1025 and Bipolar Outflow in the Symbiotic Star V455 Sco</title>
+      <link>https://asgard-ari.github.io/publication/conference-paper/2016-07-01-raman-scattered-o-vi-1032-and-he-ii-1025-and-bipolar-outflow-in-the-symbiotic-star-v455-sco/</link>
+      <pubDate>Sun, 16 Nov 2025 09:56:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/conference-paper/2016-07-01-raman-scattered-o-vi-1032-and-he-ii-1025-and-bipolar-outflow-in-the-symbiotic-star-v455-sco/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Blue wings and bumps via Fermi-like acceleration of Ly α photons across shocks</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-blue-wings-and-bumps-via-fermi-like-acceleration-of-ly-photons-across-shocks/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-blue-wings-and-bumps-via-fermi-like-acceleration-of-ly-photons-across-shocks/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>A Systematic Study of Lyman-α Transfer through Outflowing Shells: Model Parameter Estimation</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-a-systematic-study-of-lyman-transfer-through-outflowing-shells-model-parameter-estimation/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-a-systematic-study-of-lyman-transfer-through-outflowing-shells-model-parameter-estimation/</guid>
+      <description></description>
+    </item>
     <item>
       <title>How do cosmic rays shape galactic winds?</title>
-      <link>http://asgard-ari.github.io/project/cr-winds-obs/</link>
+      <link>https://asgard-ari.github.io/project/cr-winds-obs/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/cr-winds-obs/</guid>
-      <description>&lt;p&gt;Galactic winds play a key role in regulating galaxy evolution by transporting gas, metals, and energy from galaxies into their surroundings. However, the physical mechanisms driving these outflows remain uncertain. One promising ingredient is cosmic rays, which can provide a distributed source of pressure and accelerate gas more gently than purely thermal feedback. Simulations predict that winds driven without cosmic rays tend to be highly fragmented and clumpy, whereas cosmic ray pressure may lead to smoother and more volume-filling outflows.&lt;/p&gt;
-&lt;p&gt;In this project you will analyze state-of-the-art simulations of galactic winds with and without cosmic rays and compare their predicted properties to observations. Particular emphasis will be placed on quantifying the degree of clumping, the distribution of gas phases, and observable tracers such as emission and absorption lines. The goal is to determine whether current observations favor a significant role for cosmic rays in shaping the structure of galactic winds.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/cr-winds-obs/</guid>
+      <description>This project investigates how cosmic rays influence the structure of galactic winds by comparing simulations with and without cosmic ray feedback. By analyzing the resulting gas morphology, clumping, and observable signatures, it aims to test theoretical predictions against observations of multiphase outflows around galaxies.</description>
     </item>
-    
     <item>
       <title>How numerical methods shape simulated galactic winds</title>
-      <link>http://asgard-ari.github.io/project/winds-code-comparison/</link>
+      <link>https://asgard-ari.github.io/project/winds-code-comparison/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/winds-code-comparison/</guid>
-      <description>&lt;p&gt;Galactic winds are highly multiphase, turbulent, and numerically challenging. Their predicted properties can depend not only on the physical model, but also on the hydrodynamical method used to simulate them. Mesh-free finite-mass methods, Voronoi moving meshes, fixed grids, and adaptive mesh refinement each treat advection, mixing, shocks, and small-scale structure differently, which may affect how winds fragment, cool, and escape from galaxies.&lt;/p&gt;
-&lt;p&gt;In this project you will compare idealized or existing galactic wind simulations performed with different numerical methods. The goal is to quantify how robust key wind properties are across codes, including mass loading, energy loading, temperature and density distributions, phase structure, turbulent mixing, and observable emission or absorption signatures.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/winds-code-comparison/</guid>
+      <description>This project compares galactic wind simulations performed with different hydrodynamical methods, including mesh-free finite-mass, moving-mesh, fixed-grid, and adaptive-mesh approaches. By analyzing wind morphology, phase structure, mixing, and mass loading, it aims to identify which wind properties are robust and which depend on the numerical method.</description>
     </item>
-    
   </channel>
 </rss>

@@ -1,26 +1,82 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Pen &amp; Paper | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/tag/pen-paper/</link>
-      <atom:link href="http://asgard-ari.github.io/tag/pen-paper/index.xml" rel="self" type="application/rss+xml" />
-    <description>Pen &amp; Paper</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>Pen &amp; Paper</title>
-      <link>http://asgard-ari.github.io/tag/pen-paper/</link>
-    </image>
-    
+    <title>Pen &amp; Paper on ASGARD</title>
+    <link>https://asgard-ari.github.io/tag/pen-paper/</link>
+    <description>Recent content in Pen &amp; Paper on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 03 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://asgard-ari.github.io/tag/pen-paper/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lyman-α escape through anisotropic media</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2026-03-03-lyman-escape-through-anisotropic-media/</link>
+      <pubDate>Tue, 24 Mar 2026 20:44:03 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2026-03-03-lyman-escape-through-anisotropic-media/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Crossing walls and windows: the curious escape of Lyman-α photons through ionized channels</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2024-08-07-crossing-walls-and-windows-the-curious-escape-of-lyman-photons-through-ionized-channels/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2024-08-07-crossing-walls-and-windows-the-curious-escape-of-lyman-photons-through-ionized-channels/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Beyond radial profiles: using log-normal distributions to model the multiphase circumgalactic medium</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2024-06-14-beyond-radial-profiles-using-log-normal-distributions-to-model-the-multiphase-circumgalactic-medium/</link>
+      <pubDate>Sun, 16 Nov 2025 09:56:25 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2024-06-14-beyond-radial-profiles-using-log-normal-distributions-to-model-the-multiphase-circumgalactic-medium/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Strength in numbers: A multiphase wind model with multiple cloud populations</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2024-05-06-strength-in-numbers-a-multiphase-wind-model-with-multiple-cloud-populations/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2024-05-06-strength-in-numbers-a-multiphase-wind-model-with-multiple-cloud-populations/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>ALPACA: a new semi-analytical model for metal absorption lines emerging from clumpy galactic environments</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2024-02-27-alpaca-a-new-semi-analytical-model-for-metal-absorption-lines-emerging-from-clumpy-galactic-environments/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2024-02-27-alpaca-a-new-semi-analytical-model-for-metal-absorption-lines-emerging-from-clumpy-galactic-environments/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cooling-driven coagulation</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-07-04-cooling-driven-coagulation/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-07-04-cooling-driven-coagulation/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cloudy with a chance of rain: accretion braking of cold clouds</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-02-07-cloudy-with-a-chance-of-rain-accretion-braking-of-cold-clouds/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-02-07-cloudy-with-a-chance-of-rain-accretion-braking-of-cold-clouds/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Radiative Turbulent Mixing Layers and the Survival of Magellanic Debris</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2022-07-01-radiative-turbulent-mixing-layers-and-the-survival-of-magellanic-debris/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2022-07-01-radiative-turbulent-mixing-layers-and-the-survival-of-magellanic-debris/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Resonant line transfer in a fog: using Lyman-alpha to probe tiny structures in atomic gas</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-resonant-line-transfer-in-a-fog-using-lyman-alpha-to-probe-tiny-structures-in-atomic-gas/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-resonant-line-transfer-in-a-fog-using-lyman-alpha-to-probe-tiny-structures-in-atomic-gas/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Thermal Instability and Heating Mechanisms in Stratified Atmospheres</title>
-      <link>http://asgard-ari.github.io/project/ti-stratified/</link>
+      <link>https://asgard-ari.github.io/project/ti-stratified/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/ti-stratified/</guid>
-      <description>&lt;p&gt;Thermal instability (TI) in stratified atmospheres is believed to play a central role in producing the cold gas observed in galaxy clusters’ intracluster medium. A key but poorly understood ingredient is the form of heating that balances cooling: previous work has typically assumed highly idealized, spatially uniform “magic heating” to maintain global thermal equilibrium.&lt;br&gt;
-In this project, you will explore TI both theoretically and with numerical simulations, replacing such ad hoc heating prescriptions with more realistic, physically motivated models. By mapping how different heating mechanisms influence condensation, stability criteria, and cold-gas morphology, this work will help build a more robust understanding of how multiphase structure forms in cluster atmospheres.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/ti-stratified/</guid>
+      <description>This project investigates how different, more realistic forms of heating regulate thermal instability in stratified atmospheres such as the intracluster medium, moving beyond the highly idealized ‘magic heating’ used in previous studies. Combining theoretical analysis with numerical simulations, it aims to clarify when and how cold gas can condense out of a hot, gravitationally stratified plasma.</description>
     </item>
-    
   </channel>
 </rss>

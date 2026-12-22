@@ -1,36 +1,145 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Turbulence | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/tag/turbulence/</link>
-      <atom:link href="http://asgard-ari.github.io/tag/turbulence/index.xml" rel="self" type="application/rss+xml" />
-    <description>Turbulence</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>Turbulence</title>
-      <link>http://asgard-ari.github.io/tag/turbulence/</link>
-    </image>
-    
+    <title>Turbulence on ASGARD</title>
+    <link>https://asgard-ari.github.io/tag/turbulence/</link>
+    <description>Recent content in Turbulence on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 27 Jun 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://asgard-ari.github.io/tag/turbulence/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Woven by the Whirls: The growth and entrainment of cold clouds in turbulent hot winds</title>
+      <link>https://asgard-ari.github.io/publication/preprint/2025-10-03-woven-by-the-whirls-the-growth-and-entrainment-of-cold-clouds-in-turbulent-hot-winds/</link>
+      <pubDate>Sun, 16 Nov 2025 09:56:25 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/preprint/2025-10-03-woven-by-the-whirls-the-growth-and-entrainment-of-cold-clouds-in-turbulent-hot-winds/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The (limited) effect of viscosity in multiphase turbulent mixing</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2026-06-01-the-limited-effect-of-viscosity-in-multiphase-turbulent-mixing/</link>
+      <pubDate>Mon, 22 Jun 2026 18:59:46 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2026-06-01-the-limited-effect-of-viscosity-in-multiphase-turbulent-mixing/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Simulations of multi-phase gas in and around galaxies</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2026-04-28-simulations-of-multi-phase-gas-in-and-around-galaxies/</link>
+      <pubDate>Mon, 22 Jun 2026 18:59:46 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2026-04-28-simulations-of-multi-phase-gas-in-and-around-galaxies/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The Launching of Galactic Winds from a Multiphase ISM</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2026-03-19-the-launching-of-galactic-winds-from-a-multiphase-ism/</link>
+      <pubDate>Tue, 24 Mar 2026 20:44:00 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2026-03-19-the-launching-of-galactic-winds-from-a-multiphase-ism/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Kinematics of H i and O vi Absorbers: Insights into the Turbulence Driver of the Multiphase Circumgalactic Medium</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2026-03-20-kinematics-of-h-i-and-o-vi-absorbers-insights-into-the-turbulence-driver-of-the-multiphase-circumgalactic-medium/</link>
+      <pubDate>Tue, 24 Mar 2026 20:44:29 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2026-03-20-kinematics-of-h-i-and-o-vi-absorbers-insights-into-the-turbulence-driver-of-the-multiphase-circumgalactic-medium/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>MOGLI: model for multiphase gas using multifluid hydrodynamics</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-24-mogli-model-for-multiphase-gas-using-multifluid-hydrodynamics/</link>
+      <pubDate>Tue, 09 Dec 2025 22:22:49 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-24-mogli-model-for-multiphase-gas-using-multifluid-hydrodynamics/</guid>
+      <description>ABSTRACT&#xA;Multiphase gas, with hot ($\sim 10^6$ K) and cold ($\sim 10^4$ K) gas, is ubiquitous in astrophysical media across a wide range of scales. However, simulating multiphase gas has been a long-standing challenge, due to large separation between the size of&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Survival of Higher Overdensity Cold Gas in a Turbulent, Multiphase Medium</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-survival-of-higher-overdensity-cold-gas-in-a-turbulent-multiphase-medium/</link>
+      <pubDate>Fri, 14 Nov 2025 20:08:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-survival-of-higher-overdensity-cold-gas-in-a-turbulent-multiphase-medium/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Magnetic fields in multiphase turbulence: impact on dynamics and structure</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-10-28-magnetic-fields-in-multiphase-turbulence-impact-on-dynamics-and-structure/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-10-28-magnetic-fields-in-multiphase-turbulence-impact-on-dynamics-and-structure/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The effect of tidal forces on the Jeans instability criterion in star-forming regions</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-07-13-the-effect-of-tidal-forces-on-the-jeans-instability-criterion-in-star-forming-regions/</link>
+      <pubDate>Wed, 26 Nov 2025 10:58:14 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-07-13-the-effect-of-tidal-forces-on-the-jeans-instability-criterion-in-star-forming-regions/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cooling-driven coagulation</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-07-04-cooling-driven-coagulation/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-07-04-cooling-driven-coagulation/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cloudy with a chance of rain: accretion braking of cold clouds</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-02-07-cloudy-with-a-chance-of-rain-accretion-braking-of-cold-clouds/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-02-07-cloudy-with-a-chance-of-rain-accretion-braking-of-cold-clouds/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Radiative Turbulent Mixing Layers and the Survival of Magellanic Debris</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2022-07-01-radiative-turbulent-mixing-layers-and-the-survival-of-magellanic-debris/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2022-07-01-radiative-turbulent-mixing-layers-and-the-survival-of-magellanic-debris/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Survival and mass growth of cold gas in a turbulent, multiphase medium</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2022-02-03-survival-and-mass-growth-of-cold-gas-in-a-turbulent-multiphase-medium/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2022-02-03-survival-and-mass-growth-of-cold-gas-in-a-turbulent-multiphase-medium/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Erratum: Radiative mixing layers: insights from turbulent combustion</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2021-07-06-erratum-radiative-mixing-layers-insights-from-turbulent-combustion/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2021-07-06-erratum-radiative-mixing-layers-insights-from-turbulent-combustion/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Radiative mixing layers: insights from turbulent combustion</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2021-02-17-radiative-mixing-layers-insights-from-turbulent-combustion/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2021-02-17-radiative-mixing-layers-insights-from-turbulent-combustion/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Radiation Hydrodynamics of Turbulent H ii Regions in Molecular Clouds: A Physical Origin of LyC Leakage and the Associated Lyα Spectra</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2021-02-01-radiation-hydrodynamics-of-turbulent-h-ii-regions-in-molecular-clouds-a-physical-origin-of-lyc-leakage-and-the-associated-ly-spectra/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2021-02-01-radiation-hydrodynamics-of-turbulent-h-ii-regions-in-molecular-clouds-a-physical-origin-of-lyc-leakage-and-the-associated-ly-spectra/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Is multiphase gas cloudy or misty?</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2020-05-01-is-multiphase-gas-cloudy-or-misty/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2020-05-01-is-multiphase-gas-cloudy-or-misty/</guid>
+      <description></description>
+    </item>
     <item>
       <title>The impact of adaptive mesh refinement on astrophysical turbulence</title>
-      <link>http://asgard-ari.github.io/project/turbulence-amr/</link>
+      <link>https://asgard-ari.github.io/project/turbulence-amr/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/turbulence-amr/</guid>
-      <description>&lt;p&gt;Turbulence plays a central role in many astrophysical systems, ranging from the interstellar medium and galaxy clusters to stellar atmospheres and accretion flows. Because fully resolving all relevant scales is computationally impossible, many simulations employ adaptive mesh refinement (AMR), which dynamically increases the resolution only where it is deemed necessary. While this approach greatly reduces computational cost, it may also influence the turbulent cascade and the resulting gas structure.&lt;/p&gt;
-&lt;p&gt;In this project you will perform and analyze turbulence simulations using different refinement strategies. By comparing quantities such as velocity power spectra, density distributions, turbulent dissipation rates, and mixing efficiencies, you will investigate how adaptive meshes affect the statistical properties of turbulence and identify potential biases introduced by commonly used refinement criteria.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/turbulence-amr/</guid>
+      <description>This project investigates how adaptive mesh refinement influences the statistical properties of turbulence in numerical simulations. By comparing simulations with different refinement strategies, it aims to determine how reliably adaptive methods capture turbulent cascades, mixing, and small-scale structure formation.</description>
     </item>
-    
     <item>
       <title>Thermal Instability in Turbulent Multiphase Media</title>
-      <link>http://asgard-ari.github.io/project/ti-turb/</link>
+      <link>https://asgard-ari.github.io/project/ti-turb/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/ti-turb/</guid>
-      <description>&lt;p&gt;Thermal instability plays a key role in shaping the multiphase structure of the ISM, CGM, and ICM, yet its onset within turbulent environments remains poorly understood. In supersonic and subsonic turbulence, compressed regions can cool rapidly and condense, but the precise conditions for when and where this occurs are not well established.&lt;br&gt;
-In this project, you will perform turbulent-box simulations and follow the thermodynamic trajectories of gas parcels to determine how turbulence seeds and amplifies thermal instability. The goal is to build a predictive framework connecting local dynamical conditions—compression, cooling times, and turbulent driving—to the formation of cold gas in astrophysical environments.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/ti-turb/</guid>
+      <description>This project examines how and where thermal instability develops within turbulent flows in the ISM, CGM, and ICM by identifying the conditions under which compressed regions cool and condense. Using turbulent-box simulations that track the evolution of individual gas parcels, it aims to map out the pathways through which turbulence drives multiphase structure.</description>
     </item>
-    
   </channel>
 </rss>

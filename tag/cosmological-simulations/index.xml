@@ -1,35 +1,82 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Cosmological Simulations | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/tag/cosmological-simulations/</link>
-      <atom:link href="http://asgard-ari.github.io/tag/cosmological-simulations/index.xml" rel="self" type="application/rss+xml" />
-    <description>Cosmological Simulations</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>Cosmological Simulations</title>
-      <link>http://asgard-ari.github.io/tag/cosmological-simulations/</link>
-    </image>
-    
+    <title>Cosmological Simulations on ASGARD</title>
+    <link>https://asgard-ari.github.io/tag/cosmological-simulations/</link>
+    <description>Recent content in Cosmological Simulations on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 28 Apr 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://asgard-ari.github.io/tag/cosmological-simulations/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Simulations of multi-phase gas in and around galaxies</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2026-04-28-simulations-of-multi-phase-gas-in-and-around-galaxies/</link>
+      <pubDate>Mon, 22 Jun 2026 18:59:46 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2026-04-28-simulations-of-multi-phase-gas-in-and-around-galaxies/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Beyond radial profiles: using log-normal distributions to model the multiphase circumgalactic medium</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2024-06-14-beyond-radial-profiles-using-log-normal-distributions-to-model-the-multiphase-circumgalactic-medium/</link>
+      <pubDate>Sun, 16 Nov 2025 09:56:25 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2024-06-14-beyond-radial-profiles-using-log-normal-distributions-to-model-the-multiphase-circumgalactic-medium/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Multiphase fragmentation: molecular shattering</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-08-21-multiphase-fragmentation-molecular-shattering/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-08-21-multiphase-fragmentation-molecular-shattering/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Variations in shape among observed Lyman-α spectra due to intergalactic absorption</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-variations-in-shape-among-observed-lyman-spectra-due-to-intergalactic-absorption/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-variations-in-shape-among-observed-lyman-spectra-due-to-intergalactic-absorption/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Is multiphase gas cloudy or misty?</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2020-05-01-is-multiphase-gas-cloudy-or-misty/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2020-05-01-is-multiphase-gas-cloudy-or-misty/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Giant Lyα Nebulae in the Illustris Simulation</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2017-02-01-giant-ly-nebulae-in-the-illustris-simulation/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2017-02-01-giant-ly-nebulae-in-the-illustris-simulation/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>FROM MIRRORS TO WINDOWS: LYMAN-ALPHA RADIATIVE TRANSFER IN A VERY CLUMPY MEDIUM</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2016-12-20-from-mirrors-to-windows-lyman-alpha-radiative-transfer-in-a-very-clumpy-medium/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2016-12-20-from-mirrors-to-windows-lyman-alpha-radiative-transfer-in-a-very-clumpy-medium/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Estimates of cluster masses in screened modified gravity</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-estimates-of-cluster-masses-in-screened-modified-gravity/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-estimates-of-cluster-masses-in-screened-modified-gravity/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Lyman-alpha emitters as a probe of the Epoch of Reionization</title>
-      <link>http://asgard-ari.github.io/project/laes-eor/</link>
+      <link>https://asgard-ari.github.io/project/laes-eor/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/laes-eor/</guid>
-      <description>&lt;p&gt;Since Lya is absorbed in the neutral intergalactic medium (IGM), the (non)visibility of Lya emitters can constrain the abundances and sizes of the ionized regions (see cf. Fig. 1 and review Dijkstra, 2014). However, it is not so trivial since radiative transfer effects within the ISM can change the spectrum and make it harder or more difficult to be absorbed in the IGM. The goal of this project is to fold in this information. You would create your own models of the progress of reionization and then to calculate which Ly𝛼 emitting galaxies would be observable. The ultimate hope is to find (maybe using machine learning techniques) the optimal set of information (e.g., clustering, spectral and brightness data) to constrain the EoR.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/laes-eor/</guid>
+      <description>This project explores how intrinsic Lya radiative-transfer effects within galaxies modulate their observability through the neutral IGM, thereby affecting how Lyα emitters trace reionization. By modeling the progress of reionization and predicting which galaxies would be detectable, the project aims to identify — with machine-learning methods — the optimal combination of observables to constrain the EoR.</description>
     </item>
-    
     <item>
       <title>Stability of Cold Streams in the Circumgalactic Medium</title>
-      <link>http://asgard-ari.github.io/project/cold-streams-lss/</link>
+      <link>https://asgard-ari.github.io/project/cold-streams-lss/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/cold-streams-lss/</guid>
-      <description>&lt;p&gt;Cold streams are believed to supply a major fraction of the gas that fuels galaxy growth at high redshift, yet their stability as they penetrate the hot circumgalactic medium remains an open question. While analytical models and idealized simulations provide criteria for when streams should survive or fragment, it is unclear how these predictions translate to the complex, dynamical environments found in realistic halos.&lt;br&gt;
-In this project, you will use large-volume cosmological simulations to identify and extract cold streams, characterize their thermodynamic and kinematic properties, and systematically compare them to theoretical survival criteria. This work will clarify the physical conditions that regulate stream persistence and help connect idealized stability models to the multiphase structure of the CGM.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/cold-streams-lss/</guid>
+      <description>This project investigates the survival of cold, filamentary streams feeding galaxies at high redshift by comparing their properties in cosmological simulations with existing analytical and small-scale stability criteria. The aim is to test how well theoretical predictions hold under realistic CGM conditions.</description>
     </item>
-    
   </channel>
 </rss>

@@ -1,44 +1,264 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Epoch of Reionization | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/tag/epoch-of-reionization/</link>
-      <atom:link href="http://asgard-ari.github.io/tag/epoch-of-reionization/index.xml" rel="self" type="application/rss+xml" />
-    <description>Epoch of Reionization</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>Epoch of Reionization</title>
-      <link>http://asgard-ari.github.io/tag/epoch-of-reionization/</link>
-    </image>
-    
+    <title>Epoch of Reionization on ASGARD</title>
+    <link>https://asgard-ari.github.io/tag/epoch-of-reionization/</link>
+    <description>Recent content in Epoch of Reionization on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 03 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://asgard-ari.github.io/tag/epoch-of-reionization/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lyman-α escape through anisotropic media</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2026-03-03-lyman-escape-through-anisotropic-media/</link>
+      <pubDate>Tue, 24 Mar 2026 20:44:03 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2026-03-03-lyman-escape-through-anisotropic-media/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Simulating realistic Lyman- α emitting galaxies including the effect of radiative transfer</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-27-simulating-realistic-lyman-emitting-galaxies-including-the-effect-of-radiative-transfer/</link>
+      <pubDate>Mon, 01 Dec 2025 10:28:57 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-27-simulating-realistic-lyman-emitting-galaxies-including-the-effect-of-radiative-transfer/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Synergistic Radiative Transfer Modeling of Mg II and Lyα Emission in Multiphase, Clumpy Galactic Environments: Application to Low-redshift Lyman Continuum Leakers</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-09-20-synergistic-radiative-transfer-modeling-of-mg-ii-and-ly-emission-in-multiphase-clumpy-galactic-environments-application-to-low-redshift-lyman-continuum-leakers/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-09-20-synergistic-radiative-transfer-modeling-of-mg-ii-and-ly-emission-in-multiphase-clumpy-galactic-environments-application-to-low-redshift-lyman-continuum-leakers/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Deciphering Spatially Resolved Lyman-Alpha Profiles in Reionization Analogs: The Sunburst Arc at Cosmic Noon</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-04-08-deciphering-spatially-resolved-lyman-alpha-profiles-in-reionization-analogs-the-sunburst-arc-at-cosmic-noon/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-04-08-deciphering-spatially-resolved-lyman-alpha-profiles-in-reionization-analogs-the-sunburst-arc-at-cosmic-noon/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Probing cold gas with Mg ii and Ly α radiative transfer</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2024-07-19-probing-cold-gas-with-mg-ii-and-ly-radiative-transfer/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2024-07-19-probing-cold-gas-with-mg-ii-and-ly-radiative-transfer/</guid>
+      <description>ABSTRACT&#xA;The Mg ii resonance doublet at 2796 Å and 2803 Å is an increasingly important tool to study cold, $T \sim 10^{4},$ K, gas – an observational-driven development requiring theoretical support. We develop a new Monte Carlo radiative transfer code to systemat&amp;hellip;</description>
+    </item>
+    <item>
+      <title>CLASSY VII Lyα Profiles: The Structure and Kinematics of Neutral Gas and Implications for LyC Escape in Reionization-era Analogs*</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-10-01-classy-vii-ly-profiles-the-structure-and-kinematics-of-neutral-gas-and-implications-for-lyc-escape-in-reionization-era-analogs/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-10-01-classy-vii-ly-profiles-the-structure-and-kinematics-of-neutral-gas-and-implications-for-lyc-escape-in-reionization-era-analogs/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Spectral shapes of the Ly α emission from galaxies – II. The influence of stellar properties and nebular conditions on the emergent Ly α profiles</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-02-22-spectral-shapes-of-the-ly-emission-from-galaxies-ii-the-influence-of-stellar-properties-and-nebular-conditions-on-the-emergent-ly-profiles/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-02-22-spectral-shapes-of-the-ly-emission-from-galaxies-ii-the-influence-of-stellar-properties-and-nebular-conditions-on-the-emergent-ly-profiles/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The COS Legacy Archive Spectroscopy Survey (CLASSY) Treasury Atlas</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-the-cos-legacy-archive-spectroscopy-survey-classy-treasury-atlas/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-the-cos-legacy-archive-spectroscopy-survey-classy-treasury-atlas/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tracing Lyα and LyC Escape in Galaxies with Mg ii Emission</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2022-07-01-tracing-ly-and-lyc-escape-in-galaxies-with-mg-ii-emission/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2022-07-01-tracing-ly-and-lyc-escape-in-galaxies-with-mg-ii-emission/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>(Re)Solving reionization with Lyα: how bright Lyα Emitters account for the z ≈ 2–8 cosmic ionizing background</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2022-04-19-re-solving-reionization-with-ly-how-bright-ly-emitters-account-for-the-z-2-8-cosmic-ionizing-background/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2022-04-19-re-solving-reionization-with-ly-how-bright-ly-emitters-account-for-the-z-2-8-cosmic-ionizing-background/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The synchrony of production and escape: half the bright Lyα emitters at z ≈ 2 have Lyman continuum escape fractions ≈50</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2022-01-18-the-synchrony-of-production-and-escape-half-the-bright-ly-emitters-at-z-2-have-lyman-continuum-escape-fractions-50/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2022-01-18-the-synchrony-of-production-and-escape-half-the-bright-ly-emitters-at-z-2-have-lyman-continuum-escape-fractions-50/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lyman-α transmission properties of the intergalactic medium in the CoDaII simulation</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2021-10-20-lyman-transmission-properties-of-the-intergalactic-medium-in-the-codaii-simulation/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2021-10-20-lyman-transmission-properties-of-the-intergalactic-medium-in-the-codaii-simulation/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The Evolution of the Lyman-alpha Luminosity Function during Reionization</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2021-10-01-the-evolution-of-the-lyman-alpha-luminosity-function-during-reionization/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2021-10-01-the-evolution-of-the-lyman-alpha-luminosity-function-during-reionization/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Gamma-ray bursts as probes of high-redshift Lyman-α emitters and radiative transfer models</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-gamma-ray-bursts-as-probes-of-high-redshift-lyman-emitters-and-radiative-transfer-models/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-gamma-ray-bursts-as-probes-of-high-redshift-lyman-emitters-and-radiative-transfer-models/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The Source of Leaking Ionizing Photons from Haro11: Clues from HST/COS Spectroscopy of Knots A, B, and C</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-the-source-of-leaking-ionizing-photons-from-haro11-clues-from-hst-cos-spectroscopy-of-knots-a-b-and-c/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-the-source-of-leaking-ionizing-photons-from-haro11-clues-from-hst-cos-spectroscopy-of-knots-a-b-and-c/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Can Galaxy Evolution Mimic Cosmic Reionization?</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2021-02-01-can-galaxy-evolution-mimic-cosmic-reionization/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2021-02-01-can-galaxy-evolution-mimic-cosmic-reionization/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Radiation Hydrodynamics of Turbulent H ii Regions in Molecular Clouds: A Physical Origin of LyC Leakage and the Associated Lyα Spectra</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2021-02-01-radiation-hydrodynamics-of-turbulent-h-ii-regions-in-molecular-clouds-a-physical-origin-of-lyc-leakage-and-the-associated-ly-spectra/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2021-02-01-radiation-hydrodynamics-of-turbulent-h-ii-regions-in-molecular-clouds-a-physical-origin-of-lyc-leakage-and-the-associated-ly-spectra/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Spectral Shapes of the Lyα Emission from Galaxies. I. Blueshifted Emission and Intrinsic Invariance with Redshift*</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2021-02-01-spectral-shapes-of-the-ly-emission-from-galaxies-i-blueshifted-emission-and-intrinsic-invariance-with-redshift/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2021-02-01-spectral-shapes-of-the-ly-emission-from-galaxies-i-blueshifted-emission-and-intrinsic-invariance-with-redshift/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Measuring the properties of reionized bubbles with resolved Lyα spectra</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2020-10-14-measuring-the-properties-of-reionized-bubbles-with-resolved-ly-spectra/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2020-10-14-measuring-the-properties-of-reionized-bubbles-with-resolved-ly-spectra/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lyman continuum leakage in faint star-forming galaxies at redshift z = 3-3.5 probed by gamma-ray bursts</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-lyman-continuum-leakage-in-faint-star-forming-galaxies-at-redshift-z-3-3-5-probed-by-gamma-ray-bursts/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-lyman-continuum-leakage-in-faint-star-forming-galaxies-at-redshift-z-3-3-5-probed-by-gamma-ray-bursts/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Three Lyα Emitting Galaxies within a Quasar Proximity Zone at z ∼ 5.8</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2020-06-01-three-ly-emitting-galaxies-within-a-quasar-proximity-zone-at-z-5-8/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2020-06-01-three-ly-emitting-galaxies-within-a-quasar-proximity-zone-at-z-5-8/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Gravitational lensing reveals ionizing ultraviolet photons escaping from a distant galaxy</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2019-11-08-gravitational-lensing-reveals-ionizing-ultraviolet-photons-escaping-from-a-distant-galaxy/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2019-11-08-gravitational-lensing-reveals-ionizing-ultraviolet-photons-escaping-from-a-distant-galaxy/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Near Field Cosmology: Translating Galaxy Properties to Lyman-alpha and Lyman-continuum escape fractions</title>
+      <link>https://asgard-ari.github.io/publication/conference-paper/2025-11-14-near-field-cosmology-translating-galaxy-properties-to-lyman-alpha-and-lyman-continuum-escape-fractions/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/conference-paper/2025-11-14-near-field-cosmology-translating-galaxy-properties-to-lyman-alpha-and-lyman-continuum-escape-fractions/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Confirmation of double peaked Lyα emission at z = 6.593. Witnessing a galaxy directly contributing to the reionisation of the Universe</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-confirmation-of-double-peaked-ly-emission-at-z-6-593-witnessing-a-galaxy-directly-contributing-to-the-reionisation-of-the-universe/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-confirmation-of-double-peaked-ly-emission-at-z-6-593-witnessing-a-galaxy-directly-contributing-to-the-reionisation-of-the-universe/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>A bright-lensed galaxy at z = 5.4 with strong Ly α emission</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-a-bright-lensed-galaxy-at-z-5-4-with-strong-ly-emission/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-a-bright-lensed-galaxy-at-z-5-4-with-strong-ly-emission/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>MUSE integral-field spectroscopy towards the Frontier Fields cluster Abell S1063. II. Properties of low luminosity Lyman α emitters at z 〉 3</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-muse-integral-field-spectroscopy-towards-the-frontier-fields-cluster-abell-s1063-ii-properties-of-low-luminosity-lyman-emitters-at-z-3/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-muse-integral-field-spectroscopy-towards-the-frontier-fields-cluster-abell-s1063-ii-properties-of-low-luminosity-lyman-emitters-at-z-3/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ly$\alpha$ profile, dust, and prediction of Ly$\alpha$ escape fraction in Green Pea Galaxies</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-ly-alpha-profile-dust-and-prediction-of-ly-alpha-escape-fraction-in-green-pea-galaxies/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-ly-alpha-profile-dust-and-prediction-of-ly-alpha-escape-fraction-in-green-pea-galaxies/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Studying Lyman-alpha escape and reionization in Green Pea galaxies</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-studying-lyman-alpha-escape-and-reionization-in-green-pea-galaxies/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-studying-lyman-alpha-escape-and-reionization-in-green-pea-galaxies/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The Lyα-LyC Connection: Evidence for an Enhanced Contribution of UV-faint Galaxies to Cosmic Reionization</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-the-ly-lyc-connection-evidence-for-an-enhanced-contribution-of-uv-faint-galaxies-to-cosmic-reionization/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-the-ly-lyc-connection-evidence-for-an-enhanced-contribution-of-uv-faint-galaxies-to-cosmic-reionization/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Green Pea Galaxies Reveal Secrets of Lyα Escape</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-green-pea-galaxies-reveal-secrets-of-ly-escape/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-green-pea-galaxies-reveal-secrets-of-ly-escape/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>High-resolution Spectroscopy of a Young, Low-metallicity Optically Thin L = 0.02L* Star-forming Galaxy at z = 3.12</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-high-resolution-spectroscopy-of-a-young-low-metallicity-optically-thin-l-0-02l-star-forming-galaxy-at-z-3-12/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-high-resolution-spectroscopy-of-a-young-low-metallicity-optically-thin-l-0-02l-star-forming-galaxy-at-z-3-12/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Connecting faint-end slopes of the Lyman $α$ emitter and Lyman-break galaxy luminosity functions</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-connecting-faint-end-slopes-of-the-lyman-emitter-and-lyman-break-galaxy-luminosity-functions/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-connecting-faint-end-slopes-of-the-lyman-emitter-and-lyman-break-galaxy-luminosity-functions/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Directional Ly$α$ equivalent boosting - I. Spherically symmetric distributions of clumps</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-directional-ly-equivalent-boosting-i-spherically-symmetric-distributions-of-clumps/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-directional-ly-equivalent-boosting-i-spherically-symmetric-distributions-of-clumps/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Lyman-alpha as a proxy for ionizing photon escape</title>
-      <link>http://asgard-ari.github.io/project/lyalyc/</link>
+      <link>https://asgard-ari.github.io/project/lyalyc/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/lyalyc/</guid>
-      <description>&lt;p&gt;We know that the Universe turned from neutral to ionized in the so-called &amp;lsquo;Epoch of Reionization&amp;rsquo;. However, we do not know yet how the photons that were responsible for this era escaped their host-galaxies as they can be absorbed by gas already inside the galaxies. Luckily for astrophysics, Lyman-alpha photons are susceptible to the same gas as ionizing photons. In this project, you will run your own radiative transfer simulations to figure out a link between the escape of ionizing and Lyman-alpha photons.&lt;/p&gt;
-&lt;p&gt;This is a numerical/theoretical thesis with connection to observations.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/lyalyc/</guid>
+      <description>How ionizing photons escaped the dense neutral hydrogen envelopes of galaxies to reionize the Universe is unknown. This project aims to investiate the issue using Lyman-alpha radiative transfer simulations and a comparison with data.</description>
     </item>
-    
     <item>
       <title>Lyman-alpha emitters as a probe of the Epoch of Reionization</title>
-      <link>http://asgard-ari.github.io/project/laes-eor/</link>
+      <link>https://asgard-ari.github.io/project/laes-eor/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/laes-eor/</guid>
-      <description>&lt;p&gt;Since Lya is absorbed in the neutral intergalactic medium (IGM), the (non)visibility of Lya emitters can constrain the abundances and sizes of the ionized regions (see cf. Fig. 1 and review Dijkstra, 2014). However, it is not so trivial since radiative transfer effects within the ISM can change the spectrum and make it harder or more difficult to be absorbed in the IGM. The goal of this project is to fold in this information. You would create your own models of the progress of reionization and then to calculate which Ly𝛼 emitting galaxies would be observable. The ultimate hope is to find (maybe using machine learning techniques) the optimal set of information (e.g., clustering, spectral and brightness data) to constrain the EoR.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/laes-eor/</guid>
+      <description>This project explores how intrinsic Lya radiative-transfer effects within galaxies modulate their observability through the neutral IGM, thereby affecting how Lyα emitters trace reionization. By modeling the progress of reionization and predicting which galaxies would be detectable, the project aims to identify — with machine-learning methods — the optimal combination of observables to constrain the EoR.</description>
     </item>
-    
     <item>
       <title>Lyman-alpha pumping during the dark ages</title>
-      <link>http://asgard-ari.github.io/project/lya-pumping/</link>
+      <link>https://asgard-ari.github.io/project/lya-pumping/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/lya-pumping/</guid>
-      <description>&lt;p&gt;The next generation of telescopes such as the SKA target the 21cm spinflip transition line of neutral hydrogen to map out the Epoch of Reionization (EoR). Ly𝛼 scattering changes the state of hydrogen and thus affects the 21cm signal through the so-called Wouthuysen–Field effect. While this effect is known since a long time, models studying it are very rudimentary. This is because the range of scales (≪pc mean free path of Ly𝛼 photons to &amp;gt;Mpc coherent regions in the EoR) is simply too large to model the effect correctly. In this project, you will run Ly𝛼 radiative transfer simulations of models of galaxies and their surroundings, record the scattering rates and try to find prescriptions to model this effect correctly in larger scale EoR simulations where the gas and radiative transfer around galaxies cannot properly be resolved.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/lya-pumping/</guid>
+      <description>This project uses Ly𝛼 radiative-transfer simulations of galaxies and their environments to quantify Wouthuysen–Field coupling and derive sub-grid prescriptions for large-scale 21 cm/EoR simulations. The aim is to bridge the vast scale gap—from sub-pc Ly𝛼 scattering to Mpc-scale reionization structures—so upcoming 21 cm experiments can model this effect accurately.</description>
     </item>
-    
   </channel>
 </rss>

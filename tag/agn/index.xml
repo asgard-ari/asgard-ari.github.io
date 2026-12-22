@@ -1,26 +1,194 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AGN | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/tag/agn/</link>
-      <atom:link href="http://asgard-ari.github.io/tag/agn/index.xml" rel="self" type="application/rss+xml" />
-    <description>AGN</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>AGN</title>
-      <link>http://asgard-ari.github.io/tag/agn/</link>
-    </image>
-    
+    <title>AGN on ASGARD</title>
+    <link>https://asgard-ari.github.io/tag/agn/</link>
+    <description>Recent content in AGN on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 28 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://asgard-ari.github.io/tag/agn/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Multiphase Gas Structure in JWST Little Red Dots</title>
+      <link>https://asgard-ari.github.io/publication/preprint/2026-10-28-multiphase-gas-structure-in-jwst-little-red-dots/</link>
+      <pubDate>Sat, 19 Dec 2026 20:09:22 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/preprint/2026-10-28-multiphase-gas-structure-in-jwst-little-red-dots/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Kinematics of H i and O vi Absorbers: Insights into the Turbulence Driver of the Multiphase Circumgalactic Medium</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2026-03-20-kinematics-of-h-i-and-o-vi-absorbers-insights-into-the-turbulence-driver-of-the-multiphase-circumgalactic-medium/</link>
+      <pubDate>Tue, 24 Mar 2026 20:44:29 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2026-03-20-kinematics-of-h-i-and-o-vi-absorbers-insights-into-the-turbulence-driver-of-the-multiphase-circumgalactic-medium/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Impact of Resonance, Raman, and Thomson Scattering on Hydrogen Line Formation in Little Red Dots</title>
+      <link>https://asgard-ari.github.io/publication/preprint/2025-11-30-impact-of-resonance-raman-and-thomson-scattering-on-hydrogen-line-formation-in-little-red-dots/</link>
+      <pubDate>Mon, 01 Dec 2025 10:28:57 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/preprint/2025-11-30-impact-of-resonance-raman-and-thomson-scattering-on-hydrogen-line-formation-in-little-red-dots/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>A weak Lyα halo for an extremely bright little red dot</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2026-01-01-a-weak-ly-halo-for-an-extremely-bright-little-red-dot/</link>
+      <pubDate>Tue, 24 Mar 2026 20:44:29 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2026-01-01-a-weak-ly-halo-for-an-extremely-bright-little-red-dot/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ruling out dominant electron scattering in Little Red Dots’ Rosetta Stone using multiple hydrogen lines</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-11-ruling-out-dominant-electron-scattering-in-little-red-dots-rosetta-stone-using-multiple-hydrogen-lines/</link>
+      <pubDate>Sun, 16 Nov 2025 09:56:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-11-ruling-out-dominant-electron-scattering-in-little-red-dots-rosetta-stone-using-multiple-hydrogen-lines/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Radiative Transfer in Lyα Nebulae. I. Modeling a Continuous or Clumpy Spherical Halo with a Central Source</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-03-01-radiative-transfer-in-ly-nebulae-i-modeling-a-continuous-or-clumpy-spherical-halo-with-a-central-source/</link>
+      <pubDate>Sun, 16 Nov 2025 09:56:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-03-01-radiative-transfer-in-ly-nebulae-i-modeling-a-continuous-or-clumpy-spherical-halo-with-a-central-source/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>A Sun-like star orbiting a black hole</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2023-01-01-a-sun-like-star-orbiting-a-black-hole/</link>
+      <pubDate>Mon, 01 Dec 2025 10:28:38 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2023-01-01-a-sun-like-star-orbiting-a-black-hole/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Scrutiny of a very young, metal-poor star-forming Lyα emitter at z ≈ 3.7</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2022-12-08-scrutiny-of-a-very-young-metal-poor-star-forming-ly-emitter-at-z-3-7/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2022-12-08-scrutiny-of-a-very-young-metal-poor-star-forming-ly-emitter-at-z-3-7/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Unicorns and giraffes in the binary zoo: stripped giants with subgiant companions</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2022-06-01-unicorns-and-giraffes-in-the-binary-zoo-stripped-giants-with-subgiant-companions/</link>
+      <pubDate>Mon, 01 Dec 2025 10:28:38 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2022-06-01-unicorns-and-giraffes-in-the-binary-zoo-stripped-giants-with-subgiant-companions/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Where outflows meet inflows: gas kinematics in SSA22 Ly α blob 2 decoded by advanced radiative transfer modelling</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2022-05-11-where-outflows-meet-inflows-gas-kinematics-in-ssa22-ly-blob-2-decoded-by-advanced-radiative-transfer-modelling/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2022-05-11-where-outflows-meet-inflows-gas-kinematics-in-ssa22-ly-blob-2-decoded-by-advanced-radiative-transfer-modelling/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>(Re)Solving reionization with Lyα: how bright Lyα Emitters account for the z ≈ 2–8 cosmic ionizing background</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2022-04-19-re-solving-reionization-with-ly-how-bright-ly-emitters-account-for-the-z-2-8-cosmic-ionizing-background/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2022-04-19-re-solving-reionization-with-ly-how-bright-ly-emitters-account-for-the-z-2-8-cosmic-ionizing-background/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>A large TESS sample of short-period ellipsoidal binary candidates</title>
+      <link>https://asgard-ari.github.io/publication/conference-paper/2021-07-01-a-large-tess-sample-of-short-period-ellipsoidal-binary-candidates/</link>
+      <pubDate>Mon, 01 Dec 2025 10:28:38 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/conference-paper/2021-07-01-a-large-tess-sample-of-short-period-ellipsoidal-binary-candidates/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Resolved galactic superwinds reconstructed around their host galaxies at z &amp;gt; 3</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2021-05-01-resolved-galactic-superwinds-reconstructed-around-their-host-galaxies-at-z-gt-3/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2021-05-01-resolved-galactic-superwinds-reconstructed-around-their-host-galaxies-at-z-gt-3/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Three Lyman-α-emitting filaments converging to a massive galaxy group at z = 2.91: discussing the case for cold gas infall</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-three-lyman-emitting-filaments-converging-to-a-massive-galaxy-group-at-z-2-91-discussing-the-case-for-cold-gas-infall/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-three-lyman-emitting-filaments-converging-to-a-massive-galaxy-group-at-z-2-91-discussing-the-case-for-cold-gas-infall/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Measuring the properties of reionized bubbles with resolved Lyα spectra</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2020-10-14-measuring-the-properties-of-reionized-bubbles-with-resolved-ly-spectra/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2020-10-14-measuring-the-properties-of-reionized-bubbles-with-resolved-ly-spectra/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Three Lyα Emitting Galaxies within a Quasar Proximity Zone at z ∼ 5.8</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2020-06-01-three-ly-emitting-galaxies-within-a-quasar-proximity-zone-at-z-5-8/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2020-06-01-three-ly-emitting-galaxies-within-a-quasar-proximity-zone-at-z-5-8/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Slicing the cool circumgalactic medium along the major axis of a star-forming galaxy at z = 0.7</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-slicing-the-cool-circumgalactic-medium-along-the-major-axis-of-a-star-forming-galaxy-at-z-0-7/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-slicing-the-cool-circumgalactic-medium-along-the-major-axis-of-a-star-forming-galaxy-at-z-0-7/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>A bright-lensed galaxy at z = 5.4 with strong Ly α emission</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-a-bright-lensed-galaxy-at-z-5-4-with-strong-ly-emission/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-a-bright-lensed-galaxy-at-z-5-4-with-strong-ly-emission/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Illuminating gas inflows/outflows in the MUSE deepest fields: Lyα nebulae around forming galaxies at z ≃ 3.3</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-illuminating-gas-inflows-outflows-in-the-muse-deepest-fields-ly-nebulae-around-forming-galaxies-at-z-3-3/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-illuminating-gas-inflows-outflows-in-the-muse-deepest-fields-ly-nebulae-around-forming-galaxies-at-z-3-3/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Giant Lyα Nebulae in the Illustris Simulation</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2017-02-01-giant-ly-nebulae-in-the-illustris-simulation/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2017-02-01-giant-ly-nebulae-in-the-illustris-simulation/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Polarization of Rayleigh scattered Lyα in active galactic nuclei</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2017-02-01-polarization-of-rayleigh-scattered-ly-in-active-galactic-nuclei/</link>
+      <pubDate>Sun, 16 Nov 2025 09:56:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2017-02-01-polarization-of-rayleigh-scattered-ly-in-active-galactic-nuclei/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lyα Signatures from Direct Collapse Black Holes</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-ly-signatures-from-direct-collapse-black-holes/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-ly-signatures-from-direct-collapse-black-holes/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Discovery of an exceptionally bright giant arc at z = 2.369, gravitationally lensed by the Planck cluster PSZ1 G311.65-18.48</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-discovery-of-an-exceptionally-bright-giant-arc-at-z-2-369-gravitationally-lensed-by-the-planck-cluster-psz1-g311-65-18-48/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-discovery-of-an-exceptionally-bright-giant-arc-at-z-2-369-gravitationally-lensed-by-the-planck-cluster-psz1-g311-65-18-48/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>High-resolution Spectroscopy of a Young, Low-metallicity Optically Thin L = 0.02L* Star-forming Galaxy at z = 3.12</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2025-11-14-high-resolution-spectroscopy-of-a-young-low-metallicity-optically-thin-l-0-02l-star-forming-galaxy-at-z-3-12/</link>
+      <pubDate>Fri, 14 Nov 2025 13:12:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2025-11-14-high-resolution-spectroscopy-of-a-young-low-metallicity-optically-thin-l-0-02l-star-forming-galaxy-at-z-3-12/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Formation of Raman Scattering Wings around H alpha, H beta, and Pa alpha in Active Galactic Nuclei</title>
+      <link>https://asgard-ari.github.io/publication/journal-article/2015-12-01-formation-of-raman-scattering-wings-around-h-alpha-h-beta-and-pa-alpha-in-active-galactic-nuclei/</link>
+      <pubDate>Sun, 16 Nov 2025 09:56:34 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/publication/journal-article/2015-12-01-formation-of-raman-scattering-wings-around-h-alpha-h-beta-and-pa-alpha-in-active-galactic-nuclei/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Jet-ISM interactions and radiative energy losses</title>
-      <link>http://asgard-ari.github.io/project/jet-ism/</link>
+      <link>https://asgard-ari.github.io/project/jet-ism/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/project/jet-ism/</guid>
-      <description>&lt;p&gt;Relativistic jets launched by accreting black holes can have a major impact on the gas in their host galaxies. As they propagate through the dense and highly structured interstellar medium, they inflate bubbles, drive shocks, stir turbulence, and compress or destroy cold gas clouds. However, not all of the injected jet energy necessarily couples efficiently to the galaxy: part of it may be lost through radiative cooling, while in other cases the jet may stall and deposit most of its energy locally.&lt;/p&gt;
-&lt;p&gt;In this project you will perform idealized hydrodynamical or magnetohydrodynamical simulations of a jet propagating through a multiphase ISM. The goal is to measure how the injected energy is partitioned into kinetic, thermal, magnetic, and radiated components, and to determine under which conditions the jet breaks out of the ISM or stalls inside the galaxy.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/project/jet-ism/</guid>
+      <description>This project studies how energetic jets interact with the turbulent, multiphase interstellar medium of galaxies. By performing hydrodynamical or magnetohydrodynamical simulations, it aims to quantify how much jet energy is radiated away, how efficiently the ISM is heated or stirred, and under which conditions jets stall before escaping the galaxy.</description>
     </item>
-    
   </channel>
 </rss>

@@ -1,16 +1,11 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Tom Leo Behrendt | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/author/tom-leo-behrendt/</link>
-      <atom:link href="http://asgard-ari.github.io/author/tom-leo-behrendt/index.xml" rel="self" type="application/rss+xml" />
-    <description>Tom Leo Behrendt</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>Tom Leo Behrendt</title>
-      <link>http://asgard-ari.github.io/author/tom-leo-behrendt/</link>
-    </image>
-    
+    <title>Tom Leo Behrendt on ASGARD</title>
+    <link>https://asgard-ari.github.io/author/tom-leo-behrendt/</link>
+    <description>Recent content in Tom Leo Behrendt on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="https://asgard-ari.github.io/author/tom-leo-behrendt/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>

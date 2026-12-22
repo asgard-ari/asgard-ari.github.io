@@ -1,34 +1,32 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Research Meetings | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/research/</link>
-      <atom:link href="http://asgard-ari.github.io/research/index.xml" rel="self" type="application/rss+xml" />
-    <description>Research Meetings</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 10 Nov 2025 15:00:00 +0100</lastBuildDate>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>Research Meetings</title>
-      <link>http://asgard-ari.github.io/research/</link>
-    </image>
-    
+    <title>Research on ASGARD</title>
+    <link>https://asgard-ari.github.io/research/</link>
+    <description>Recent content in Research on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="https://asgard-ari.github.io/research/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>The curious escape of Lyman-α photons</title>
-      <link>http://asgard-ari.github.io/research/2025-11-10-lyman-alpha-escape/</link>
-      <pubDate>Mon, 10 Nov 2025 15:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/research/2025-11-10-lyman-alpha-escape/</guid>
-      <description>&lt;p&gt;Recent results on how Lyman-α photons escape through ionized channels.&lt;/p&gt;
-</description>
+      <title>Multiphase gas</title>
+      <link>https://asgard-ari.github.io/research/multiphase-gas/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/research/multiphase-gas/</guid>
+      <description>How cold gas survives, grows and shatters in hot, turbulent flows, from the ISM to galaxy clusters.</description>
     </item>
-    
     <item>
-      <title>Magneto-radiative instabilities in outflows</title>
-      <link>http://asgard-ari.github.io/research/2025-10-15-magneto-rt-talk/</link>
-      <pubDate>Wed, 15 Oct 2025 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/research/2025-10-15-magneto-rt-talk/</guid>
-      <description>&lt;p&gt;A look at instabilities in magnetised radiative outflows.&lt;/p&gt;
-</description>
+      <title>Radiative transfer</title>
+      <link>https://asgard-ari.github.io/research/radiative-transfer/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/research/radiative-transfer/</guid>
+      <description>Reading the light of Lyman-α and other resonant lines to learn about gas in and around galaxies, out to the Epoch of Reionization.</description>
     </item>
-    
+    <item>
+      <title>Numerics &amp; HPC</title>
+      <link>https://asgard-ari.github.io/research/hpc/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://asgard-ari.github.io/research/hpc/</guid>
+      <description>New numerical methods and large simulations to follow multiscale gas physics in galaxy formation.</description>
+    </item>
   </channel>
 </rss>

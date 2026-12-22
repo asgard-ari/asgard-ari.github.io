@@ -1,544 +1,152 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Latest News | ASGARD Group</title>
-    <link>http://asgard-ari.github.io/post/</link>
-      <atom:link href="http://asgard-ari.github.io/post/index.xml" rel="self" type="application/rss+xml" />
-    <description>Latest News</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0100</lastBuildDate>
-    <image>
-      <url>http://asgard-ari.github.io/media/icon_hu_be15dbaf67d618b8.png</url>
-      <title>Latest News</title>
-      <link>http://asgard-ari.github.io/post/</link>
-    </image>
-    
+    <title>News on ASGARD</title>
+    <link>https://asgard-ari.github.io/post/</link>
+    <description>Recent content in News on ASGARD</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0100</lastBuildDate>
+    <atom:link href="https://asgard-ari.github.io/post/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Welcome Tirso and welcome back Ritali!</title>
-      <link>http://asgard-ari.github.io/post/2026-12-15-welcome-tirso-and-ritali/</link>
+      <link>https://asgard-ari.github.io/post/2026-12-15-welcome-tirso-and-ritali/</link>
       <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/post/2026-12-15-welcome-tirso-and-ritali/</guid>
-      <description>&lt;p&gt;Two new postdocs in the group!&lt;/p&gt;
-&lt;p&gt;Tirso Marin-Gilabert joins us as a new postdoc. Welcome to the group, Tirso!&lt;/p&gt;
-&lt;p&gt;Ritali Ghosh is back! After defending her PhD at IISc and a short postdoc in Prague, Ritali returns to the group as a postdoctoral fellow funded by the BW Foundation. Congratulations and welcome back, Ritali!&lt;/p&gt;
-&lt;p&gt;We&amp;rsquo;re looking forward to working with you both! :)&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2026-12-15-welcome-tirso-and-ritali/</guid>
+      <description>Tirso Marin-Gilabert and Ritali Ghosh join the group as postdocs.</description>
     </item>
-    
     <item>
       <title>Postdoc Position Open</title>
-      <link>http://asgard-ari.github.io/post/2026-11-15-postdoc-position-open/</link>
+      <link>https://asgard-ari.github.io/post/2026-11-15-postdoc-position-open/</link>
       <pubDate>Sun, 15 Nov 2026 09:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/post/2026-11-15-postdoc-position-open/</guid>
-      <description>&lt;p&gt;We are hiring! A new postdoctoral position in the ASGARD group is open: &lt;a href=&#34;https://aas.org/jobregister/ad/a1d3da19&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://aas.org/jobregister/ad/a1d3da19&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Interested candidates should follow the AAS Job Register link for details and application instructions. Also feel free to reach out if there are any questions about the position!&lt;/p&gt;
-&lt;p&gt;ß&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2026-11-15-postdoc-position-open/</guid>
+      <description>We are hiring! A new postdoctoral position in the group is open (see AAS Job Register listing).</description>
     </item>
-    
     <item>
       <title>Goodbye Silvia and welcome Yizhan!</title>
-      <link>http://asgard-ari.github.io/post/2026-11-05-goodbye-silvia-welcome-yizhan/</link>
+      <link>https://asgard-ari.github.io/post/2026-11-05-goodbye-silvia-welcome-yizhan/</link>
       <pubDate>Thu, 05 Nov 2026 12:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/post/2026-11-05-goodbye-silvia-welcome-yizhan/</guid>
-      <description>&lt;p&gt;Some comings and goings in the group!&lt;/p&gt;
-&lt;p&gt;Silvia is leaving us for Edinburgh, where she starts a postdoc at the Institute for Astronomy (IfA). Thank you for everything, Silvia, and all the best!&lt;/p&gt;
-&lt;p&gt;Yizhan is visiting us from Fudan University for the next three months. Welcome to the group, Yizhan! :)&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2026-11-05-goodbye-silvia-welcome-yizhan/</guid>
+      <description>Silvia leaves for a postdoc at the IfA in Edinburgh, and Yizhan joins us as a visitor from Fudan University.</description>
     </item>
-    
     <item>
       <title>Work by Ritali Ghosh featured on the MPA webpage</title>
-      <link>http://asgard-ari.github.io/post/2026-10-07-ritali-work-featured-on-mpa/</link>
+      <link>https://asgard-ari.github.io/post/2026-10-07-ritali-work-featured-on-mpa/</link>
       <pubDate>Wed, 07 Oct 2026 12:00:00 +0200</pubDate>
-      <guid>http://asgard-ari.github.io/post/2026-10-07-ritali-work-featured-on-mpa/</guid>
-      <description>&lt;p&gt;Work by former group member Ritali Ghosh has been featured on the Max Planck Institute for Astrophysics (MPA) website:
-&lt;a href=&#34;https://www.mpa-garching.mpg.de/1155446/hl202610&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://www.mpa-garching.mpg.de/1155446/hl202610&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;The MPA highlight shows that turbulence in galactic winds can help cold clouds survive and even grow by up to an order of magnitude in mass, rather than destroying them.&lt;/p&gt;
-&lt;p&gt;The featured work is based on the paper &amp;ldquo;Woven by the whirls: the growth and entrainment of cold clouds in turbulent hot winds&amp;rdquo; by Ritali Ghosh, Max Gronke, Prateek Sharma, and Alankar Dutta.&lt;/p&gt;
-&lt;p&gt;Links to paper:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;https://doi.org/10.1093/mnras/stag1018&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://doi.org/10.1093/mnras/stag1018&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://arxiv.org/abs/2510.03552&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://arxiv.org/abs/2510.03552&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2026-10-07-ritali-work-featured-on-mpa/</guid>
+      <description>Ritali Ghosh&amp;rsquo;s work on how cold clouds survive and grow in turbulent galactic winds was highlighted on the Max Planck Institute for Astrophysics website.</description>
     </item>
-    
     <item>
       <title>Welcome to Bertalan &amp; Tom, and Benedikt!</title>
-      <link>http://asgard-ari.github.io/post/2026-10-02-welcome-new-members/</link>
+      <link>https://asgard-ari.github.io/post/2026-10-02-welcome-new-members/</link>
       <pubDate>Fri, 02 Oct 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/post/2026-10-02-welcome-new-members/</guid>
-      <description>&lt;p&gt;We have some new faces (and one new role) in the group!&lt;/p&gt;
-&lt;p&gt;Benedikt, who did his Master (and Bachelor) thesis with us, has moved with us from Munich to Heidelberg and now started his PhD in the group as of October 1st. Congratulations!&lt;/p&gt;
-&lt;p&gt;Bertalan is joining us as a Master student and will work on how non-uniform meshes impact the dynamics of turbulence.&lt;/p&gt;
-&lt;p&gt;Tom is starting his Bachelor thesis with us, working on the disruption of gas clouds close to a black hole.&lt;/p&gt;
-&lt;p&gt;Welcome to the group! We&amp;rsquo;re looking forward to working with you! :)&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2026-10-02-welcome-new-members/</guid>
+      <description>Bertalan and Tom join the group, and Benedikt starts his PhD.</description>
     </item>
-    
     <item>
       <title>Silvia Almada Monter Successfully Defends Her PhD Thesis</title>
-      <link>http://asgard-ari.github.io/post/2026-07-14-silvia-almada-monter-defends-phd/</link>
+      <link>https://asgard-ari.github.io/post/2026-07-14-silvia-almada-monter-defends-phd/</link>
       <pubDate>Tue, 14 Jul 2026 12:00:00 +0200</pubDate>
-      <guid>http://asgard-ari.github.io/post/2026-07-14-silvia-almada-monter-defends-phd/</guid>
-      <description>&lt;p&gt;Silvia Almada Monter successfully defended her PhD thesis today. Congratulations to Silvia on this outstanding achievement — all the best in Edinburgh and for the future!&lt;/p&gt;
-&lt;p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://asgard-ari.github.io/uploads/silvia-defence.jpg&#34; alt=&#34;Silvia after her defence&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;/figure&gt;
-&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2026-07-14-silvia-almada-monter-defends-phd/</guid>
+      <description>Congratulations to Silvia Almada Monter on successfully defending her PhD thesis!</description>
     </item>
-    
     <item>
       <title>Welcome to Alizeh &amp; Beril!</title>
-      <link>http://asgard-ari.github.io/post/2026-06-25-welcome-summer-interns/</link>
+      <link>https://asgard-ari.github.io/post/2026-06-25-welcome-summer-interns/</link>
       <pubDate>Thu, 25 Jun 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/post/2026-06-25-welcome-summer-interns/</guid>
-      <description>&lt;p&gt;We welcome our summer interns Alizeh and Beril!&lt;/p&gt;
-&lt;p&gt;Alizeh is joining us from the US via the DAAD Rise program and will work (together with Fernando) on the impact of magnetic fields on ram pressure accelerated clouds.&lt;/p&gt;
-&lt;p&gt;Beril is here from Turkye on an ERASMUS+ internship working with Caitlin on radiatively cooling shocks.&lt;/p&gt;
-&lt;p&gt;Welcome again! Hopefully, you&amp;rsquo;ll have a fun summer in Heidelberg! :)&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2026-06-25-welcome-summer-interns/</guid>
+      <description>&lt;p&gt;We welcome our summer interns Alizeh and Beril!&lt;/p&gt;&#xA;&lt;p&gt;Alizeh is joining us from the US via the DAAD Rise program and will work (together with Fernando) on the impact of magnetic fields on ram pressure accelerated clouds.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Mini Group Retreat with Kathryn Kreckel&#39;s group</title>
-      <link>http://asgard-ari.github.io/post/2026-06-17-mini-group-retreat-copy/</link>
+      <link>https://asgard-ari.github.io/post/2026-06-17-mini-group-retreat-copy/</link>
       <pubDate>Wed, 17 Jun 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/post/2026-06-17-mini-group-retreat-copy/</guid>
-      <description>&lt;p&gt;We had a wonderful Mini Group Retreat together with Kathryn Kreckel&amp;rsquo;s group. We hiked together and had some nice discussions.&lt;/p&gt;
-&lt;p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://asgard-ari.github.io/uploads/group_hike2026.jpg&#34; alt=&#34;Group hike&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;/figure&gt;
-&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2026-06-17-mini-group-retreat-copy/</guid>
+      <description>We had a Mini Group Retreat  / Group hike together with Kathryn Kreckel&amp;rsquo;s group.</description>
     </item>
-    
     <item>
       <title>We Were at AIM26</title>
-      <link>http://asgard-ari.github.io/post/2026-06-11-aim26/</link>
+      <link>https://asgard-ari.github.io/post/2026-06-11-aim26/</link>
       <pubDate>Thu, 11 Jun 2026 18:00:00 +0200</pubDate>
-      <guid>http://asgard-ari.github.io/post/2026-06-11-aim26/</guid>
-      <description>&lt;p&gt;We were at AIM26 this year and had a great time meeting physics students and introducing the ASGARD group :)&lt;/p&gt;
-&lt;p&gt;The &lt;strong&gt;AIM (Working Group Inspiration Fair)&lt;/strong&gt; is an annual information fair organized by the Fachschaft, aimed at connecting physics students with research groups. Its primary purpose is to provide students with the opportunity to speak directly with researchers in order to find opportunities for &lt;strong&gt;Bachelor&amp;rsquo;s or Master&amp;rsquo;s theses&lt;/strong&gt; and &lt;strong&gt;student research assistant positions (HiWi jobs)&lt;/strong&gt;.&lt;/p&gt;
-&lt;p&gt;Thanks to everyone who helped make our participation possible! Special thanks go to Ole and Benedikt for representing the group at the stand :)&lt;/p&gt;
-&lt;p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://asgard-ari.github.io/uploads/aim26/20260611_160002.jpg&#34; alt=&#34;ASGARD at AIM26&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;/figure&gt;
-&lt;/p&gt;
-&lt;p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://asgard-ari.github.io/uploads/aim26/20260611_162636.jpg&#34; alt=&#34;Visitors at the AIM26 stand&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;/figure&gt;
-&lt;/p&gt;
-&lt;p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://asgard-ari.github.io/uploads/aim26/20260611_184103.jpg&#34; alt=&#34;ASGARD team at AIM26&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;/figure&gt;
-&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2026-06-11-aim26/</guid>
+      <description>We joined the AIM26 ArbeitsgruppenInspirationsMesse to meet physics students and talk about thesis projects and HiWi opportunities.</description>
     </item>
-    
     <item>
       <title>Work by Seok-Jun Chang featured on the MPA webpage</title>
-      <link>http://asgard-ari.github.io/post/2026-05-08-seok-jun-work-featured-on-mpa/</link>
+      <link>https://asgard-ari.github.io/post/2026-05-08-seok-jun-work-featured-on-mpa/</link>
       <pubDate>Fri, 08 May 2026 12:00:00 +0200</pubDate>
-      <guid>http://asgard-ari.github.io/post/2026-05-08-seok-jun-work-featured-on-mpa/</guid>
-      <description>&lt;p&gt;Work by former group member Seok-Jun Chang has been featured on the Max Planck Institute for Astrophysics (MPA) website:
-&lt;a href=&#34;https://www.mpa-garching.mpg.de/1147117/hl202605&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://www.mpa-garching.mpg.de/1147117/hl202605&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;The MPA highlight, titled &amp;ldquo;Radiative Transfer Shapes Hydrogen Lines in Little Red Dots&amp;rdquo;, presents results on how resonance, Raman, and Thomson scattering shape hydrogen emission lines in Little Red Dots and discusses the implications for interpreting these systems.&lt;/p&gt;
-&lt;p&gt;The featured work is based on the paper by Seok-Jun Chang, Max Gronke, Jorryt Matthee, and Charlotte Mason on hydrogen line formation in Little Red Dots.&lt;/p&gt;
-&lt;p&gt;Links to paper:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;https://doi.org/10.1093/mnras/staf2131&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://doi.org/10.1093/mnras/staf2131&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://arxiv.org/abs/2508.08768&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://arxiv.org/abs/2508.08768&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2026-05-08-seok-jun-work-featured-on-mpa/</guid>
+      <description>Seok-Jun Chang&amp;rsquo;s work on hydrogen line formation in Little Red Dots was highlighted on the Max Planck Institute for Astrophysics website.</description>
     </item>
-    
     <item>
       <title>Fernando Hidalgo Pineda receives UMass-BW scholarship</title>
-      <link>http://asgard-ari.github.io/post/2026-04-20-fernando-umass-bw-scholarship/</link>
+      <link>https://asgard-ari.github.io/post/2026-04-20-fernando-umass-bw-scholarship/</link>
       <pubDate>Mon, 20 Apr 2026 12:00:00 +0200</pubDate>
-      <guid>http://asgard-ari.github.io/post/2026-04-20-fernando-umass-bw-scholarship/</guid>
-      <description>&lt;p&gt;Fernando Hidalgo Pineda has been selected for a research stay at the University of Massachusetts Amherst in fall 2026, through the Baden-Wurttemberg-UMass coordinated by the University of Hohenheim.&lt;/p&gt;
-&lt;p&gt;He has been awarded a scholarship funded by the Ministry of Science, Research and the Arts, Baden-Wurttemberg, to support the visit. Congratulations, Fernando!&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2026-04-20-fernando-umass-bw-scholarship/</guid>
+      <description>Fernando Hidalgo Pineda has been awarded a Baden-Wurttemberg-UMass scholarship for a research stay at UMass Amherst in fall 2026.</description>
     </item>
-    
     <item>
       <title>Numerical/Theoretical Journal Club started!</title>
-      <link>http://asgard-ari.github.io/post/2026-02-09-numerical-theoretical-journal-club/</link>
+      <link>https://asgard-ari.github.io/post/2026-02-09-numerical-theoretical-journal-club/</link>
       <pubDate>Mon, 09 Feb 2026 14:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/post/2026-02-09-numerical-theoretical-journal-club/</guid>
-      <description>&lt;p&gt;We have started a weekly Numerical/Theoretical Journal Club, organized by Caitlin Doughty and Fernando Hidalgo-Pineda. The club meets every Monday, 14:00–14:30 in the library lounge of ARI. Sessions are informal; everyone is welcome.&lt;/p&gt;
-&lt;p&gt;To be added to the mailing list, for questions or to suggest papers, contact the organizers.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2026-02-09-numerical-theoretical-journal-club/</guid>
+      <description>&lt;p&gt;We have started a weekly Numerical/Theoretical Journal Club, organized by Caitlin Doughty and Fernando Hidalgo-Pineda. The club meets every Monday, 14:00–14:30 in the library lounge of ARI. Sessions are informal; everyone is welcome.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Ritali Ghosh Successfully Defends Her PhD Thesis</title>
-      <link>http://asgard-ari.github.io/post/2025-12-19-ritali-ghosh-defends-phd/</link>
+      <link>https://asgard-ari.github.io/post/2025-12-19-ritali-ghosh-defends-phd/</link>
       <pubDate>Fri, 19 Dec 2025 12:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/post/2025-12-19-ritali-ghosh-defends-phd/</guid>
-      <description>&lt;p&gt;Ritali Ghosh successfully defended her PhD thesis today at the Indian Institute of Science (IISc). Congratulations to Ritali on this outstanding achievement — we wish her all the best in the next steps of her career.&lt;/p&gt;
-&lt;p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://asgard-ari.github.io/uploads/ritali/ritali_defense.jpg&#34; alt=&#34;Ritali after her defense&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;/figure&gt;
-&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2025-12-19-ritali-ghosh-defends-phd/</guid>
+      <description>Congratulations to Ritali Ghosh on defending her PhD thesis at IISc.</description>
     </item>
-    
     <item>
       <title>Postdoc Position Open</title>
-      <link>http://asgard-ari.github.io/post/2025-12-03-postdoc-position-open/</link>
+      <link>https://asgard-ari.github.io/post/2025-12-03-postdoc-position-open/</link>
       <pubDate>Wed, 03 Dec 2025 09:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/post/2025-12-03-postdoc-position-open/</guid>
-      <description>&lt;p&gt;A postdoctoral position in the group is open: &lt;a href=&#34;https://aas.org/jobregister/ad/5573c942&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://aas.org/jobregister/ad/5573c942&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Interested candidates should follow the AAS Job Register link for details and application instructions. Also feel free to reach out if there are any questions about the position!&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2025-12-03-postdoc-position-open/</guid>
+      <description>A postdoctoral position is open (see AAS Job Register listing).</description>
     </item>
-    
     <item>
       <title>Work by Hitesh Featured on the MPA Webpage</title>
-      <link>http://asgard-ari.github.io/post/2025-12-01-hitesh-work-featured-on-mpa/</link>
+      <link>https://asgard-ari.github.io/post/2025-12-01-hitesh-work-featured-on-mpa/</link>
       <pubDate>Mon, 01 Dec 2025 10:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/post/2025-12-01-hitesh-work-featured-on-mpa/</guid>
-      <description>&lt;p&gt;Hitesh Kishore Das&amp;rsquo; recent work is featured on the Max Planck Institute for Astrophysics (MPA) website: &lt;a href=&#34;https://www.mpa-garching.mpg.de/1135595/hl202512&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://www.mpa-garching.mpg.de/1135595/hl202512&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;The feature highlights the paper and some of the group&amp;rsquo;s recent results. See the MPA page for the full write-up.&lt;/p&gt;
-&lt;p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://asgard-ari.github.io/uploads/mogli/mogli.png&#34; alt=&#34;MPA feature&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;/figure&gt;
-&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2025-12-01-hitesh-work-featured-on-mpa/</guid>
+      <description>Hitesh Kishore Das&amp;rsquo; recent work was highlighted on the Max Planck Institute for Astrophysics website.</description>
     </item>
-    
     <item>
       <title>Website is online (work in progress)</title>
-      <link>http://asgard-ari.github.io/post/2025-11-25-site-online/</link>
+      <link>https://asgard-ari.github.io/post/2025-11-25-site-online/</link>
       <pubDate>Tue, 25 Nov 2025 12:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/post/2025-11-25-site-online/</guid>
-      <description>&lt;p&gt;Good news: the website is now online! (special thanks to Alankar Dutta for the logo!!)&lt;/p&gt;
-&lt;p&gt;Please note this site is still very much under construction. Some pages are incomplete, images may be missing, and layout tweaks are ongoing. We&amp;rsquo;ll continue adding content, polishing styles, and fixing small issues over the coming days.&lt;/p&gt;
-&lt;p&gt;If you spot anything broken or missing, please let us know so we can fix it!&lt;/p&gt;
-&lt;p&gt;Thanks for your patience — more updates coming soon.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2025-11-25-site-online/</guid>
+      <description>The website is now online — content and layout are still under construction.</description>
     </item>
-    
     <item>
       <title>We hosted some renowned guests</title>
-      <link>http://asgard-ari.github.io/post/2025-11-21-hosted-renowned-guests/</link>
+      <link>https://asgard-ari.github.io/post/2025-11-21-hosted-renowned-guests/</link>
       <pubDate>Fri, 21 Nov 2025 12:00:00 +0100</pubDate>
-      <guid>http://asgard-ari.github.io/post/2025-11-21-hosted-renowned-guests/</guid>
-      <description>&lt;p&gt;We were delighted to host some very renowned guests this week :)&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Seok-Jun Chang (MPA)&lt;/li&gt;
-&lt;li&gt;Sumnyon Chon (MPA)&lt;/li&gt;
-&lt;li&gt;Alankar Dutta (MPA)&lt;/li&gt;
-&lt;li&gt;Hitesh Kishore Das (NYU)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;They visited the group for lots of discussions, interesting talks, and to visit the famous Weberstrasse offices! A few snapshots from the visit are below.&lt;/p&gt;
-&lt;p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  id=&#34;figure-guests-at-dinner&#34;&gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://asgard-ari.github.io/uploads/guests-1.jpg&#34; alt=&#34;Guests around the table&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;figcaption&gt;
-      Guests at dinner
-    &lt;/figcaption&gt;&lt;/figure&gt;
-&lt;/p&gt;
-&lt;p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  id=&#34;figure-group-photo-during-the-science-hike&#34;&gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://asgard-ari.github.io/uploads/guests-2.jpg&#34; alt=&#34;Group photo outdoors&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;figcaption&gt;
-      Group photo during the &amp;lsquo;science hike&amp;rsquo;
-    &lt;/figcaption&gt;&lt;/figure&gt;
-&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2025-11-21-hosted-renowned-guests/</guid>
+      <description>Seok-Jun Chang, Sumnyon Chon, Alankar Dutta and Hitesh Kishore Das visited the group — photos inside.</description>
     </item>
-    
     <item>
       <title>Hitesh Kishore Das Defends His PhD Thesis</title>
-      <link>http://asgard-ari.github.io/post/2025-07-30-hitesh-kishore-das-defends-phd/</link>
+      <link>https://asgard-ari.github.io/post/2025-07-30-hitesh-kishore-das-defends-phd/</link>
       <pubDate>Wed, 30 Jul 2025 12:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/post/2025-07-30-hitesh-kishore-das-defends-phd/</guid>
-      <description>&lt;p&gt;Hitesh Kishore Das successfully defended his PhD thesis on July 30, 2025. The defense was attended by colleagues, collaborators, and friends. We congratulate Hitesh on this major milestone and look forward to his future contributions.&lt;/p&gt;
-&lt;p&gt;We congratulate Hitesh on this major milestone and share a few photos from the day below.&lt;/p&gt;
-&lt;p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://asgard-ari.github.io/uploads/hitesh/defense-1.jpg&#34; alt=&#34;Hitesh after his defense&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;/figure&gt;
-&lt;/p&gt;
-&lt;p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://asgard-ari.github.io/uploads/hitesh/IMG20250730170049_01.jpg&#34; alt=&#34;Hitesh and colleagues&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;/figure&gt;
-&lt;/p&gt;
-&lt;p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://asgard-ari.github.io/uploads/hitesh/IMG20250730170202.jpg&#34; alt=&#34;Group photo&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;/figure&gt;
-&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/2025-07-30-hitesh-kishore-das-defends-phd/</guid>
+      <description>Hitesh Kishore Das successfully defended his PhD thesis — congratulations!</description>
     </item>
-    
     <item>
       <title>Silvia Almada Monter wins Kippenhahn Prize</title>
-      <link>http://asgard-ari.github.io/post/25-07-22-kippenhahn-prize/</link>
+      <link>https://asgard-ari.github.io/post/25-07-22-kippenhahn-prize/</link>
       <pubDate>Tue, 22 Jul 2025 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/post/25-07-22-kippenhahn-prize/</guid>
-      <description>&lt;p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://asgard-ari.github.io/uploads/silvia-kippenhahn-attached.png&#34; alt=&#34;Silvia Almada Monter wins Kippenhahn Prize&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;/figure&gt;
-&lt;/p&gt;
-&lt;p&gt;The Max Planck Institute for Astrophysics (MPA) has awarded the Rudolf-Kippenhahn-Prize for the best scientific paper by a student to Silvia Almada Monter.&lt;/p&gt;
-&lt;p&gt;Silvia received the award for her paper titled &amp;ldquo;Crossing walls and windows: the curious escape of Lyman-α photons through ionized channels&amp;rdquo;. Her research challenges existing assumptions about how Lyman-alpha photons escape from galaxies, proposing a new physical picture.&lt;/p&gt;
-&lt;p&gt;The prize recognizes originality, scientific impact, and the quality of writing in publications where students made substantial contributions.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/25-07-22-kippenhahn-prize/</guid>
+      <description>The Max Planck Institute for Astrophysics (MPA) awarded the Rudolf-Kippenhahn-Prize for the best scientific paper by a student to Silvia Almada Monter.</description>
     </item>
-    
     <item>
       <title>Our Group has moved to ARI/ZAH</title>
-      <link>http://asgard-ari.github.io/post/25-07-01-start-at-ari/</link>
+      <link>https://asgard-ari.github.io/post/25-07-01-start-at-ari/</link>
       <pubDate>Tue, 01 Jul 2025 00:00:00 +0000</pubDate>
-      <guid>http://asgard-ari.github.io/post/25-07-01-start-at-ari/</guid>
-      <description>&lt;p&gt;The ASGARD research group has officially started at the Astronomisches Rechen-Institut (ARI) at the Zentrum für Astronomie der Universität Heidelberg (ZAH).&lt;/p&gt;
-&lt;p&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;figure  &gt;
-  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://asgard-ari.github.io/uploads/zah-logo.png&#34; alt=&#34;ZAH logo&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
-  &lt;/div&gt;&lt;/figure&gt;
-&lt;/p&gt;
-&lt;p&gt;We are excited to be part of this vibrant research environment and look forward to new collaborations and scientific discoveries.&lt;/p&gt;
-</description>
+      <guid>https://asgard-ari.github.io/post/25-07-01-start-at-ari/</guid>
+      <description>The ASGARD research group has officially started at the Astronomisches Rechen-Institut (ARI) at the Zentrum für Astronomie der Universität Heidelberg (ZAH).</description>
     </item>
-    
   </channel>
 </rss>
